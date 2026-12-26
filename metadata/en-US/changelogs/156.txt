@@ -1,0 +1,1 @@
+- Topic and JSON field boxes on the add/edit tile screen now suggest as you type: topics already seen on the broker (plus "/set" command topics), and the field names in that topic's latest message.

@@ -27,6 +27,7 @@ import androidx.compose.material.icons.filled.Bolt
 import androidx.compose.material.icons.filled.Co2
 import androidx.compose.material.icons.filled.Compress
 import androidx.compose.material.icons.filled.DeviceThermostat
+import androidx.compose.material.icons.filled.Explore
 import androidx.compose.material.icons.filled.Doorbell
 import androidx.compose.material.icons.filled.GasMeter
 import androidx.compose.material.icons.filled.Lightbulb
@@ -69,7 +70,9 @@ import androidx.compose.ui.geometry.Size
 import androidx.compose.ui.graphics.SolidColor
 import androidx.compose.ui.graphics.StrokeCap
 import androidx.compose.ui.graphics.drawscope.Stroke
+import androidx.compose.ui.graphics.Path
 import androidx.compose.ui.graphics.lerp
+import androidx.compose.ui.graphics.drawscope.rotate
 import androidx.compose.ui.graphics.vector.ImageVector
 import androidx.compose.ui.graphics.vector.addPathNodes
 import androidx.compose.ui.text.font.FontWeight
@@ -142,6 +145,8 @@ internal fun iconFor(tileIcon: TileIcon): ImageVector = when (tileIcon) {
     TileIcon.TANK -> Icons.Default.Waves
     // Only seen in pickers - on a tile it's drawn as BarometerDial instead.
     TileIcon.BAROMETER -> Icons.Default.Compress
+    // Only seen in pickers - on a tile it's drawn as WindVaneDial instead.
+    TileIcon.WIND_VANE -> Icons.Default.Explore
 }
 
 @Composable
@@ -175,7 +180,8 @@ fun SensorTile(
     // and nothing has arrived on it this session - e.g. a base topic since removed from the broker
     // (see isOrphanedTopic in HomeScreen). Overrides any range alert colouring.
     orphaned: Boolean = false,
-    // The reading as a number, for TileIcon.BAROMETER's dial needle - null hides the needle.
+    // The reading as a number, for TileIcon.BAROMETER's dial needle and TileIcon.WIND_VANE's
+    // bearing in degrees - null hides the needle (a wind vane also tries [value] as e.g. "NE").
     numericValue: Double? = null
 ) {
     val flashingAlertColor = when (alert) {
@@ -225,6 +231,10 @@ fun SensorTile(
                 // within its usual 120dp height so it doesn't stretch the row it sits in.
                 BarometerDial(numericValue, Modifier.width(72.dp * scale).height(40.dp * scale).then(iconClick))
                 Spacer(Modifier.height(4.dp * scale))
+            } else if (icon == TileIcon.WIND_VANE) {
+                // Same 40dp + 4dp footprint as the barometer dial above.
+                WindVaneDial(windBearing(numericValue, value), Modifier.size(40.dp * scale).then(iconClick))
+                Spacer(Modifier.height(4.dp * scale))
             } else {
                 Icon(
                     iconFor(icon),
@@ -234,8 +244,9 @@ fun SensorTile(
                 )
                 Spacer(Modifier.height(8.dp * scale))
             }
+            val showUnit = unit.isNotBlank() && !(icon == TileIcon.WIND_VANE && numericValue == null)
             Text(
-                if (unit.isNotBlank()) "$value$unit" else value,
+                if (showUnit) "$value$unit" else value,
                 // lineHeight scaled alongside fontSize - Material3's typography styles set an
                 // explicit lineHeight that doesn't shrink with fontSize on its own, leaving
                 // reserved vertical space even as the tile shrank (confirmed: ~25dp box for ~12sp
@@ -325,6 +336,78 @@ private fun BarometerDial(value: Double?, modifier: Modifier = Modifier) {
             )
         }
         drawCircle(needleColor, pivotRadius, centre)
+    }
+}
+
+// The 16 compass points, clockwise from north, 22.5 degrees apart.
+private val compassPoints = listOf(
+    "N", "NNE", "NE", "ENE", "E", "ESE", "SE", "SSE", "S", "SSW", "SW", "WSW", "W", "WNW", "NW", "NNW"
+)
+
+/**
+ * A wind vane's bearing in degrees: the numeric reading if there is one, else [text] as a compass
+ * point such as "NE" (or "north"). Null when it's neither, which hides the arrow.
+ */
+private fun windBearing(numeric: Double?, text: String): Double? {
+    if (numeric != null) return ((numeric % 360) + 360) % 360
+    val cleaned = text.trim().uppercase()
+    val index = compassPoints.indexOf(cleaned).takeIf { it >= 0 }
+        ?: listOf("NORTH", "EAST", "SOUTH", "WEST").indexOf(cleaned).takeIf { it >= 0 }?.times(4)
+        ?: return null
+    return index * 22.5
+}
+
+/**
+ * A compass face with north marked in red and an arrow pointing to [bearing] degrees (clockwise from
+ * north) - the way the wind is reported as coming from, as a real vane points. Null draws the face
+ * with no arrow.
+ */
+@Composable
+private fun WindVaneDial(bearing: Double?, modifier: Modifier = Modifier) {
+    val arrowColor = LocalContentColor.current
+    val neutral = arrowColor.copy(alpha = 0.3f)
+    Canvas(modifier) {
+        val stroke = 2.dp.toPx()
+        val radius = size.minDimension / 2 - stroke / 2
+        val centre = Offset(size.width / 2, size.height / 2)
+        drawCircle(neutral, radius, centre, style = Stroke(stroke))
+        // Cardinal ticks, north longer and red so the face reads at a glance.
+        for (i in 0 until 4) {
+            val angle = Math.toRadians(i * 90.0 - 90.0)
+            val cos = kotlin.math.cos(angle).toFloat()
+            val sin = kotlin.math.sin(angle).toFloat()
+            val inner = radius - (if (i == 0) 7.dp else 4.dp).toPx()
+            drawLine(
+                if (i == 0) AlertRed else neutral,
+                Offset(centre.x + cos * inner, centre.y + sin * inner),
+                Offset(centre.x + cos * radius, centre.y + sin * radius),
+                strokeWidth = (if (i == 0) 2.5.dp else 1.5.dp).toPx()
+            )
+        }
+        if (bearing != null) {
+            val tip = radius - 4.dp.toPx()
+            val head = 6.dp.toPx()
+            rotate(bearing.toFloat(), centre) {
+                // Drawn pointing straight up (north), then rotated to the bearing.
+                drawLine(
+                    arrowColor,
+                    Offset(centre.x, centre.y + tip * 0.75f),
+                    Offset(centre.x, centre.y - tip + head / 2),
+                    strokeWidth = 2.dp.toPx(),
+                    cap = StrokeCap.Round
+                )
+                drawPath(
+                    Path().apply {
+                        moveTo(centre.x, centre.y - tip)
+                        lineTo(centre.x - head / 2, centre.y - tip + head)
+                        lineTo(centre.x + head / 2, centre.y - tip + head)
+                        close()
+                    },
+                    arrowColor
+                )
+            }
+        }
+        drawCircle(arrowColor, 2.5.dp.toPx(), centre)
     }
 }
 

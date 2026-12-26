@@ -49,6 +49,28 @@ object JsonPath {
     }
 
     /** Parses an ISO-8601 timestamp (e.g. Zigbee2MQTT's "last_seen") to epoch millis, or null. */
+    /**
+     * Every dot path [extract] could read from [rawPayload] - leaf values of nested objects, e.g.
+     * "temperature" or "state.battery" - for the add-tile screen's field suggestions. Empty when the
+     * payload isn't a JSON object.
+     */
+    fun fieldPaths(rawPayload: String): List<String> = try {
+        val root = synchronized(parseCache) {
+            parseCache[rawPayload] ?: Json.parseToJsonElement(rawPayload).also { parseCache[rawPayload] = it }
+        }
+        val paths = mutableListOf<String>()
+        fun walk(obj: JsonObject, prefix: String) {
+            for ((key, value) in obj) {
+                val path = if (prefix.isEmpty()) key else "$prefix.$key"
+                if (value is JsonObject && value.isNotEmpty()) walk(value, path) else paths += path
+            }
+        }
+        (root as? JsonObject)?.let { walk(it, "") }
+        paths
+    } catch (_: Exception) {
+        emptyList()
+    }
+
     fun parseIso8601(value: String): Long? = try {
         Instant.parse(value).toEpochMilli()
     } catch (_: Exception) {

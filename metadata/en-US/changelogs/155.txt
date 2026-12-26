@@ -1,0 +1,1 @@
+- New WIND_VANE tile icon: a wind direction tile with it shows a compass with an arrow pointing to the bearing, in degrees or as a compass point such as "NE". Wind direction fields now pick it (and °) automatically.

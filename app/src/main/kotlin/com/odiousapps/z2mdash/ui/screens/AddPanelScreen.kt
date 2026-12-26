@@ -36,6 +36,7 @@ import androidx.compose.material3.TextButton
 import androidx.compose.material3.TopAppBar
 import androidx.compose.runtime.Composable
 import androidx.compose.runtime.collectAsState
+import androidx.compose.runtime.derivedStateOf
 import androidx.compose.runtime.getValue
 import androidx.compose.runtime.mutableStateOf
 import androidx.compose.runtime.remember
@@ -59,6 +60,7 @@ import com.odiousapps.z2mdash.data.publishAppTopicForClusterIfMissing
 import com.odiousapps.z2mdash.data.pushClusterRenameForAutoConfiguredDevices
 import com.odiousapps.z2mdash.data.pushLabelUpdateIfAutoConfigured
 import com.odiousapps.z2mdash.data.pushPanelClusterOverrideIfAutoConfigured
+import com.odiousapps.z2mdash.ui.components.SuggestingTextField
 import com.odiousapps.z2mdash.ui.components.iconFor
 import com.odiousapps.z2mdash.data.pushPanelDetailsIfAutoConfigured
 import com.odiousapps.z2mdash.data.pushPanelRemovalIfAutoConfigured
@@ -176,6 +178,33 @@ fun AddPanelScreen(navController: NavController, groupId: String, panelId: Strin
 
     // Button field
     var buttonPayload by remember(existing) { mutableStateOf((existing as? Panel.Button)?.payload ?: "") }
+
+    // Suggestions for the topic and JSON field boxes, from what this broker has already sent.
+    // derivedStateOf so a busy broker's every message doesn't recompose the form - only a new topic
+    // (or a changed set of fields) does.
+    val payloadsState = app.connectionManager.latestPayloads.collectAsState()
+    val knownTopics by remember(selectedBrokerId) {
+        derivedStateOf {
+            val prefix = "$selectedBrokerId|"
+            payloadsState.value.keys.filter { it.startsWith(prefix) }.map { it.removePrefix(prefix) }.sorted()
+        }
+    }
+    // Zigbee2MQTT takes commands on "<device>/set" - offer that for every device topic seen.
+    val commandTopicSuggestions by remember {
+        derivedStateOf {
+            knownTopics.filterNot { it.endsWith("/app") || it.endsWith("/set") || it.contains("/bridge") }
+                .map { "$it/set" } + knownTopics
+        }
+    }
+    @Composable
+    fun fieldsOf(fieldTopic: String): List<String> {
+        val fields by remember(selectedBrokerId, fieldTopic) {
+            derivedStateOf {
+                payloadsState.value["$selectedBrokerId|${fieldTopic.trim()}"]?.let { JsonPath.fieldPaths(it) } ?: emptyList()
+            }
+        }
+        return fields
+    }
 
     Scaffold(
         modifier = Modifier.imePadding(),
@@ -399,8 +428,9 @@ fun AddPanelScreen(navController: NavController, groupId: String, panelId: Strin
                 when (panelType) {
                     "Sensor" -> {
                         Spacer(Modifier.height(16.dp))
-                        OutlinedTextField(
+                        SuggestingTextField(
                             value = topic,
+                            suggestions = knownTopics,
                             onValueChange = { topic = it },
                             label = { Text(stringResource(R.string.panel_topic)) },
                             placeholder = { Text(stringResource(R.string.panel_topic_hint)) },
@@ -408,8 +438,9 @@ fun AddPanelScreen(navController: NavController, groupId: String, panelId: Strin
                             modifier = Modifier.fillMaxWidth().clearFocusOnBack()
                         )
                         Spacer(Modifier.height(16.dp))
-                        OutlinedTextField(
+                        SuggestingTextField(
                             value = jsonPath,
+                            suggestions = fieldsOf(topic),
                             onValueChange = { newPath ->
                                 val oldPath = jsonPath
                                 jsonPath = newPath
@@ -472,8 +503,9 @@ fun AddPanelScreen(navController: NavController, groupId: String, panelId: Strin
                             Switch(checked = editableValue, onCheckedChange = { editableValue = it })
                         }
                         Spacer(Modifier.height(16.dp))
-                        OutlinedTextField(
+                        SuggestingTextField(
                             value = idealRangeTopic,
+                            suggestions = knownTopics,
                             onValueChange = { idealRangeTopic = it },
                             label = { Text(stringResource(R.string.panel_ideal_topic)) },
                             placeholder = { Text(stringResource(R.string.panel_ideal_topic_hint)) },
@@ -483,16 +515,18 @@ fun AddPanelScreen(navController: NavController, groupId: String, panelId: Strin
                         if (idealRangeTopic.isNotBlank()) {
                             Spacer(Modifier.height(8.dp))
                             Row(modifier = Modifier.fillMaxWidth()) {
-                                OutlinedTextField(
+                                SuggestingTextField(
                                     value = idealMinPath,
+                                    suggestions = fieldsOf(idealRangeTopic),
                                     onValueChange = { idealMinPath = it },
                                     label = { Text(stringResource(R.string.panel_min_field)) },
                                     keyboardOptions = tvAwareKeyboardOptions(),
                                     modifier = Modifier.weight(1f).clearFocusOnBack()
                                 )
                                 Spacer(Modifier.width(8.dp))
-                                OutlinedTextField(
+                                SuggestingTextField(
                                     value = idealMaxPath,
+                                    suggestions = fieldsOf(idealRangeTopic),
                                     onValueChange = { idealMaxPath = it },
                                     label = { Text(stringResource(R.string.panel_max_field)) },
                                     keyboardOptions = tvAwareKeyboardOptions(),
@@ -511,8 +545,9 @@ fun AddPanelScreen(navController: NavController, groupId: String, panelId: Strin
                     }
                     "Toggle" -> {
                         Spacer(Modifier.height(16.dp))
-                        OutlinedTextField(
+                        SuggestingTextField(
                             value = commandTopic,
+                            suggestions = commandTopicSuggestions,
                             onValueChange = { commandTopic = it },
                             label = { Text(stringResource(R.string.panel_command_topic)) },
                             placeholder = { Text(stringResource(R.string.panel_command_topic_hint_toggle)) },
@@ -538,8 +573,9 @@ fun AddPanelScreen(navController: NavController, groupId: String, panelId: Strin
                             )
                         }
                         Spacer(Modifier.height(16.dp))
-                        OutlinedTextField(
+                        SuggestingTextField(
                             value = stateTopic,
+                            suggestions = knownTopics,
                             onValueChange = { stateTopic = it },
                             label = { Text(stringResource(R.string.panel_state_topic)) },
                             placeholder = { Text(stringResource(R.string.panel_state_topic_hint)) },
@@ -547,8 +583,9 @@ fun AddPanelScreen(navController: NavController, groupId: String, panelId: Strin
                             modifier = Modifier.fillMaxWidth().clearFocusOnBack()
                         )
                         Spacer(Modifier.height(16.dp))
-                        OutlinedTextField(
+                        SuggestingTextField(
                             value = stateJsonPath,
+                            suggestions = fieldsOf(stateTopic),
                             onValueChange = { stateJsonPath = it },
                             label = { Text(stringResource(R.string.panel_state_field)) },
                             placeholder = { Text(stringResource(R.string.panel_state_field_hint)) },
@@ -559,8 +596,9 @@ fun AddPanelScreen(navController: NavController, groupId: String, panelId: Strin
                     else -> {
                         // Button
                         Spacer(Modifier.height(16.dp))
-                        OutlinedTextField(
+                        SuggestingTextField(
                             value = commandTopic,
+                            suggestions = commandTopicSuggestions,
                             onValueChange = { commandTopic = it },
                             label = { Text(stringResource(R.string.panel_command_topic)) },
                             placeholder = { Text(stringResource(R.string.panel_command_topic_hint_button)) },

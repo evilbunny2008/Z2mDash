@@ -1079,7 +1079,12 @@ object SensorDiscovery {
         return deviceConfig.controls.any { it.id == null || (!it.cluster.isNullOrBlank() && it.clusterId == null) }
     }
 
+    // e.g. "wind_direction" or "winddir" - not a bare "direction", which covers/fans use too.
+    private fun isWindDirectionKey(key: String): Boolean =
+        key.contains("wind", ignoreCase = true) && key.contains("dir", ignoreCase = true)
+
     fun suggestedIcon(key: String): TileIcon = when {
+        isWindDirectionKey(key) -> TileIcon.WIND_VANE
         key.contains("fertility", ignoreCase = true) -> TileIcon.SEEDLING
         key.contains("pressure", ignoreCase = true) -> TileIcon.BAROMETER
         key.contains("liquid_level", ignoreCase = true) -> TileIcon.TANK
@@ -1112,6 +1117,7 @@ object SensorDiscovery {
     }
 
     fun suggestedUnit(key: String): String = when {
+        isWindDirectionKey(key) -> "\u00b0"
         key.contains("temperature", ignoreCase = true) -> "\u00b0C"
         key.contains("humidity", ignoreCase = true) -> "%"
         key.contains("moisture", ignoreCase = true) -> "%"

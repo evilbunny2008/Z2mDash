@@ -49,7 +49,9 @@ enum class TileIcon {
     CONTACT, LOCK, WATER_LEAK, SMOKE, GAS, VIBRATION, AIR_QUALITY, SIREN, WARNING,
     BUTTON, OUTLET, ENERGY, COLOR, COVER, CLIMATE, FAN, ROUTER, VALVE, DOORBELL, TAP, COUNTDOWN, SEEDLING, TANK,
     // Draws as a barometer dial rather than a plain glyph - see SensorTile's BarometerDial.
-    BAROMETER
+    BAROMETER,
+    // Draws as a compass with an arrow at the reported bearing - see SensorTile's WindVaneDial.
+    WIND_VANE
 }
 
 @Serializable
