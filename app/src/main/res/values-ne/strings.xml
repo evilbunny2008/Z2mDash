@@ -426,6 +426,24 @@
 	<string name="terminal_title">टर्मिनल</string>
 	<string name="tile_presence_clear">कोही छैन</string>
 	<string name="tile_presence_detected">पत्ता लाग्यो</string>
+	<string-array name="tile_wind_compass_points">
+		<item>उ</item>
+		<item>उउपू</item>
+		<item>उपू</item>
+		<item>पूउपू</item>
+		<item>पू</item>
+		<item>पूदपू</item>
+		<item>दपू</item>
+		<item>ददपू</item>
+		<item>द</item>
+		<item>ददप</item>
+		<item>दप</item>
+		<item>पदप</item>
+		<item>प</item>
+		<item>पउप</item>
+		<item>उप</item>
+		<item>उउप</item>
+	</string-array>
 	<string name="watering_channel">पानी हाल्ने अलर्टहरू</string>
 	<string name="watering_channel_desc">आर्द्रता सेन्सर बढ्दै जाँदा आफ्नो उपयुक्त दायराको बीचमा पुग्दा कम्पन गर्छ र घण्टी बजाउँछ (अलार्म भोल्युममार्फत ठूलो स्वरमा)</string>
 	<string name="watering_notif_test_text">पानी हाल्ने अलर्ट सूचना यस्तो देखिन्छ</string>

@@ -426,6 +426,24 @@
 	<string name="terminal_title">Terminala</string>
 	<string name="tile_presence_clear">Libre</string>
 	<string name="tile_presence_detected">Detektatuta</string>
+	<string-array name="tile_wind_compass_points">
+		<item>I</item>
+		<item>IIE</item>
+		<item>IE</item>
+		<item>EIE</item>
+		<item>E</item>
+		<item>EHE</item>
+		<item>HE</item>
+		<item>HHE</item>
+		<item>H</item>
+		<item>HHM</item>
+		<item>HM</item>
+		<item>MHM</item>
+		<item>M</item>
+		<item>MIM</item>
+		<item>IM</item>
+		<item>IIM</item>
+	</string-array>
 	<string name="watering_channel">Ureztatze alertak</string>
 	<string name="watering_channel_desc">Dar–dar egin eta jotzen du (ozen, alarmaren bolumenarekin) hezetasun sentsore bat igotzean bere tarte idealaren erdira iristen denean</string>
 	<string name="watering_notif_test_text">Horrela ikusten da ureztatze alerta jakinarazpen bat</string>

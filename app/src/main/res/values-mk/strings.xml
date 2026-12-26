@@ -426,6 +426,24 @@
 	<string name="terminal_title">Терминал</string>
 	<string name="tile_presence_clear">Слободно</string>
 	<string name="tile_presence_detected">Откриено</string>
+	<string-array name="tile_wind_compass_points">
+		<item>С</item>
+		<item>ССИ</item>
+		<item>СИ</item>
+		<item>ИСИ</item>
+		<item>И</item>
+		<item>ИЈИ</item>
+		<item>ЈИ</item>
+		<item>ЈЈИ</item>
+		<item>Ј</item>
+		<item>ЈЈЗ</item>
+		<item>ЈЗ</item>
+		<item>ЗЈЗ</item>
+		<item>З</item>
+		<item>ЗСЗ</item>
+		<item>СЗ</item>
+		<item>ССЗ</item>
+	</string-array>
 	<string name="watering_channel">Предупредувања за полевање</string>
 	<string name="watering_channel_desc">Вибрира и ѕвони (гласно, преку јачината на алармот) кога сензор за влажност при растење ќе ја достигне средината на својот идеален опсег</string>
 	<string name="watering_notif_test_text">Вака изгледа известување за полевање</string>

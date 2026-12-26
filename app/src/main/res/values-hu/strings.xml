@@ -426,6 +426,24 @@
 	<string name="terminal_title">Terminál</string>
 	<string name="tile_presence_clear">Üres</string>
 	<string name="tile_presence_detected">Észlelve</string>
+	<string-array name="tile_wind_compass_points">
+		<item>É</item>
+		<item>ÉÉK</item>
+		<item>ÉK</item>
+		<item>KÉK</item>
+		<item>K</item>
+		<item>KDK</item>
+		<item>DK</item>
+		<item>DDK</item>
+		<item>D</item>
+		<item>DDNy</item>
+		<item>DNy</item>
+		<item>NyDNy</item>
+		<item>Ny</item>
+		<item>NyÉNy</item>
+		<item>ÉNy</item>
+		<item>ÉÉNy</item>
+	</string-array>
 	<string name="watering_channel">Öntözési riasztások</string>
 	<string name="watering_channel_desc">Rezeg és hangjelzést ad (hangosan, a riasztási hangerőn), amikor egy nedvességérzékelő emelkedés közben eléri az ideális tartománya közepét</string>
 	<string name="watering_notif_test_text">Így néz ki egy öntözési riasztás értesítése</string>

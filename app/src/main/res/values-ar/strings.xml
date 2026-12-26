@@ -482,6 +482,24 @@
 	<string name="terminal_title">صالة</string>
 	<string name="tile_presence_clear">لا أحد</string>
 	<string name="tile_presence_detected">مُكتَشَف</string>
+	<string-array name="tile_wind_compass_points">
+		<item>ش</item>
+		<item>ش ش ق</item>
+		<item>ش ق</item>
+		<item>ق ش ق</item>
+		<item>ق</item>
+		<item>ق ج ق</item>
+		<item>ج ق</item>
+		<item>ج ج ق</item>
+		<item>ج</item>
+		<item>ج ج غ</item>
+		<item>ج غ</item>
+		<item>غ ج غ</item>
+		<item>غ</item>
+		<item>غ ش غ</item>
+		<item>ش غ</item>
+		<item>ش ش غ</item>
+	</string-array>
 	<string name="watering_channel">تنبيهات الري</string>
 	<string name="watering_channel_desc">يهتز ويصدر صوتًا (بصوت عالٍ، عبر مستوى صوت المنبه) عندما يصل مستشعر الرطوبة إلى منتصف نطاقه المثالي أثناء الارتفاع</string>
 	<string name="watering_notif_test_text">هذا ما يبدو عليه إشعار تنبيه الري</string>

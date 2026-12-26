@@ -1,0 +1,1 @@
+- Wind direction tiles now show a compass point such as "NNW" under the vane instead of the bearing in degrees.

@@ -426,6 +426,24 @@
 	<string name="terminal_title">Terminal</string>
 	<string name="tile_presence_clear">Fri</string>
 	<string name="tile_presence_detected">Registreret</string>
+	<string-array name="tile_wind_compass_points">
+		<item>N</item>
+		<item>NNØ</item>
+		<item>NØ</item>
+		<item>ØNØ</item>
+		<item>Ø</item>
+		<item>ØSØ</item>
+		<item>SØ</item>
+		<item>SSØ</item>
+		<item>S</item>
+		<item>SSV</item>
+		<item>SV</item>
+		<item>VSV</item>
+		<item>V</item>
+		<item>VNV</item>
+		<item>NV</item>
+		<item>NNV</item>
+	</string-array>
 	<string name="watering_channel">Vandingsadvarsler</string>
 	<string name="watering_channel_desc">Vibrerer og afspiller klokkespil (højt, via alarmlydstyrken), når en fugtsensor når midten af sit ideelle område under stigning</string>
 	<string name="watering_notif_test_text">Sådan ser en notifikation om vanding ud</string>

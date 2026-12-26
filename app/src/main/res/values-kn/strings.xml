@@ -426,6 +426,24 @@
 	<string name="terminal_title">ಟರ್ಮಿನಲ್</string>
 	<string name="tile_presence_clear">ಯಾರೂ ಇಲ್ಲ</string>
 	<string name="tile_presence_detected">ಪತ್ತೆಯಾಗಿದೆ</string>
+	<string-array name="tile_wind_compass_points">
+		<item>ಉ</item>
+		<item>ಉಉಪೂ</item>
+		<item>ಉಪೂ</item>
+		<item>ಪೂಉಪೂ</item>
+		<item>ಪೂ</item>
+		<item>ಪೂದಪೂ</item>
+		<item>ದಪೂ</item>
+		<item>ದದಪೂ</item>
+		<item>ದ</item>
+		<item>ದದಪ</item>
+		<item>ದಪ</item>
+		<item>ಪದಪ</item>
+		<item>ಪ</item>
+		<item>ಪಉಪ</item>
+		<item>ಉಪ</item>
+		<item>ಉಉಪ</item>
+	</string-array>
 	<string name="watering_channel">ನೀರುಣಿಸುವ ಎಚ್ಚರಿಕೆಗಳು</string>
 	<string name="watering_channel_desc">ತೇವಾಂಶ ಸೆನ್ಸರ್ ಏರುತ್ತಿರುವಾಗ ತನ್ನ ಆದರ್ಶ ವ್ಯಾಪ್ತಿಯ ಮಧ್ಯವನ್ನು ತಲುಪಿದಾಗ ಕಂಪಿಸುತ್ತದೆ ಮತ್ತು ಚೈಮ್ ಧ್ವನಿ ಮಾಡುತ್ತದೆ (ಅಲಾರಂ ವಾಲ್ಯೂಮ್ ಮೂಲಕ ಜೋರಾಗಿ)</string>
 	<string name="watering_notif_test_text">ನೀರುಣಿಸುವ ಎಚ್ಚರಿಕೆ ಅಧಿಸೂಚನೆ ಹೀಗೆ ಕಾಣುತ್ತದೆ</string>

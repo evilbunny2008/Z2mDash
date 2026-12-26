@@ -454,6 +454,24 @@
 	<string name="terminal_title">Terminál</string>
 	<string name="tile_presence_clear">Volno</string>
 	<string name="tile_presence_detected">Detekováno</string>
+	<string-array name="tile_wind_compass_points">
+		<item>S</item>
+		<item>SSV</item>
+		<item>SV</item>
+		<item>VSV</item>
+		<item>V</item>
+		<item>VJV</item>
+		<item>JV</item>
+		<item>JJV</item>
+		<item>J</item>
+		<item>JJZ</item>
+		<item>JZ</item>
+		<item>ZJZ</item>
+		<item>Z</item>
+		<item>ZSZ</item>
+		<item>SZ</item>
+		<item>SSZ</item>
+	</string-array>
 	<string name="watering_channel">Upozornění na zalévání</string>
 	<string name="watering_channel_desc">Zavibruje a zazvoní (nahlas, přes hlasitost budíku), když vlhkost na senzoru při stoupání dosáhne středu jeho ideálního rozsahu</string>
 	<string name="watering_notif_test_text">Takto vypadá oznámení o zalévání</string>

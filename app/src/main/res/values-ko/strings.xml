@@ -412,6 +412,24 @@
 	<string name="terminal_title">터미널</string>
 	<string name="tile_presence_clear">감지 없음</string>
 	<string name="tile_presence_detected">감지됨</string>
+	<string-array name="tile_wind_compass_points">
+		<item>북</item>
+		<item>북북동</item>
+		<item>북동</item>
+		<item>동북동</item>
+		<item>동</item>
+		<item>동남동</item>
+		<item>남동</item>
+		<item>남남동</item>
+		<item>남</item>
+		<item>남남서</item>
+		<item>남서</item>
+		<item>서남서</item>
+		<item>서</item>
+		<item>서북서</item>
+		<item>북서</item>
+		<item>북북서</item>
+	</string-array>
 	<string name="watering_channel">물주기 알림</string>
 	<string name="watering_channel_desc">수분 센서 값이 상승하면서 적정 범위의 중간에 도달하면 진동과 알림음을 울립니다(알람 볼륨으로 크게)</string>
 	<string name="watering_notif_test_text">물주기 알림은 이렇게 표시됩니다</string>

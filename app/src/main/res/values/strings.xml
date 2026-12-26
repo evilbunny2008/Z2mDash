@@ -430,6 +430,26 @@
 	<string name="terminal_title">Terminal</string>
 	<string name="tile_presence_clear">Clear</string>
 	<string name="tile_presence_detected">Detected</string>
+	<!-- Wind vane tile: the 16 compass points clockwise from north (N, NNE, NE … NNW) - keep the
+	     order and keep each one short, it's shown under a small compass. -->
+	<string-array name="tile_wind_compass_points">
+		<item>N</item>
+		<item>NNE</item>
+		<item>NE</item>
+		<item>ENE</item>
+		<item>E</item>
+		<item>ESE</item>
+		<item>SE</item>
+		<item>SSE</item>
+		<item>S</item>
+		<item>SSW</item>
+		<item>SW</item>
+		<item>WSW</item>
+		<item>W</item>
+		<item>WNW</item>
+		<item>NW</item>
+		<item>NNW</item>
+	</string-array>
 	<string name="watering_channel">Watering alerts</string>
 	<string name="watering_channel_desc">Vibrates and chimes (loudly, via the alarm volume) when a moisture sensor reaches the middle of its ideal range while rising</string>
 	<string name="watering_notif_test_text">This is what a watering alert notification looks like</string>

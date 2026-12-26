@@ -426,6 +426,24 @@
 	<string name="terminal_title">Терминал</string>
 	<string name="tile_presence_clear">Няма никого</string>
 	<string name="tile_presence_detected">Открито</string>
+	<string-array name="tile_wind_compass_points">
+		<item>С</item>
+		<item>ССИ</item>
+		<item>СИ</item>
+		<item>ИСИ</item>
+		<item>И</item>
+		<item>ИЮИ</item>
+		<item>ЮИ</item>
+		<item>ЮЮИ</item>
+		<item>Ю</item>
+		<item>ЮЮЗ</item>
+		<item>ЮЗ</item>
+		<item>ЗЮЗ</item>
+		<item>З</item>
+		<item>ЗСЗ</item>
+		<item>СЗ</item>
+		<item>ССЗ</item>
+	</string-array>
 	<string name="watering_channel">Сигнали за поливане</string>
 	<string name="watering_channel_desc">Вибрира и звъни (силно, чрез силата на звука на алармата), когато сензор за влажност достигне средата на идеалния си диапазон при покачване</string>
 	<string name="watering_notif_test_text">Така изглежда известие за сигнал за поливане</string>

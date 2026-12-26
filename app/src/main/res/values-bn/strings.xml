@@ -426,6 +426,24 @@
 	<string name="terminal_title">টার্মিনাল</string>
 	<string name="tile_presence_clear">শনাক্ত হয়নি</string>
 	<string name="tile_presence_detected">সনাক্ত করা হয়েছে</string>
+	<string-array name="tile_wind_compass_points">
+		<item>উ</item>
+		<item>উউপূ</item>
+		<item>উপূ</item>
+		<item>পূউপূ</item>
+		<item>পূ</item>
+		<item>পূদপূ</item>
+		<item>দপূ</item>
+		<item>দদপূ</item>
+		<item>দ</item>
+		<item>দদপ</item>
+		<item>দপ</item>
+		<item>পদপ</item>
+		<item>প</item>
+		<item>পউপ</item>
+		<item>উপ</item>
+		<item>উউপ</item>
+	</string-array>
 	<string name="watering_channel">জল দেওয়ার সতর্কতা</string>
 	<string name="watering_channel_desc">যখন আর্দ্রতা সেন্সর উপরে উঠার সময় তার আদর্শ পরিসরের মাঝখানে পৌঁছে তখন কম্পন এবং ঘামি (জোরে, অ্যালার্ম ভলিউমের মাধ্যমে)</string>
 	<string name="watering_notif_test_text">এটি একটি জল সতর্কতা বিজ্ঞপ্তি মত দেখায় কি</string>

@@ -1,0 +1,1 @@
+- Wind direction compass points are now translated, e.g. "NO" in German or "北東" in Japanese.

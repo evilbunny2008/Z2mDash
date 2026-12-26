@@ -426,6 +426,24 @@
 	<string name="terminal_title">टर्मिनल</string>
 	<string name="tile_presence_clear">खाली</string>
 	<string name="tile_presence_detected">पता चला</string>
+	<string-array name="tile_wind_compass_points">
+		<item>उ</item>
+		<item>उउपू</item>
+		<item>उपू</item>
+		<item>पूउपू</item>
+		<item>पू</item>
+		<item>पूदपू</item>
+		<item>दपू</item>
+		<item>ददपू</item>
+		<item>द</item>
+		<item>ददप</item>
+		<item>दप</item>
+		<item>पदप</item>
+		<item>प</item>
+		<item>पउप</item>
+		<item>उप</item>
+		<item>उउप</item>
+	</string-array>
 	<string name="watering_channel">पानी देने की चेतावनी</string>
 	<string name="watering_channel_desc">जब नमी सेंसर ऊपर उठते समय अपनी आदर्श सीमा के मध्य तक पहुंचता है तो कंपन और झंकार (जोर से, अलार्म वॉल्यूम के माध्यम से) बजती है</string>
 	<string name="watering_notif_test_text">वाटरिंग अलर्ट अधिसूचना कुछ इस तरह दिखती है</string>

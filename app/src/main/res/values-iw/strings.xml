@@ -440,6 +440,24 @@
 	<string name="terminal_title">מסוף</string>
 	<string name="tile_presence_clear">פנוי</string>
 	<string name="tile_presence_detected">זוהה</string>
+	<string-array name="tile_wind_compass_points">
+		<item>צ</item>
+		<item>צ-צמז</item>
+		<item>צמז</item>
+		<item>מז-צמז</item>
+		<item>מז</item>
+		<item>מז-דמז</item>
+		<item>דמז</item>
+		<item>ד-דמז</item>
+		<item>ד</item>
+		<item>ד-דמע</item>
+		<item>דמע</item>
+		<item>מע-דמע</item>
+		<item>מע</item>
+		<item>מע-צמע</item>
+		<item>צמע</item>
+		<item>צ-צמע</item>
+	</string-array>
 	<string name="watering_channel">התראות השקיה</string>
 	<string name="watering_channel_desc">רוטט ומצלצל (בעוצמה, דרך עוצמת השעון המעורר) כאשר חיישן לחות מגיע לאמצע הטווח האידיאלי שלו בזמן עלייה</string>
 	<string name="watering_notif_test_text">כך נראית התראת השקיה</string>

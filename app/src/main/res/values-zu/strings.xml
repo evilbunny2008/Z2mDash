@@ -426,6 +426,24 @@
 	<string name="terminal_title">Itheminali</string>
 	<string name="tile_presence_clear">Akukho muntu</string>
 	<string name="tile_presence_detected">Kutholakele</string>
+	<string-array name="tile_wind_compass_points">
+		<item>N</item>
+		<item>NNE</item>
+		<item>NE</item>
+		<item>ENE</item>
+		<item>E</item>
+		<item>ESE</item>
+		<item>SE</item>
+		<item>SSE</item>
+		<item>S</item>
+		<item>SSW</item>
+		<item>SW</item>
+		<item>WSW</item>
+		<item>W</item>
+		<item>WNW</item>
+		<item>NW</item>
+		<item>NNW</item>
+	</string-array>
 	<string name="watering_channel">Izexwayiso zokunisela</string>
 	<string name="watering_channel_desc">Iyadlidliza futhi ikhale (kakhulu, ngevolumu ye–alamu) uma inzwa yomswakama ifinyelela phakathi kwebanga layo elifanele ngenkathi ikhuphuka</string>
 	<string name="watering_notif_test_text">Nansi indlela isaziso sesexwayiso sokunisela esibukeka ngayo</string>

@@ -440,6 +440,24 @@
 	<string name="terminal_title">terminal</string>
 	<string name="tile_presence_clear">Livre</string>
 	<string name="tile_presence_detected">Detectado</string>
+	<string-array name="tile_wind_compass_points">
+		<item>N</item>
+		<item>NNE</item>
+		<item>NE</item>
+		<item>ENE</item>
+		<item>L</item>
+		<item>ESE</item>
+		<item>SE</item>
+		<item>SSE</item>
+		<item>S</item>
+		<item>SSO</item>
+		<item>SO</item>
+		<item>OSO</item>
+		<item>O</item>
+		<item>ONO</item>
+		<item>NO</item>
+		<item>NNO</item>
+	</string-array>
 	<string name="watering_channel">Alertas de rega</string>
 	<string name="watering_channel_desc">Vibra e soa (alto, através do volume do alarme) quando um sensor de umidade atinge o meio de sua faixa ideal enquanto sobe</string>
 	<string name="watering_notif_test_text">Esta é a aparência de uma notificação de alerta de rega</string>

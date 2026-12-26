@@ -426,6 +426,24 @@
 	<string name="terminal_title">Terminal</string>
 	<string name="tile_presence_clear">Walang tao</string>
 	<string name="tile_presence_detected">May natukoy</string>
+	<string-array name="tile_wind_compass_points">
+		<item>N</item>
+		<item>NNE</item>
+		<item>NE</item>
+		<item>ENE</item>
+		<item>E</item>
+		<item>ESE</item>
+		<item>SE</item>
+		<item>SSE</item>
+		<item>S</item>
+		<item>SSW</item>
+		<item>SW</item>
+		<item>WSW</item>
+		<item>W</item>
+		<item>WNW</item>
+		<item>NW</item>
+		<item>NNW</item>
+	</string-array>
 	<string name="watering_channel">Mga alerto sa pagdidilig</string>
 	<string name="watering_channel_desc">Nagva-vibrate at tumutunog (malakas, gamit ang volume ng alarma) kapag naabot ng moisture sensor ang gitna ng ideal na saklaw nito habang tumataas</string>
 	<string name="watering_notif_test_text">Ganito ang hitsura ng notification ng alerto sa pagdidilig</string>

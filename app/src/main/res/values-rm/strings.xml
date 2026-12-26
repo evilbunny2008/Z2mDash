@@ -426,6 +426,24 @@
 	<string name="terminal_title">Terminal</string>
 	<string name="tile_presence_clear">Liber</string>
 	<string name="tile_presence_detected">Percurschì</string>
+	<string-array name="tile_wind_compass_points">
+		<item>N</item>
+		<item>NNO</item>
+		<item>NO</item>
+		<item>ONO</item>
+		<item>O</item>
+		<item>OSO</item>
+		<item>SO</item>
+		<item>SSO</item>
+		<item>S</item>
+		<item>SSV</item>
+		<item>SV</item>
+		<item>VSV</item>
+		<item>V</item>
+		<item>VNV</item>
+		<item>NV</item>
+		<item>NNV</item>
+	</string-array>
 	<string name="watering_channel">Avertiments d’adaquar</string>
 	<string name="watering_channel_desc">Vibrescha e suna (ferm, via il volumen da l’alarm) cur ch’in sensor d’umiditad cuntanscha il mez da ses interval ideal durant ch’el crescha</string>
 	<string name="watering_notif_test_text">Uschia vesa ora ina notificaziun d’avertiment d’adaquar</string>

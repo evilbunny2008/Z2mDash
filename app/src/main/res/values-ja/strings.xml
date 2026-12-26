@@ -412,6 +412,24 @@
 	<string name="terminal_title">ターミナル</string>
 	<string name="tile_presence_clear">クリア</string>
 	<string name="tile_presence_detected">検出されました</string>
+	<string-array name="tile_wind_compass_points">
+		<item>北</item>
+		<item>北北東</item>
+		<item>北東</item>
+		<item>東北東</item>
+		<item>東</item>
+		<item>東南東</item>
+		<item>南東</item>
+		<item>南南東</item>
+		<item>南</item>
+		<item>南南西</item>
+		<item>南西</item>
+		<item>西南西</item>
+		<item>西</item>
+		<item>西北西</item>
+		<item>北西</item>
+		<item>北北西</item>
+	</string-array>
 	<string name="watering_channel">水やりアラート</string>
 	<string name="watering_channel_desc">上昇中に水分センサーが理想的な範囲の中央に達すると、振動し、チャイムが鳴ります（アラーム音量を介して大音量で）。</string>
 	<string name="watering_notif_test_text">水やりアラート通知は次のようになります</string>

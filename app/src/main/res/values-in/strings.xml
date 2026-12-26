@@ -412,6 +412,24 @@
 	<string name="terminal_title">Terminal</string>
 	<string name="tile_presence_clear">Kosong</string>
 	<string name="tile_presence_detected">Terdeteksi</string>
+	<string-array name="tile_wind_compass_points">
+		<item>U</item>
+		<item>UUT</item>
+		<item>UT</item>
+		<item>TUT</item>
+		<item>T</item>
+		<item>TST</item>
+		<item>ST</item>
+		<item>SST</item>
+		<item>S</item>
+		<item>SSB</item>
+		<item>SB</item>
+		<item>BSB</item>
+		<item>B</item>
+		<item>BUB</item>
+		<item>UB</item>
+		<item>UUB</item>
+	</string-array>
 	<string name="watering_channel">Peringatan penyiraman</string>
 	<string name="watering_channel_desc">Bergetar dan berbunyi (dengan keras, melalui volume alarm) ketika sensor kelembaban mencapai pertengahan kisaran idealnya sambil naik</string>
 	<string name="watering_notif_test_text">Seperti inilah notifikasi peringatan penyiraman</string>

@@ -426,6 +426,24 @@
 	<string name="terminal_title">Терминал</string>
 	<string name="tile_presence_clear">Бос</string>
 	<string name="tile_presence_detected">Анықталды</string>
+	<string-array name="tile_wind_compass_points">
+		<item>С</item>
+		<item>ССШ</item>
+		<item>СШ</item>
+		<item>ШСШ</item>
+		<item>Ш</item>
+		<item>ШОШ</item>
+		<item>ОШ</item>
+		<item>ООШ</item>
+		<item>О</item>
+		<item>ООБ</item>
+		<item>ОБ</item>
+		<item>БОБ</item>
+		<item>Б</item>
+		<item>БСБ</item>
+		<item>СБ</item>
+		<item>ССБ</item>
+	</string-array>
 	<string name="watering_channel">Суару ескертулері</string>
 	<string name="watering_channel_desc">Ылғалдылық датчигі өсу кезінде тамаша ауқымының ортасына жеткенде дірілдеп, сыңғырлайды (қатты, дабыл дыбыс деңгейі арқылы)</string>
 	<string name="watering_notif_test_text">Суару ескертуі хабарландыруы осылай көрінеді</string>

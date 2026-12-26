@@ -426,6 +426,24 @@
 	<string name="terminal_title">ટર્મિનલ</string>
 	<string name="tile_presence_clear">કોઈ નથી</string>
 	<string name="tile_presence_detected">મળ્યું</string>
+	<string-array name="tile_wind_compass_points">
+		<item>ઉ</item>
+		<item>ઉઉપૂ</item>
+		<item>ઉપૂ</item>
+		<item>પૂઉપૂ</item>
+		<item>પૂ</item>
+		<item>પૂદપૂ</item>
+		<item>દપૂ</item>
+		<item>દદપૂ</item>
+		<item>દ</item>
+		<item>દદપ</item>
+		<item>દપ</item>
+		<item>પદપ</item>
+		<item>પ</item>
+		<item>પઉપ</item>
+		<item>ઉપ</item>
+		<item>ઉઉપ</item>
+	</string-array>
 	<string name="watering_channel">પાણી આપવાની ચેતવણીઓ</string>
 	<string name="watering_channel_desc">ભેજ સેન્સર વધતાં વધતાં તેની આદર્શ શ્રેણીના મધ્યભાગે પહોંચે ત્યારે વાઇબ્રેટ કરે છે અને ઘંટડી વગાડે છે (એલાર્મ વૉલ્યૂમ દ્વારા જોરથી)</string>
 	<string name="watering_notif_test_text">પાણી આપવાની ચેતવણીનું નોટિફિકેશન આવું દેખાય છે</string>

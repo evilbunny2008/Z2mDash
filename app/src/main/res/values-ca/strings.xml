@@ -440,6 +440,24 @@
 	<string name="terminal_title">Terminal</string>
 	<string name="tile_presence_clear">Lliure</string>
 	<string name="tile_presence_detected">Detectat</string>
+	<string-array name="tile_wind_compass_points">
+		<item>N</item>
+		<item>NNE</item>
+		<item>NE</item>
+		<item>ENE</item>
+		<item>E</item>
+		<item>ESE</item>
+		<item>SE</item>
+		<item>SSE</item>
+		<item>S</item>
+		<item>SSO</item>
+		<item>SO</item>
+		<item>OSO</item>
+		<item>O</item>
+		<item>ONO</item>
+		<item>NO</item>
+		<item>NNO</item>
+	</string-array>
 	<string name="watering_channel">Alertes de reg</string>
 	<string name="watering_channel_desc">Vibra i sona (fort, amb el volum de l’alarma) quan un sensor d’humitat arriba al mig del seu interval ideal mentre puja</string>
 	<string name="watering_notif_test_text">Així és una notificació d’alerta de reg</string>

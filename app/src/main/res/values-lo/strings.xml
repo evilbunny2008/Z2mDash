@@ -412,6 +412,24 @@
 	<string name="terminal_title">ເທີມິນອນ</string>
 	<string name="tile_presence_clear">ວ່າງ</string>
 	<string name="tile_presence_detected">ກວດພົບ</string>
+	<string-array name="tile_wind_compass_points">
+		<item>N</item>
+		<item>NNE</item>
+		<item>NE</item>
+		<item>ENE</item>
+		<item>E</item>
+		<item>ESE</item>
+		<item>SE</item>
+		<item>SSE</item>
+		<item>S</item>
+		<item>SSW</item>
+		<item>SW</item>
+		<item>WSW</item>
+		<item>W</item>
+		<item>WNW</item>
+		<item>NW</item>
+		<item>NNW</item>
+	</string-array>
 	<string name="watering_channel">ການແຈ້ງເຕືອນຫົດນ້ຳ</string>
 	<string name="watering_channel_desc">ສັ່ນ ແລະ ດັງ (ດັງ, ຜ່ານລະດັບສຽງໂມງປຸກ) ເມື່ອເຊັນເຊີຄວາມຊຸ່ມມາຮອດກາງຂອງຊ່ວງທີ່ເໝາະສົມໃນຂະນະທີ່ເພີ່ມຂຶ້ນ</string>
 	<string name="watering_notif_test_text">ນີ້ຄືລັກສະນະຂອງການແຈ້ງເຕືອນຫົດນ້ຳ</string>

@@ -426,6 +426,24 @@
 	<string name="terminal_title">Терминал</string>
 	<string name="tile_presence_clear">Хоосон</string>
 	<string name="tile_presence_detected">Илэрсэн</string>
+	<string-array name="tile_wind_compass_points">
+		<item>Х</item>
+		<item>ХЗХ</item>
+		<item>ЗХ</item>
+		<item>ЗЗХ</item>
+		<item>З</item>
+		<item>ЗЗӨ</item>
+		<item>ЗӨ</item>
+		<item>ӨЗӨ</item>
+		<item>Ө</item>
+		<item>ӨБӨ</item>
+		<item>БӨ</item>
+		<item>ББӨ</item>
+		<item>Б</item>
+		<item>ББХ</item>
+		<item>БХ</item>
+		<item>ХБХ</item>
+	</string-array>
 	<string name="watering_channel">Усалгааны сануулга</string>
 	<string name="watering_channel_desc">Чийгшлийн мэдрэгч өсөж байхдаа хамгийн тохиромжтой мужийнхаа дунд хүрэх үед чичирч, хонх дуугаргана (сэрүүлгийн дууны түвшнээр чангаар)</string>
 	<string name="watering_notif_test_text">Усалгааны сануулгын мэдэгдэл ийм харагдана</string>

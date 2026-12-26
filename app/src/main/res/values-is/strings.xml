@@ -426,6 +426,24 @@
 	<string name="terminal_title">Útstöð</string>
 	<string name="tile_presence_clear">Autt</string>
 	<string name="tile_presence_detected">Greint</string>
+	<string-array name="tile_wind_compass_points">
+		<item>N</item>
+		<item>NNA</item>
+		<item>NA</item>
+		<item>ANA</item>
+		<item>A</item>
+		<item>ASA</item>
+		<item>SA</item>
+		<item>SSA</item>
+		<item>S</item>
+		<item>SSV</item>
+		<item>SV</item>
+		<item>VSV</item>
+		<item>V</item>
+		<item>VNV</item>
+		<item>NV</item>
+		<item>NNV</item>
+	</string-array>
 	<string name="watering_channel">Vökvunarviðvaranir</string>
 	<string name="watering_channel_desc">Titrar og hringir (hátt, með vekjarahljóðstyrk) þegar rakaskynjari nær miðju kjörsviðs síns á meðan hann hækkar</string>
 	<string name="watering_notif_test_text">Svona lítur vökvunartilkynning út</string>

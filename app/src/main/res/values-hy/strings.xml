@@ -426,6 +426,24 @@
 	<string name="terminal_title">Տերմինալ</string>
 	<string name="tile_presence_clear">Ազատ</string>
 	<string name="tile_presence_detected">Հայտնաբերված</string>
+	<string-array name="tile_wind_compass_points">
+		<item>Հս</item>
+		<item>ՀսՀսԱրլ</item>
+		<item>ՀսԱրլ</item>
+		<item>ԱրլՀսԱրլ</item>
+		<item>Արլ</item>
+		<item>ԱրլՀվԱրլ</item>
+		<item>ՀվԱրլ</item>
+		<item>ՀվՀվԱրլ</item>
+		<item>Հվ</item>
+		<item>ՀվՀվԱրմ</item>
+		<item>ՀվԱրմ</item>
+		<item>ԱրմՀվԱրմ</item>
+		<item>Արմ</item>
+		<item>ԱրմՀսԱրմ</item>
+		<item>ՀսԱրմ</item>
+		<item>ՀսՀսԱրմ</item>
+	</string-array>
 	<string name="watering_channel">Ջրելու զգուշացումներ</string>
 	<string name="watering_channel_desc">Թրթռում և զնգում է (բարձր՝ զարթուցիչի ձայնի ուժգնությամբ), երբ խոնավության սենսորը բարձրանալիս հասնում է իր իդեալական միջակայքի կեսին</string>
 	<string name="watering_notif_test_text">Ահա թե ինչպես է երևում ջրելու զգուշացման ծանուցումը</string>

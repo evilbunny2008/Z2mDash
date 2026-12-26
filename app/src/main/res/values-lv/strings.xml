@@ -440,6 +440,24 @@
 	<string name="terminal_title">Terminālis</string>
 	<string name="tile_presence_clear">Brīvs</string>
 	<string name="tile_presence_detected">Konstatēts</string>
+	<string-array name="tile_wind_compass_points">
+		<item>Z</item>
+		<item>ZZA</item>
+		<item>ZA</item>
+		<item>AZA</item>
+		<item>A</item>
+		<item>ADA</item>
+		<item>DA</item>
+		<item>DDA</item>
+		<item>D</item>
+		<item>DDR</item>
+		<item>DR</item>
+		<item>RDR</item>
+		<item>R</item>
+		<item>RZR</item>
+		<item>ZR</item>
+		<item>ZZR</item>
+	</string-array>
 	<string name="watering_channel">Laistīšanas brīdinājumi</string>
 	<string name="watering_channel_desc">Vibrē un iezvanās (skaļi, ar modinātāja skaļumu), kad kāpjošs mitruma sensora rādījums sasniedz sava ideālā diapazona vidu</string>
 	<string name="watering_notif_test_text">Šādi izskatās laistīšanas paziņojums</string>

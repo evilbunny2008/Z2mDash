@@ -426,6 +426,24 @@
 	<string name="terminal_title">ਟਰਮੀਨਲ</string>
 	<string name="tile_presence_clear">ਖਾਲੀ</string>
 	<string name="tile_presence_detected">ਖੋਜਿਆ ਗਿਆ</string>
+	<string-array name="tile_wind_compass_points">
+		<item>ਉ</item>
+		<item>ਉਉਪੂ</item>
+		<item>ਉਪੂ</item>
+		<item>ਪੂਉਪੂ</item>
+		<item>ਪੂ</item>
+		<item>ਪੂਦਪੂ</item>
+		<item>ਦਪੂ</item>
+		<item>ਦਦਪੂ</item>
+		<item>ਦ</item>
+		<item>ਦਦਪ</item>
+		<item>ਦਪ</item>
+		<item>ਪਦਪ</item>
+		<item>ਪ</item>
+		<item>ਪਉਪ</item>
+		<item>ਉਪ</item>
+		<item>ਉਉਪ</item>
+	</string-array>
 	<string name="watering_channel">ਪਾਣੀ ਦੇਣ ਦੀਆਂ ਚੇਤਾਵਨੀਆਂ</string>
 	<string name="watering_channel_desc">ਜਦੋਂ ਨਮੀ ਦਾ ਸੈਂਸਰ ਵਧਦੇ ਹੋਏ ਆਪਣੀ ਆਦਰਸ਼ ਰੇਂਜ ਦੇ ਵਿਚਕਾਰ ਪਹੁੰਚਦਾ ਹੈ ਤਾਂ ਵਾਈਬ੍ਰੇਟ ਅਤੇ ਚਾਈਮ ਕਰਦਾ ਹੈ (ਉੱਚੀ ਆਵਾਜ਼ ਵਿੱਚ, ਅਲਾਰਮ ਵਾਲੀਅਮ ਰਾਹੀਂ)</string>
 	<string name="watering_notif_test_text">ਪਾਣੀ ਦੇਣ ਦੀ ਚੇਤਾਵਨੀ ਸੂਚਨਾ ਇਸ ਤਰ੍ਹਾਂ ਦਿਖਾਈ ਦਿੰਦੀ ਹੈ</string>

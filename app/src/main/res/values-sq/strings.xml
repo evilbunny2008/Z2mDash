@@ -426,6 +426,24 @@
 	<string name="terminal_title">Terminali</string>
 	<string name="tile_presence_clear">E lirë</string>
 	<string name="tile_presence_detected">U zbulua</string>
+	<string-array name="tile_wind_compass_points">
+		<item>V</item>
+		<item>VVL</item>
+		<item>VL</item>
+		<item>LVL</item>
+		<item>L</item>
+		<item>LJL</item>
+		<item>JL</item>
+		<item>JJL</item>
+		<item>J</item>
+		<item>JJP</item>
+		<item>JP</item>
+		<item>PJP</item>
+		<item>P</item>
+		<item>PVP</item>
+		<item>VP</item>
+		<item>VVP</item>
+	</string-array>
 	<string name="watering_channel">Sinjalizime për ujitje</string>
 	<string name="watering_channel_desc">Dridhet dhe bie zile (fort, përmes volumit të alarmit) kur një sensor lagështie arrin mesin e intervalit të tij ideal teksa rritet</string>
 	<string name="watering_notif_test_text">Kështu duket një njoftim për ujitje</string>

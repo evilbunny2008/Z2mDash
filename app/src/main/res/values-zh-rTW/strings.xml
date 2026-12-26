@@ -412,6 +412,24 @@
 	<string name="terminal_title">終端</string>
 	<string name="tile_presence_clear">無人</string>
 	<string name="tile_presence_detected">已偵測到</string>
+	<string-array name="tile_wind_compass_points">
+		<item>北</item>
+		<item>北北東</item>
+		<item>東北</item>
+		<item>東北東</item>
+		<item>東</item>
+		<item>東南東</item>
+		<item>東南</item>
+		<item>南南東</item>
+		<item>南</item>
+		<item>南南西</item>
+		<item>西南</item>
+		<item>西南西</item>
+		<item>西</item>
+		<item>西北西</item>
+		<item>西北</item>
+		<item>北北西</item>
+	</string-array>
 	<string name="watering_channel">澆水警報</string>
 	<string name="watering_channel_desc">當溼度感測器在上升過程中達到理想範圍的中間位置時，會振動並發出提示音（透過警報音量發出響亮的聲音）</string>
 	<string name="watering_notif_test_text">這就是澆水警報通知的樣子</string>

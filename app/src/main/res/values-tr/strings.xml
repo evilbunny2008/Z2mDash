@@ -426,6 +426,24 @@
 	<string name="terminal_title">terminal</string>
 	<string name="tile_presence_clear">Boş</string>
 	<string name="tile_presence_detected">Algılandı</string>
+	<string-array name="tile_wind_compass_points">
+		<item>K</item>
+		<item>KKD</item>
+		<item>KD</item>
+		<item>DKD</item>
+		<item>D</item>
+		<item>DGD</item>
+		<item>GD</item>
+		<item>GGD</item>
+		<item>G</item>
+		<item>GGB</item>
+		<item>GB</item>
+		<item>BGB</item>
+		<item>B</item>
+		<item>BKB</item>
+		<item>KB</item>
+		<item>KKB</item>
+	</string-array>
 	<string name="watering_channel">Sulama uyarıları</string>
 	<string name="watering_channel_desc">Nem sensörü yükselirken ideal aralığının ortasına ulaştığında titreşir ve çan sesi çıkarır (alarm ses seviyesi aracılığıyla yüksek sesle)</string>
 	<string name="watering_notif_test_text">Sulama uyarısı bildirimi böyle görünür</string>

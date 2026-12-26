@@ -426,6 +426,24 @@
 	<string name="terminal_title">Терминал</string>
 	<string name="tile_presence_clear">Бош</string>
 	<string name="tile_presence_detected">Аныкталды</string>
+	<string-array name="tile_wind_compass_points">
+		<item>С</item>
+		<item>ССВ</item>
+		<item>СВ</item>
+		<item>ВСВ</item>
+		<item>В</item>
+		<item>ВЮВ</item>
+		<item>ЮВ</item>
+		<item>ЮЮВ</item>
+		<item>Ю</item>
+		<item>ЮЮЗ</item>
+		<item>ЮЗ</item>
+		<item>ЗЮЗ</item>
+		<item>З</item>
+		<item>ЗСЗ</item>
+		<item>СЗ</item>
+		<item>ССЗ</item>
+	</string-array>
 	<string name="watering_channel">Сугаруу эскертүүлөрү</string>
 	<string name="watering_channel_desc">Нымдуулук сенсору көтөрүлүп жатканда идеалдуу диапазонунун ортосуна жеткенде дирилдеп, шыңгырайт (катуу, ойготкучтун үнүнүн деңгээли аркылуу)</string>
 	<string name="watering_notif_test_text">Сугаруу эскертүүсүнүн билдирмеси ушундай көрүнөт</string>

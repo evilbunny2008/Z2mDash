@@ -426,6 +426,24 @@
 	<string name="terminal_title">ترمینال</string>
 	<string name="tile_presence_clear">کسی نیست</string>
 	<string name="tile_presence_detected">شناسایی شد</string>
+	<string-array name="tile_wind_compass_points">
+		<item>ش</item>
+		<item>ش ش ق</item>
+		<item>ش ق</item>
+		<item>ق ش ق</item>
+		<item>ق</item>
+		<item>ق ج ق</item>
+		<item>ج ق</item>
+		<item>ج ج ق</item>
+		<item>ج</item>
+		<item>ج ج غ</item>
+		<item>ج غ</item>
+		<item>غ ج غ</item>
+		<item>غ</item>
+		<item>غ ش غ</item>
+		<item>ش غ</item>
+		<item>ش ش غ</item>
+	</string-array>
 	<string name="watering_channel">هشدارهای آبیاری</string>
 	<string name="watering_channel_desc">وقتی حسگر رطوبت در حال افزایش به میانهٔ محدودهٔ مطلوب خود برسد، می‌لرزد و زنگ می‌زند (با صدای بلند، از طریق میزان صدای زنگ هشدار)</string>
 	<string name="watering_notif_test_text">اعلان هشدار آبیاری این‌گونه نمایش داده می‌شود</string>

@@ -440,6 +440,24 @@
 	<string name="terminal_title">Terminal</string>
 	<string name="tile_presence_clear">Libre</string>
 	<string name="tile_presence_detected">Détecté</string>
+	<string-array name="tile_wind_compass_points">
+		<item>N</item>
+		<item>NNE</item>
+		<item>NE</item>
+		<item>ENE</item>
+		<item>E</item>
+		<item>ESE</item>
+		<item>SE</item>
+		<item>SSE</item>
+		<item>S</item>
+		<item>SSO</item>
+		<item>SO</item>
+		<item>OSO</item>
+		<item>O</item>
+		<item>ONO</item>
+		<item>NO</item>
+		<item>NNO</item>
+	</string-array>
 	<string name="watering_channel">Alertes d’arrosage</string>
 	<string name="watering_channel_desc">Vibre et carillonne (fortement, via le volume de l’alarme) lorsqu’un capteur d’humidité atteint le milieu de sa plage idéale en montant</string>
 	<string name="watering_notif_test_text">Voici à quoi ressemble une notification d’alerte d’arrosage</string>

@@ -426,6 +426,24 @@
 	<string name="terminal_title">ടെർമിനൽ</string>
 	<string name="tile_presence_clear">ആരുമില്ല</string>
 	<string name="tile_presence_detected">കണ്ടെത്തി</string>
+	<string-array name="tile_wind_compass_points">
+		<item>വ</item>
+		<item>വവകി</item>
+		<item>വകി</item>
+		<item>കിവകി</item>
+		<item>കി</item>
+		<item>കിതെകി</item>
+		<item>തെകി</item>
+		<item>തെതെകി</item>
+		<item>തെ</item>
+		<item>തെതെപ</item>
+		<item>തെപ</item>
+		<item>പതെപ</item>
+		<item>പ</item>
+		<item>പവപ</item>
+		<item>വപ</item>
+		<item>വവപ</item>
+	</string-array>
 	<string name="watering_channel">നനയ്ക്കൽ മുന്നറിയിപ്പുകൾ</string>
 	<string name="watering_channel_desc">ഈർപ്പ സെൻസർ ഉയരുമ്പോൾ അതിന്റെ അനുയോജ്യ പരിധിയുടെ മധ്യത്തിൽ എത്തുമ്പോൾ വൈബ്രേറ്റ് ചെയ്യുകയും മണിനാദം മുഴക്കുകയും ചെയ്യുന്നു (അലാറം വോളിയം വഴി ഉച്ചത്തിൽ)</string>
 	<string name="watering_notif_test_text">നനയ്ക്കൽ മുന്നറിയിപ്പ് അറിയിപ്പ് ഇങ്ങനെയാണ് കാണപ്പെടുക</string>

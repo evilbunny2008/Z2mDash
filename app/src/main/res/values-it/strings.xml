@@ -440,6 +440,24 @@
 	<string name="terminal_title">Terminale</string>
 	<string name="tile_presence_clear">Libero</string>
 	<string name="tile_presence_detected">Rilevato</string>
+	<string-array name="tile_wind_compass_points">
+		<item>N</item>
+		<item>NNE</item>
+		<item>NE</item>
+		<item>ENE</item>
+		<item>E</item>
+		<item>ESE</item>
+		<item>SE</item>
+		<item>SSE</item>
+		<item>S</item>
+		<item>SSO</item>
+		<item>SO</item>
+		<item>OSO</item>
+		<item>O</item>
+		<item>ONO</item>
+		<item>NO</item>
+		<item>NNO</item>
+	</string-array>
 	<string name="watering_channel">Avvisi irrigazione</string>
 	<string name="watering_channel_desc">Vibra e suona (ad alto volume, tramite il volume della sveglia) quando un sensore di umidità raggiunge la metà del suo intervallo ideale mentre sale</string>
 	<string name="watering_notif_test_text">Ecco come appare una notifica di avviso irrigazione</string>

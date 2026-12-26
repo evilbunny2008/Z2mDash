@@ -4,6 +4,14 @@ All notable user-facing changes to Z2M Dash, newest first. Generated from
 `metadata/en-US/changelogs/<versionCode>.txt`; dates are when each versionCode
 first appeared in `app/build.gradle.kts` (or when its changelog was added).
 
+## 0.0.158 (versionCode 158)
+
+- Wind direction compass points are now translated, e.g. "NO" in German or "北東" in Japanese.
+
+## 0.0.157 (versionCode 157)
+
+- Wind direction tiles now show a compass point such as "NNW" under the vane instead of the bearing in degrees.
+
 ## 0.0.156 (versionCode 156) – 2026-12-26
 
 - Topic and JSON field boxes on the add/edit tile screen now suggest as you type: topics already seen on the broker (plus "/set" command topics), and the field names in that topic's latest message.

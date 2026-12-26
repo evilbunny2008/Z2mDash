@@ -426,6 +426,24 @@
 	<string name="terminal_title">Terminal</string>
 	<string name="tile_presence_clear">Frei</string>
 	<string name="tile_presence_detected">Erkannt</string>
+	<string-array name="tile_wind_compass_points">
+		<item>N</item>
+		<item>NNO</item>
+		<item>NO</item>
+		<item>ONO</item>
+		<item>O</item>
+		<item>OSO</item>
+		<item>SO</item>
+		<item>SSO</item>
+		<item>S</item>
+		<item>SSW</item>
+		<item>SW</item>
+		<item>WSW</item>
+		<item>W</item>
+		<item>WNW</item>
+		<item>NW</item>
+		<item>NNW</item>
+	</string-array>
 	<string name="watering_channel">Bewässerungswarnungen</string>
 	<string name="watering_channel_desc">Vibriert und ertönt (laut, über die Alarmlautstärke), wenn ein Feuchtigkeitssensor beim Steigen die Mitte seines idealen Bereichs erreicht</string>
 	<string name="watering_notif_test_text">So sieht eine Bewässerungsalarmbenachrichtigung aus</string>

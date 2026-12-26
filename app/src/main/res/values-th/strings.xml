@@ -412,6 +412,24 @@
 	<string name="terminal_title">เทอร์มินัล</string>
 	<string name="tile_presence_clear">ไม่มีคน</string>
 	<string name="tile_presence_detected">ตรวจพบ</string>
+	<string-array name="tile_wind_compass_points">
+		<item>N</item>
+		<item>NNE</item>
+		<item>NE</item>
+		<item>ENE</item>
+		<item>E</item>
+		<item>ESE</item>
+		<item>SE</item>
+		<item>SSE</item>
+		<item>S</item>
+		<item>SSW</item>
+		<item>SW</item>
+		<item>WSW</item>
+		<item>W</item>
+		<item>WNW</item>
+		<item>NW</item>
+		<item>NNW</item>
+	</string-array>
 	<string name="watering_channel">การเตือนรดน้ำ</string>
 	<string name="watering_channel_desc">สั่นและส่งเสียง (ดัง ผ่านระดับเสียงนาฬิกาปลุก) เมื่อเซ็นเซอร์ความชื้นถึงจุดกึ่งกลางของช่วงที่เหมาะสมขณะที่กำลังเพิ่มขึ้น</string>
 	<string name="watering_notif_test_text">การแจ้งเตือนรดน้ำจะมีลักษณะแบบนี้</string>

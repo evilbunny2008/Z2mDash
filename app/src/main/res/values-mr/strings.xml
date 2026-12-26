@@ -426,6 +426,24 @@
 	<string name="terminal_title">टर्मिनल</string>
 	<string name="tile_presence_clear">रिकामे</string>
 	<string name="tile_presence_detected">शोधले</string>
+	<string-array name="tile_wind_compass_points">
+		<item>उ</item>
+		<item>उउपू</item>
+		<item>उपू</item>
+		<item>पूउपू</item>
+		<item>पू</item>
+		<item>पूदपू</item>
+		<item>दपू</item>
+		<item>ददपू</item>
+		<item>द</item>
+		<item>ददप</item>
+		<item>दप</item>
+		<item>पदप</item>
+		<item>प</item>
+		<item>पउप</item>
+		<item>उप</item>
+		<item>उउप</item>
+	</string-array>
 	<string name="watering_channel">पाणी पिण्याचे अलर्ट</string>
 	<string name="watering_channel_desc">जेव्हा आर्द्रता सेन्सर त्याच्या आदर्श श्रेणीच्या मध्यभागातून जाते तेव्हा कंपन करते आणि चाइम करते (अलार्म व्हॉल्यूमद्वारे मोठा), वाढताना</string>
 	<string name="watering_notif_test_text">हे एक पाणी पिण्याचे अलर्ट नोटिफिकेशन कसे दिसेल</string>

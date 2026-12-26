@@ -426,6 +426,24 @@
 	<string name="terminal_title">Terminaal</string>
 	<string name="tile_presence_clear">Vry</string>
 	<string name="tile_presence_detected">Bespeur</string>
+	<string-array name="tile_wind_compass_points">
+		<item>N</item>
+		<item>NNO</item>
+		<item>NO</item>
+		<item>ONO</item>
+		<item>O</item>
+		<item>OSO</item>
+		<item>SO</item>
+		<item>SSO</item>
+		<item>S</item>
+		<item>SSW</item>
+		<item>SW</item>
+		<item>WSW</item>
+		<item>W</item>
+		<item>WNW</item>
+		<item>NW</item>
+		<item>NNW</item>
+	</string-array>
 	<string name="watering_channel">Natgooiwaarskuwings</string>
 	<string name="watering_channel_desc">Vibreer en klingel (hard, via die alarmvolume) wanneer ’n vogsensor die middel van sy ideale reeks bereik terwyl dit styg</string>
 	<string name="watering_notif_test_text">So lyk ’n natgooiwaarskuwing–kennisgewing</string>

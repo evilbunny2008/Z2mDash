@@ -454,6 +454,24 @@
 	<string name="terminal_title">Термінал</string>
 	<string name="tile_presence_clear">Нікого немає</string>
 	<string name="tile_presence_detected">Виявлено</string>
+	<string-array name="tile_wind_compass_points">
+		<item>Пн</item>
+		<item>ПнПнСх</item>
+		<item>ПнСх</item>
+		<item>СхПнСх</item>
+		<item>Сх</item>
+		<item>СхПдСх</item>
+		<item>ПдСх</item>
+		<item>ПдПдСх</item>
+		<item>Пд</item>
+		<item>ПдПдЗх</item>
+		<item>ПдЗх</item>
+		<item>ЗхПдЗх</item>
+		<item>Зх</item>
+		<item>ЗхПнЗх</item>
+		<item>ПнЗх</item>
+		<item>ПнПнЗх</item>
+	</string-array>
 	<string name="watering_channel">Сповіщення про полив</string>
 	<string name="watering_channel_desc">Вібрує й дзвонить (гучно, через гучність будильника), коли датчик вологості під час зростання досягає середини свого ідеального діапазону</string>
 	<string name="watering_notif_test_text">Так виглядає сповіщення про полив</string>

@@ -440,6 +440,24 @@
 	<string name="terminal_title">Terminal</string>
 	<string name="tile_presence_clear">Liber</string>
 	<string name="tile_presence_detected">Detectat</string>
+	<string-array name="tile_wind_compass_points">
+		<item>N</item>
+		<item>NNE</item>
+		<item>NE</item>
+		<item>ENE</item>
+		<item>E</item>
+		<item>ESE</item>
+		<item>SE</item>
+		<item>SSE</item>
+		<item>S</item>
+		<item>SSV</item>
+		<item>SV</item>
+		<item>VSV</item>
+		<item>V</item>
+		<item>VNV</item>
+		<item>NV</item>
+		<item>NNV</item>
+	</string-array>
 	<string name="watering_channel">Alerte de udare</string>
 	<string name="watering_channel_desc">Vibrează și sună (tare, prin volumul alarmei) când un senzor de umiditate atinge mijlocul intervalului său ideal în timp ce crește</string>
 	<string name="watering_notif_test_text">Așa arată o notificare de alertă de udare</string>

@@ -426,6 +426,24 @@
 	<string name="terminal_title">முனையம்</string>
 	<string name="tile_presence_clear">யாருமில்லை</string>
 	<string name="tile_presence_detected">கண்டறியப்பட்டது</string>
+	<string-array name="tile_wind_compass_points">
+		<item>வ</item>
+		<item>வவகி</item>
+		<item>வகி</item>
+		<item>கிவகி</item>
+		<item>கி</item>
+		<item>கிதெகி</item>
+		<item>தெகி</item>
+		<item>தெதெகி</item>
+		<item>தெ</item>
+		<item>தெதெமே</item>
+		<item>தெமே</item>
+		<item>மேதெமே</item>
+		<item>மே</item>
+		<item>மேவமே</item>
+		<item>வமே</item>
+		<item>வவமே</item>
+	</string-array>
 	<string name="watering_channel">நீர்ப்பாசன எச்சரிக்கைகள்</string>
 	<string name="watering_channel_desc">ஈரப்பதம் சென்சார் உயரும் போது அதன் சிறந்த வரம்பின் நடுப்பகுதியை அடையும் போது அதிர்வுகள் மற்றும் ஒலிகள் (சத்தமாக, அலாரம் ஒலி மூலம்)</string>
 	<string name="watering_notif_test_text">நீர்ப்பாசன எச்சரிக்கை அறிவிப்பு இப்படித்தான் இருக்கும்</string>

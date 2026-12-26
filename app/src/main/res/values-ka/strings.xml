@@ -426,6 +426,24 @@
 	<string name="terminal_title">ტერმინალი</string>
 	<string name="tile_presence_clear">თავისუფალია</string>
 	<string name="tile_presence_detected">აღმოჩენილია</string>
+	<string-array name="tile_wind_compass_points">
+		<item>ჩ</item>
+		<item>ჩჩა</item>
+		<item>ჩა</item>
+		<item>აჩა</item>
+		<item>ა</item>
+		<item>ასა</item>
+		<item>სა</item>
+		<item>სსა</item>
+		<item>ს</item>
+		<item>სსდ</item>
+		<item>სდ</item>
+		<item>დსდ</item>
+		<item>დ</item>
+		<item>დჩდ</item>
+		<item>ჩდ</item>
+		<item>ჩჩდ</item>
+	</string-array>
 	<string name="watering_channel">მორწყვის გაფრთხილებები</string>
 	<string name="watering_channel_desc">ვიბრირებს და რეკავს (ხმამაღლა, მაღვიძარას ხმის დონით), როცა ტენიანობის სენსორი მატებისას თავისი იდეალური დიაპაზონის შუას აღწევს</string>
 	<string name="watering_notif_test_text">ასე გამოიყურება მორწყვის გაფრთხილების შეტყობინება</string>

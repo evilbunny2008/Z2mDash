@@ -426,6 +426,24 @@
 	<string name="terminal_title">Τερματικό</string>
 	<string name="tile_presence_clear">Ελεύθερο</string>
 	<string name="tile_presence_detected">Ανιχνεύτηκε</string>
+	<string-array name="tile_wind_compass_points">
+		<item>Β</item>
+		<item>ΒΒΑ</item>
+		<item>ΒΑ</item>
+		<item>ΑΒΑ</item>
+		<item>Α</item>
+		<item>ΑΝΑ</item>
+		<item>ΝΑ</item>
+		<item>ΝΝΑ</item>
+		<item>Ν</item>
+		<item>ΝΝΔ</item>
+		<item>ΝΔ</item>
+		<item>ΔΝΔ</item>
+		<item>Δ</item>
+		<item>ΔΒΔ</item>
+		<item>ΒΔ</item>
+		<item>ΒΒΔ</item>
+	</string-array>
 	<string name="watering_channel">Ειδοποιήσεις ποτίσματος</string>
 	<string name="watering_channel_desc">Δονείται και ηχεί (δυνατά, μέσω της έντασης συναγερμού) όταν ένας αισθητήρας υγρασίας φτάνει στη μέση του ιδανικού εύρους του ενώ ανεβαίνει</string>
 	<string name="watering_notif_test_text">Έτσι φαίνεται μια ειδοποίηση ποτίσματος</string>

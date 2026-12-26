@@ -426,6 +426,24 @@
 	<string name="terminal_title">ටර්මිනලය</string>
 	<string name="tile_presence_clear">හිස්</string>
 	<string name="tile_presence_detected">අනාවරණය විය</string>
+	<string-array name="tile_wind_compass_points">
+		<item>උ</item>
+		<item>උඋනැ</item>
+		<item>උනැ</item>
+		<item>නැඋනැ</item>
+		<item>නැ</item>
+		<item>නැදනැ</item>
+		<item>දනැ</item>
+		<item>දදනැ</item>
+		<item>ද</item>
+		<item>දදබ</item>
+		<item>දබ</item>
+		<item>බදබ</item>
+		<item>බ</item>
+		<item>බඋබ</item>
+		<item>උබ</item>
+		<item>උඋබ</item>
+	</string-array>
 	<string name="watering_channel">ජලය දැමීමේ ඇඟවීම්</string>
 	<string name="watering_channel_desc">තෙතමන සංවේදකයක් ඉහළ යමින් එහි පරමාදර්ශී පරාසයේ මැදට ළඟා වන විට කම්පනය වී නාද කරයි (හඬ නඟා, එලාම් ශබ්ද මට්ටම හරහා)</string>
 	<string name="watering_notif_test_text">ජලය දැමීමේ ඇඟවීමේ දැනුම්දීමක් පෙනෙන්නේ මෙලෙසයි</string>

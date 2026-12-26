@@ -426,6 +426,24 @@
 	<string name="terminal_title">Pääte</string>
 	<string name="tile_presence_clear">Tyhjä</string>
 	<string name="tile_presence_detected">Havaittu</string>
+	<string-array name="tile_wind_compass_points">
+		<item>P</item>
+		<item>PPI</item>
+		<item>PI</item>
+		<item>IPI</item>
+		<item>I</item>
+		<item>IEI</item>
+		<item>EI</item>
+		<item>EEI</item>
+		<item>E</item>
+		<item>EEL</item>
+		<item>EL</item>
+		<item>LEL</item>
+		<item>L</item>
+		<item>LPL</item>
+		<item>PL</item>
+		<item>PPL</item>
+	</string-array>
 	<string name="watering_channel">Kastelumuistutukset</string>
 	<string name="watering_channel_desc">Värisee ja soittaa merkkiäänen (kovaa, hälytysäänenvoimakkuudella), kun kosteusanturin nouseva lukema saavuttaa ihannealueensa puolivälin</string>
 	<string name="watering_notif_test_text">Tältä näyttää kastelumuistutus</string>

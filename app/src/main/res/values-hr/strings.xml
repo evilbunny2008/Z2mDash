@@ -440,6 +440,24 @@
 	<string name="terminal_title">Terminal</string>
 	<string name="tile_presence_clear">Slobodno</string>
 	<string name="tile_presence_detected">Otkriveno</string>
+	<string-array name="tile_wind_compass_points">
+		<item>S</item>
+		<item>SSI</item>
+		<item>SI</item>
+		<item>ISI</item>
+		<item>I</item>
+		<item>IJI</item>
+		<item>JI</item>
+		<item>JJI</item>
+		<item>J</item>
+		<item>JJZ</item>
+		<item>JZ</item>
+		<item>ZJZ</item>
+		<item>Z</item>
+		<item>ZSZ</item>
+		<item>SZ</item>
+		<item>SSZ</item>
+	</string-array>
 	<string name="watering_channel">Upozorenja o zalijevanju</string>
 	<string name="watering_channel_desc">Vibrira i zvoni (glasno, putem glasnoće alarma) kada senzor vlage pri porastu dosegne sredinu svog idealnog raspona</string>
 	<string name="watering_notif_test_text">Ovako izgleda obavijest o zalijevanju</string>

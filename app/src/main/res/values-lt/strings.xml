@@ -454,6 +454,24 @@
 	<string name="terminal_title">Terminalas</string>
 	<string name="tile_presence_clear">Laisva</string>
 	<string name="tile_presence_detected">Aptikta</string>
+	<string-array name="tile_wind_compass_points">
+		<item>Š</item>
+		<item>ŠŠR</item>
+		<item>ŠR</item>
+		<item>RŠR</item>
+		<item>R</item>
+		<item>RPR</item>
+		<item>PR</item>
+		<item>PPR</item>
+		<item>P</item>
+		<item>PPV</item>
+		<item>PV</item>
+		<item>VPV</item>
+		<item>V</item>
+		<item>VŠV</item>
+		<item>ŠV</item>
+		<item>ŠŠV</item>
+	</string-array>
 	<string name="watering_channel">Laistymo įspėjimai</string>
 	<string name="watering_channel_desc">Vibruoja ir skamba (garsiai, žadintuvo garsumu), kai kylantis drėgmės jutiklio rodmuo pasiekia savo idealaus intervalo vidurį</string>
 	<string name="watering_notif_test_text">Taip atrodo laistymo pranešimas</string>

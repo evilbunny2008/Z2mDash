@@ -454,6 +454,24 @@
 	<string name="terminal_title">Тэрмінал</string>
 	<string name="tile_presence_clear">Нікога</string>
 	<string name="tile_presence_detected">Выяўлена</string>
+	<string-array name="tile_wind_compass_points">
+		<item>Пн</item>
+		<item>ПнПнУ</item>
+		<item>ПнУ</item>
+		<item>УПнУ</item>
+		<item>У</item>
+		<item>УПдУ</item>
+		<item>ПдУ</item>
+		<item>ПдПдУ</item>
+		<item>Пд</item>
+		<item>ПдПдЗ</item>
+		<item>ПдЗ</item>
+		<item>ЗПдЗ</item>
+		<item>З</item>
+		<item>ЗПнЗ</item>
+		<item>ПнЗ</item>
+		<item>ПнПнЗ</item>
+	</string-array>
 	<string name="watering_channel">Папярэджанні пра паліў</string>
 	<string name="watering_channel_desc">Вібруе і звініць (гучна, праз гучнасць будзільніка), калі датчык вільготнасці пры павышэнні дасягае сярэдзіны ідэальнага дыяпазону</string>
 	<string name="watering_notif_test_text">Вось як выглядае апавяшчэнне пра паліў</string>

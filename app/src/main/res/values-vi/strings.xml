@@ -412,6 +412,24 @@
 	<string name="terminal_title">Phần cuối</string>
 	<string name="tile_presence_clear">Không có người</string>
 	<string name="tile_presence_detected">Đã phát hiện</string>
+	<string-array name="tile_wind_compass_points">
+		<item>B</item>
+		<item>BĐB</item>
+		<item>ĐB</item>
+		<item>ĐĐB</item>
+		<item>Đ</item>
+		<item>ĐĐN</item>
+		<item>ĐN</item>
+		<item>NĐN</item>
+		<item>N</item>
+		<item>NTN</item>
+		<item>TN</item>
+		<item>TTN</item>
+		<item>T</item>
+		<item>TTB</item>
+		<item>TB</item>
+		<item>BTB</item>
+	</string-array>
 	<string name="watering_channel">Cảnh báo tưới nước</string>
 	<string name="watering_channel_desc">Rung và kêu (to, qua âm lượng báo động) khi cảm biến độ ẩm đạt đến giữa phạm vi lý tưởng trong khi tăng</string>
 	<string name="watering_notif_test_text">Thông báo cảnh báo tưới nước trông như thế này</string>

@@ -412,6 +412,24 @@
 	<string name="terminal_title">终端</string>
 	<string name="tile_presence_clear">无人</string>
 	<string name="tile_presence_detected">已侦测到</string>
+	<string-array name="tile_wind_compass_points">
+		<item>北</item>
+		<item>北东北</item>
+		<item>东北</item>
+		<item>东东北</item>
+		<item>东</item>
+		<item>东东南</item>
+		<item>东南</item>
+		<item>南东南</item>
+		<item>南</item>
+		<item>南西南</item>
+		<item>西南</item>
+		<item>西西南</item>
+		<item>西</item>
+		<item>西西北</item>
+		<item>西北</item>
+		<item>北西北</item>
+	</string-array>
 	<string name="watering_channel">浇水警报</string>
 	<string name="watering_channel_desc">当湿度传感器在上升过程中达到理想范围的中间位置时，会振动并发出提示音（通过警报音量发出响亮的声音）</string>
 	<string name="watering_notif_test_text">这就是浇水警报通知的样子</string>

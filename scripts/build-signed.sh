@@ -164,15 +164,16 @@ check_gradle_synced()
 
 check_gradle_synced
 
-# Run one Gradle task signed with the given output's key
+# Run Gradle tasks (and their options) signed with the given output's key
 build()
 {
-	local kind="$1" task="$2"
+	local kind="$1"
+	shift
 	local p="-Pandroid.injected.signing"
 
-	echo "==> $task, signed with ${conf[${kind}_KEY_ALIAS]} from ${conf[${kind}_STORE_FILE]}"
+	echo "==> $*, signed with ${conf[${kind}_KEY_ALIAS]} from ${conf[${kind}_STORE_FILE]}"
 
-	"${gradle[@]}" "$task" \
+	"${gradle[@]}" "$@" \
 		"$p.store.file=${conf[${kind}_STORE_FILE]}" \
 		"$p.store.password=${conf[${kind}_STORE_PASSWORD]}" \
 		"$p.key.alias=${conf[${kind}_KEY_ALIAS]}" \
@@ -251,8 +252,9 @@ fi
 # Clear out every earlier .apk/.aab first. copyApk copies whatever APKs sit in AGP's output
 # folder, so a stale one (or one left by Android Studio's signing wizard in app/release/) could
 # end up in dist/ - or be the file checked - instead of the build of this commit that F-Droid's
-# reproducible-build check compares against.
-for dir in app/dist app/release app/build/outputs/apk app/build/outputs/bundle
+# reproducible-build check compares against. AGP's own bundle output is left alone: it has a fixed
+# name, so it's always this build's, and signReleaseBundle doesn't notice when it's deleted.
+for dir in app/dist app/release app/build/outputs/apk
 do
 	[[ -d "$dir" ]] || continue
 	find "$dir" -type f \( -name '*.apk' -o -name '*.aab' \) -print -delete |
@@ -267,7 +269,9 @@ fi
 
 if [[ "$target" == aab || "$target" == both ]]
 then
-	build AAB bundleRelease
+	# --rerun re-signs even when Gradle thinks the signed bundle is up to date - it won't notice
+	# that file having been deleted (as renameBundle used to do), and re-signing takes seconds.
+	build AAB :app:signReleaseBundle --rerun bundleRelease
 	verify_signer AAB "app/dist/z2mdash-$version.aab"
 	echo "After uploading it to Play, run scripts/play-upload-native-symbols.py for its debug symbols"
 fi

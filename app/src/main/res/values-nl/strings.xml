@@ -426,6 +426,24 @@
 	<string name="terminal_title">Terminal</string>
 	<string name="tile_presence_clear">Vrij</string>
 	<string name="tile_presence_detected">Gedetecteerd</string>
+	<string-array name="tile_wind_compass_points">
+		<item>N</item>
+		<item>NNO</item>
+		<item>NO</item>
+		<item>ONO</item>
+		<item>O</item>
+		<item>OZO</item>
+		<item>ZO</item>
+		<item>ZZO</item>
+		<item>Z</item>
+		<item>ZZW</item>
+		<item>ZW</item>
+		<item>WZW</item>
+		<item>W</item>
+		<item>WNW</item>
+		<item>NW</item>
+		<item>NNW</item>
+	</string-array>
 	<string name="watering_channel">Water geven–meldingen</string>
 	<string name="watering_channel_desc">Trilt en laat een geluid horen (luid, via het alarmvolume) wanneer een vochtsensor tijdens het stijgen het midden van zijn ideale bereik bereikt</string>
 	<string name="watering_notif_test_text">Zo ziet een water geven–melding eruit</string>

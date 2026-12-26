@@ -426,6 +426,24 @@
 	<string name="terminal_title">Terminal</string>
 	<string name="tile_presence_clear">Fritt</string>
 	<string name="tile_presence_detected">Oppdaget</string>
+	<string-array name="tile_wind_compass_points">
+		<item>N</item>
+		<item>NNØ</item>
+		<item>NØ</item>
+		<item>ØNØ</item>
+		<item>Ø</item>
+		<item>ØSØ</item>
+		<item>SØ</item>
+		<item>SSØ</item>
+		<item>S</item>
+		<item>SSV</item>
+		<item>SV</item>
+		<item>VSV</item>
+		<item>V</item>
+		<item>VNV</item>
+		<item>NV</item>
+		<item>NNV</item>
+	</string-array>
 	<string name="watering_channel">Vanningsvarsler</string>
 	<string name="watering_channel_desc">Vibrerer og spiller en klokkelyd (høyt, via alarmvolumet) når en fuktsensor når midten av sitt ideelle område mens den stiger</string>
 	<string name="watering_notif_test_text">Slik ser et vanningsvarsel ut</string>

@@ -79,6 +79,8 @@ import androidx.compose.ui.text.font.FontWeight
 import androidx.compose.ui.text.style.TextAlign
 import androidx.compose.ui.text.style.TextOverflow
 import androidx.compose.ui.unit.dp
+import androidx.compose.ui.res.stringArrayResource
+import com.odiousapps.z2mdash.R
 import com.odiousapps.z2mdash.data.TileIcon
 import com.odiousapps.z2mdash.ui.tv.tvFocusIndicator
 
@@ -244,9 +246,18 @@ fun SensorTile(
                 )
                 Spacer(Modifier.height(8.dp * scale))
             }
-            val showUnit = unit.isNotBlank() && !(icon == TileIcon.WIND_VANE && numericValue == null)
+            // A wind vane reads as a compass point ("NNW") rather than degrees ("335°") - the dial
+            // above already shows the exact angle. Anything that isn't a bearing shows as sent.
+            val compassLabels = stringArrayResource(R.array.tile_wind_compass_points)
+            val windPoint = if (icon == TileIcon.WIND_VANE) {
+                windBearing(numericValue, value)?.let { compassLabels.getOrNull(compassPointIndex(it)) }
+            } else null
             Text(
-                if (showUnit) "$value$unit" else value,
+                when {
+                    windPoint != null -> windPoint
+                    icon == TileIcon.WIND_VANE || unit.isBlank() -> value
+                    else -> "$value$unit"
+                },
                 // lineHeight scaled alongside fontSize - Material3's typography styles set an
                 // explicit lineHeight that doesn't shrink with fontSize on its own, leaving
                 // reserved vertical space even as the tile shrank (confirmed: ~25dp box for ~12sp
@@ -339,7 +350,8 @@ private fun BarometerDial(value: Double?, modifier: Modifier = Modifier) {
     }
 }
 
-// The 16 compass points, clockwise from north, 22.5 degrees apart.
+// The 16 compass points, clockwise from north, 22.5 degrees apart - in English, for reading a sensor
+// that reports its direction as text. What the tile shows is R.array.tile_wind_compass_points.
 private val compassPoints = listOf(
     "N", "NNE", "NE", "ENE", "E", "ESE", "SE", "SSE", "S", "SSW", "SW", "WSW", "W", "WNW", "NW", "NNW"
 )
@@ -356,6 +368,12 @@ private fun windBearing(numeric: Double?, text: String): Double? {
         ?: return null
     return index * 22.5
 }
+
+/**
+ * Which of the 16 compass points, clockwise from north, is nearest [bearing] degrees - e.g. 335 -> 15
+ * (NNW). Indexes both [compassPoints] and the translated R.array.tile_wind_compass_points.
+ */
+private fun compassPointIndex(bearing: Double): Int = kotlin.math.round(bearing / 22.5).toInt() % 16
 
 /**
  * A compass face with north marked in red and an arrow pointing to [bearing] degrees (clockwise from

@@ -426,6 +426,24 @@
 	<string name="terminal_title">టెర్మినల్</string>
 	<string name="tile_presence_clear">ఎవరూ లేరు</string>
 	<string name="tile_presence_detected">గుర్తించబడింది</string>
+	<string-array name="tile_wind_compass_points">
+		<item>ఉ</item>
+		<item>ఉఉతూ</item>
+		<item>ఉతూ</item>
+		<item>తూఉతూ</item>
+		<item>తూ</item>
+		<item>తూదతూ</item>
+		<item>దతూ</item>
+		<item>దదతూ</item>
+		<item>ద</item>
+		<item>దదప</item>
+		<item>దప</item>
+		<item>పదప</item>
+		<item>ప</item>
+		<item>పఉప</item>
+		<item>ఉప</item>
+		<item>ఉఉప</item>
+	</string-array>
 	<string name="watering_channel">నీరు త్రాగుటకు లేక హెచ్చరికలు</string>
 	<string name="watering_channel_desc">తేమ సెన్సార్ పెరుగుతున్నప్పుడు దాని ఆదర్శ పరిధి మధ్యలోకి చేరుకున్నప్పుడు కంపిస్తుంది మరియు గంటలు (బిగ్గరగా, అలారం వాల్యూమ్ ద్వారా)</string>
 	<string name="watering_notif_test_text">నీటిపారుదల హెచ్చరిక నోటిఫికేషన్ ఇలా ఉంటుంది</string>
