@@ -248,6 +248,17 @@ then
 	prepare AAB
 fi
 
+# Clear out every earlier .apk/.aab first. copyApk copies whatever APKs sit in AGP's output
+# folder, so a stale one (or one left by Android Studio's signing wizard in app/release/) could
+# end up in dist/ - or be the file checked - instead of the build of this commit that F-Droid's
+# reproducible-build check compares against.
+for dir in app/dist app/release app/build/outputs/apk app/build/outputs/bundle
+do
+	[[ -d "$dir" ]] || continue
+	find "$dir" -type f \( -name '*.apk' -o -name '*.aab' \) -print -delete |
+		sed 's/^/Removed old build: /'
+done
+
 if [[ "$target" == apk || "$target" == both ]]
 then
 	build APK assembleRelease
