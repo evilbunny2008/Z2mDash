@@ -13,9 +13,9 @@ for line in git("log", "--reverse", "--format=DATE:%ad", "--date=short", "-p", "
     else:
         m = re.match(r"\+\s*versionCode\s*=\s*(\d+)", line)
         if m: dates.setdefault(int(m.group(1)), cur)
-codes = sorted((int(f[:-4]) for f in os.listdir(d) if f.endswith(".txt")), reverse=True)
+codes = sorted((int(f[:-4]) for f in os.listdir(d) if f.endswith(".txt")))
 out = ["# Changelog", "",
-       "All notable user-facing changes to Z2M Dash, newest first. Generated from",
+       "All notable user-facing changes to Z2M Dash, oldest first. Generated from",
        "`metadata/en-US/changelogs/<versionCode>.txt`; dates are when each versionCode",
        "first appeared in `app/build.gradle.kts` (or when its changelog was added).", ""]
 for c in codes:
