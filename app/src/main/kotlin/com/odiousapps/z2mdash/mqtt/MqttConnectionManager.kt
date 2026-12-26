@@ -236,8 +236,8 @@ class MqttConnectionManager(
         // (backgrounded) and the next applyConfig - its empty subscription set means "not running",
         // not "watching nothing", so its payloads are left alone like an unconnected broker's.
         val filtersByBrokerId = connections
-            .mapValues { (_, conn) -> conn.currentSubscriptions() }
-            .filter { (id, filters) -> wildcardsByBrokerId[id].orEmpty().all { it in filters } && filters.isNotEmpty() }
+            .mapValues { [_, conn] -> conn.currentSubscriptions() }
+            .filter { [id, filters] -> wildcardsByBrokerId[id].orEmpty().all { it in filters } && filters.isNotEmpty() }
         fun isWatched(key: String): Boolean {
             val filters = filtersByBrokerId[key.substringBefore('|')] ?: return true
             val topic = key.substringAfter('|')
@@ -299,7 +299,7 @@ class MqttConnectionManager(
     private fun persistCacheNow() {
         val payloads = _latestPayloads.value
         val timestamps = _latestPayloadTimestamps.value
-        val merged = payloads.mapNotNull { (key, payload) ->
+        val merged = payloads.mapNotNull { [key, payload] ->
             val timestamp = timestamps[key] ?: return@mapNotNull null
             key to PayloadCacheEntry(payload, timestamp)
         }.toMap()

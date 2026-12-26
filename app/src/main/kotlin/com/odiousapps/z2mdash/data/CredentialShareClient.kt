@@ -76,7 +76,7 @@ object CredentialShareClient {
             val json = Json.parseToJsonElement(response).jsonObject
             when (json["status"]?.jsonPrimitive?.contentOrNull) {
                 "viewed" -> {
-                    val fields = json["fields"]?.jsonObject?.mapValues { (_, v) -> v.jsonPrimitive.contentOrNull ?: "" }
+                    val fields = json["fields"]?.jsonObject?.mapValues { [_, v] -> v.jsonPrimitive.contentOrNull ?: "" }
                         ?: emptyMap()
                     StatusResult.Resolved(fields)
                 }

@@ -40,8 +40,8 @@ android {
         applicationId = "com.odiousapps.z2mdash"
         minSdk = 26
         targetSdk = 37
-        versionCode = 153
-        versionName = "0.0.153"
+        versionCode = 154
+        versionName = "0.0.154"
     }
 
     // Generates android:localeConfig from the values-*/ folders, so
@@ -216,8 +216,8 @@ androidComponents {
 }
 
 dependencies {
-    implementation("androidx.core:core-ktx:1.19.1")
-    implementation("androidx.activity:activity-compose:1.13.0")
+    implementation("androidx.core:core-ktx:1.20.0")
+    implementation("androidx.activity:activity-compose:1.13.1")
     implementation("androidx.lifecycle:lifecycle-runtime-ktx:2.11.1")
     implementation("androidx.lifecycle:lifecycle-runtime-compose:2.11.1")
     // ProcessLifecycleOwner - drives connect/disconnect off whether the app as a whole (not just
@@ -268,5 +268,5 @@ dependencies {
     // QR generation for sharing a broker's credentials via MX3Launcher's
     // credential relay (see data/CredentialShareClient.kt) - same library
     // and version MX3Launcher's own app already uses for its TV-pairing QR.
-    implementation("com.google.zxing:core:3.5.4")
+    implementation("com.google.zxing:core:3.6.0")
 }

@@ -59,7 +59,7 @@ class SmokeAlertManager(
     private fun checkForSmoke(payloads: Map<String, String>) {
         val config = configRepository.config.value
 
-        payloads.forEach { (compositeKey, payload) ->
+        payloads.forEach { [compositeKey, payload] ->
             val smokeDetected = isSmokeDetected(payload)
             val wasInAlarm = compositeKey in topicsInAlarm
             when {

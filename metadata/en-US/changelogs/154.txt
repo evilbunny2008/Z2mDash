@@ -1,0 +1,1 @@
+- New BAROMETER tile icon: a pressure tile with it shows a barometer dial, blue for rain through to yellow for fair. Pressure fields now pick it (and hPa) automatically.

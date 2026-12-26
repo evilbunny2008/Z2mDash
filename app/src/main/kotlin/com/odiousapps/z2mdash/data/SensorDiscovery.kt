@@ -179,7 +179,7 @@ object SensorDiscovery {
             topic, fields, "$topic/ideal".takeIf { it in allTopics }, "$topic/app".takeIf { it in allTopics }
         )
 
-        val fromPayloads = payloadsForBroker.mapNotNull { (topic, payload) ->
+        val fromPayloads = payloadsForBroker.mapNotNull { [topic, payload] ->
             if (isIgnorable(topic) || isStaleDeviceTopic(topic)) return@mapNotNull null
             val fields = numericFieldsOf(payload)
             // Exposed fields the latest payload happened to leave out are still offered.
@@ -190,7 +190,7 @@ object SensorDiscovery {
             sensorFor(topic, fields + unseen)
         }
         val seenTopics = fromPayloads.map { it.topic }.toSet()
-        val fromDeviceLists = exposedFieldsByTopic.mapNotNull { (topic, keys) ->
+        val fromDeviceLists = exposedFieldsByTopic.mapNotNull { [topic, keys] ->
             if (topic in seenTopics || keys.isEmpty()) null else sensorFor(topic, keys.map { DiscoveredField(it, null) })
         }
         return (fromPayloads + fromDeviceLists).sortedWith(compareBy(NaturalOrder) { it.topic })
@@ -237,7 +237,7 @@ object SensorDiscovery {
      */
     private fun zigbeeDeviceFieldsOf(payloads: Map<String, String>): Map<String, List<String>> {
         val result = mutableMapOf<String, List<String>>()
-        payloads.filterKeys { it.endsWith(BRIDGE_DEVICES_SUFFIX) }.forEach { (devicesTopic, payload) ->
+        payloads.filterKeys { it.endsWith(BRIDGE_DEVICES_SUFFIX) }.forEach { [devicesTopic, payload] ->
             val base = devicesTopic.removeSuffix(BRIDGE_DEVICES_SUFFIX)
             val devices = try {
                 Json.parseToJsonElement(payload) as? JsonArray
@@ -552,7 +552,7 @@ object SensorDiscovery {
             // + icon) only gets its JsonObject rebuilt once.
             val controlUpdatesByIndex = mutableMapOf<Int, MutableMap<String, String>>()
             fun queueControlUpdates(updates: Map<Int, String>, key: String) {
-                updates.forEach { (i, value) -> controlUpdatesByIndex.getOrPut(i) { mutableMapOf() }[key] = value }
+                updates.forEach { [i, value] -> controlUpdatesByIndex.getOrPut(i) { mutableMapOf() }[key] = value }
             }
             queueControlUpdates(controlLabelUpdates, "label")
             queueControlUpdates(controlClusterUpdates, "cluster")
@@ -714,7 +714,7 @@ object SensorDiscovery {
                 ?.let { value -> BatteryType.entries.find { it.name.equals(value, ignoreCase = true) } }
                 ?: BatteryType.STANDARD
             val numericKeys = obj.entries
-                .filter { (_, v) -> (v as? JsonPrimitive)?.doubleOrNull != null }
+                .filter { [_, v] -> (v as? JsonPrimitive)?.doubleOrNull != null }
                 .map { it.key }
             val rangePairs = mutableMapOf<String, Pair<String, String>>()
             numericKeys.filter { it.endsWith("_min") }.forEach { minKey ->
@@ -867,7 +867,7 @@ object SensorDiscovery {
         // minted instead, rather than two devices fighting over the same panel.
         reservedPanelIds: Set<String> = emptySet()
     ): BuiltDevice {
-        val rangeKeys = deviceConfig.rangePairs.values.flatMap { (min, max) -> listOf(min, max) }.toSet()
+        val rangeKeys = deviceConfig.rangePairs.values.flatMap { [min, max] -> listOf(min, max) }.toSet()
         val deviceClusterName = deviceConfig.name.ifBlank { sensorTopic.substringAfterLast("/") }
 
         val clusterNamesById = LinkedHashMap<String, String>()
@@ -986,7 +986,7 @@ object SensorDiscovery {
 
         return BuiltDevice(
             panels = sensorPanels + controlPanels,
-            clusters = clusterNamesById.map { (id, name) -> PanelCluster(id, name, deviceConfig.batteryType) },
+            clusters = clusterNamesById.map { [id, name] -> PanelCluster(id, name, deviceConfig.batteryType) },
             payloadPanelIds = payloadPanelIds
         )
     }
@@ -1081,6 +1081,7 @@ object SensorDiscovery {
 
     fun suggestedIcon(key: String): TileIcon = when {
         key.contains("fertility", ignoreCase = true) -> TileIcon.SEEDLING
+        key.contains("pressure", ignoreCase = true) -> TileIcon.BAROMETER
         key.contains("liquid_level", ignoreCase = true) -> TileIcon.TANK
         key.contains("moisture", ignoreCase = true) -> TileIcon.MOISTURE
         key.contains("humidity", ignoreCase = true) -> TileIcon.HUMIDITY
@@ -1118,6 +1119,7 @@ object SensorDiscovery {
         key.contains("battery", ignoreCase = true) -> "%"
         key.contains("illuminance", ignoreCase = true) -> "lx"
         key.contains("fertility", ignoreCase = true) -> "\u00b5S/cm"
+        key.contains("pressure", ignoreCase = true) -> "hPa"
         key.contains("co2", ignoreCase = true) -> "ppm"
         key.contains("voltage", ignoreCase = true) -> "V"
         key.contains("current", ignoreCase = true) -> "A"

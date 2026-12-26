@@ -280,7 +280,7 @@ class DeviceAutoConfigManager(
         val ignoredKeys = config.ignoredAppConfigTopics.toSet()
         val brokersById = config.brokers.associateBy { it.id }
 
-        payloads.forEach { (compositeKey, payload) ->
+        payloads.forEach { [compositeKey, payload] ->
             val separatorIndex = compositeKey.indexOf('|')
             if (separatorIndex < 0) return@forEach
             val brokerId = compositeKey.substring(0, separatorIndex)

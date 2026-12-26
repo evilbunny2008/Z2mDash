@@ -89,7 +89,7 @@ object ConfigMigration {
             JsonObject(fields)
         }
 
-        val clustersJson = JsonArray(clusters.map { (id, name) ->
+        val clustersJson = JsonArray(clusters.map { [id, name] ->
             JsonObject(mapOf("id" to JsonPrimitive(id), "name" to JsonPrimitive(name)))
         })
         return JsonObject(group.toMutableMap().apply {

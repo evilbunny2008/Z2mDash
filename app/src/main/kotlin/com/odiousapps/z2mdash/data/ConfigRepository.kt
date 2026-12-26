@@ -326,7 +326,7 @@ class ConfigRepository(private val context: Context, private val scope: Coroutin
             val baseOrder = g.panels.filter { it.id in panelIdSet }
                 .minOfOrNull { it.displayOrder } ?: 0
             val newOrderByPanelId = orderedPanelIds.withIndex()
-                .associate { (index, id) -> id to (baseOrder + index) }
+                .associate { [index, id] -> id to (baseOrder + index) }
             g.copy(panels = g.panels.map { panel ->
                 newOrderByPanelId[panel.id]?.let { panel.withDisplayOrder(it) } ?: panel
             })
@@ -450,7 +450,7 @@ class ConfigRepository(private val context: Context, private val scope: Coroutin
 
         val destinationPanelsByKey = toGroup.panels.groupBy { it.clusterKey }
         val destinationOrder = destinationPanelsByKey.entries
-            .sortedBy { (_, ps) -> ps.minOf { it.displayOrder } }
+            .sortedBy { [_, ps] -> ps.minOf { it.displayOrder } }
             .map { it.key }
         val insertAt = when (insertBeforeClusterKey) {
             null -> destinationOrder.size

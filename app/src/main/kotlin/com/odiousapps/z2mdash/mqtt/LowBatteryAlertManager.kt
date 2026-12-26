@@ -77,7 +77,7 @@ class LowBatteryAlertManager(
 
     private fun checkBatteryLevels(payloads: Map<String, String>) {
         val config = configRepository.config.value
-        payloads.forEach { (compositeKey, payload) ->
+        payloads.forEach { [compositeKey, payload] ->
             val battery = JsonPath.extract(payload, "battery")?.toDoubleOrNull()
             // Explicit null check kept so battery smart-casts to non-null below.
             val isLow = battery != null && isLowBattery(battery, batteryTypeFor(compositeKey))

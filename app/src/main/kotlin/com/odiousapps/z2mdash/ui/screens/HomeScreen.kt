@@ -459,8 +459,8 @@ fun HomeScreen(navController: NavController, backStackEntry: NavBackStackEntry) 
     val groupHeaderCoordinates = remember { mutableMapOf<String, LayoutCoordinates>() }
     fun computeNearestGroupKey(draggedId: String, currentPosition: Offset): String? {
         return groupCenters.entries
-            .filter { (key, center) -> key == draggedId || isWithinTrustedBounds(center) }
-            .minByOrNull { (_, center) -> (center - currentPosition).getDistance() }
+            .filter { [key, center] -> key == draggedId || isWithinTrustedBounds(center) }
+            .minByOrNull { [_, center] -> (center - currentPosition).getDistance() }
             ?.key
     }
 
@@ -514,8 +514,8 @@ fun HomeScreen(navController: NavController, backStackEntry: NavBackStackEntry) 
     }
     fun computeNearestClusterKey(draggedKey: String, currentPosition: Offset): String? {
         return clusterBounds.entries
-            .filter { (key, bounds) -> key == draggedKey || isWithinTrustedBounds(bounds.center) }
-            .minByOrNull { (_, bounds) -> bounds.distanceTo(currentPosition) }
+            .filter { [key, bounds] -> key == draggedKey || isWithinTrustedBounds(bounds.center) }
+            .minByOrNull { [_, bounds] -> bounds.distanceTo(currentPosition) }
             ?.key
     }
 
@@ -569,7 +569,7 @@ fun HomeScreen(navController: NavController, backStackEntry: NavBackStackEntry) 
                 .orEmpty()
             val nearestSiblingId = siblings
                 .mapNotNull { p -> panelBounds[p.id]?.let { p.id to it.distanceTo(dragTouchWindowPos) } }
-                .minByOrNull { (_, distance) -> distance }
+                .minByOrNull { [_, distance] -> distance }
                 ?.first
             draggedToPanelIndex = siblings.indexOfFirst { it.id == nearestSiblingId }
         } else {
@@ -579,7 +579,7 @@ fun HomeScreen(navController: NavController, backStackEntry: NavBackStackEntry) 
             // "contain" the touch point (e.g. a different cluster now renders at that same screen
             // position) and win here via plain iteration order, merging the panel into the wrong
             // cluster.
-            val mergeTarget = clusterBounds.entries.firstOrNull { (key, rect) ->
+            val mergeTarget = clusterBounds.entries.firstOrNull { [key, rect] ->
                 key != ownClusterKey && key.substringAfter("::") != "__header__" &&
                     isWithinTrustedBounds(rect.center) && rect.contains(dragTouchWindowPos)
             }
@@ -913,7 +913,7 @@ fun HomeScreen(navController: NavController, backStackEntry: NavBackStackEntry) 
         val activeTopic = allTopics.getOrNull(permitJoinTopicIndex)
         val activeStatus by remember(activeTopic) {
             derivedStateOf {
-                activeTopic?.let { (brokerId, baseTopic) ->
+                activeTopic?.let { [brokerId, baseTopic] ->
                     PermitJoin.status(payloadsState.value, brokerId, baseTopic, nowMillisState.longValue)
                 }
             }
@@ -921,7 +921,7 @@ fun HomeScreen(navController: NavController, backStackEntry: NavBackStackEntry) 
         // Which router (if any) permit join was last enabled through for this topic - the same
         // value onToggle below already publishes, just surfaced here too so it's visible while
         // join is open, not only inside the dialog that set it.
-        val activeRouterText = activeTopic?.let { (brokerId, baseTopic) ->
+        val activeRouterText = activeTopic?.let { [brokerId, baseTopic] ->
             config.brokers.find { it.id == brokerId }?.permitJoinDevices?.get(baseTopic)
         }?.takeIf { it.isNotBlank() }
         val permitJoinIsOn = activeStatus?.isOn == true
@@ -944,7 +944,7 @@ fun HomeScreen(navController: NavController, backStackEntry: NavBackStackEntry) 
                 },
                 isOn = permitJoinIsOn,
                 onToggle = { enabled ->
-                    activeTopic?.let { (brokerId, baseTopic) ->
+                    activeTopic?.let { [brokerId, baseTopic] ->
                         val broker = config.brokers.find { it.id == brokerId }
                         val routerText = broker?.permitJoinDevices?.get(baseTopic).orEmpty()
                         val payload = PermitJoin.requestPayload(routerText, if (enabled) 254 else 0)
@@ -1016,18 +1016,18 @@ fun HomeScreen(navController: NavController, backStackEntry: NavBackStackEntry) 
                             // a collapsed group isn't on screen, so it can't be what was pressed.
                             val liveGroups = app.configRepository.config.value.groups
                             val hitGroupId = groupHeaderCoordinates.entries
-                                .firstOrNull { (_, c) -> c.isAttached && c.boundsInWindow().contains(windowPos) }
+                                .firstOrNull { [_, c] -> c.isAttached && c.boundsInWindow().contains(windowPos) }
                                 ?.key
                             val hitClusterKey = if (hitGroupId == null) {
                                 clusterCaptionCoordinates.entries
-                                    .firstOrNull { (_, c) -> c.isAttached && c.boundsInWindow().contains(windowPos) }
+                                    .firstOrNull { [_, c] -> c.isAttached && c.boundsInWindow().contains(windowPos) }
                                     ?.key
                             } else null
                             val expandedPanelIds = liveGroups.asSequence().filter { !it.collapsed }
                                 .flatMap { it.panels }.map { it.id }.toSet()
                             val hitPanelId = if (hitGroupId == null && hitClusterKey == null) {
                                 panelBounds.entries
-                                    .firstOrNull { (id, b) -> id in expandedPanelIds && b.contains(windowPos) }
+                                    .firstOrNull { [id, b] -> id in expandedPanelIds && b.contains(windowPos) }
                                     ?.key
                             } else null
                             when {
@@ -1084,8 +1084,8 @@ fun HomeScreen(navController: NavController, backStackEntry: NavBackStackEntry) 
                                         if (currentGroup != null) {
                                             val panelsByClusterKey = currentGroup.panels.groupBy { it.clusterKey }
                                             val currentOrder = panelsByClusterKey.entries
-                                                .sortedBy { (_, ps) -> ps.minOf { it.displayOrder } }
-                                                .map { (key, _) -> key }
+                                                .sortedBy { [_, ps] -> ps.minOf { it.displayOrder } }
+                                                .map { [key, _] -> key }
                                             val fromIndex = currentOrder.indexOf(fromClusterId)
                                             // "__header__" (the group's own header - see headerClusterKey
                                             // above) never appears in currentOrder, so indexOf would return
@@ -1274,11 +1274,11 @@ fun HomeScreen(navController: NavController, backStackEntry: NavBackStackEntry) 
                                                 if (currentGroup != null && newClusterId != null) {
                                                     val currentOrder = currentGroup.panels
                                                         .groupBy { it.clusterKey }
-                                                        .entries.sortedBy { (_, ps) -> ps.minOf { it.displayOrder } }
-                                                        .map { (key, _) -> key }
+                                                        .entries.sortedBy { [_, ps] -> ps.minOf { it.displayOrder } }
+                                                        .map { [key, _] -> key }
                                                     val fromIndex = currentOrder.indexOf(newClusterId)
                                                     if (fromIndex >= 0) {
-                                                        val targetIndex = currentOrder.withIndex().count { (i, clusterKey) ->
+                                                        val targetIndex = currentOrder.withIndex().count { [i, clusterKey] ->
                                                             if (i == fromIndex) return@count false
                                                             val rect = clusterBounds["$fromGroupId::$clusterKey"]
                                                             rect != null && isWithinTrustedBounds(rect.center) &&
@@ -1815,7 +1815,7 @@ fun HomeScreen(navController: NavController, backStackEntry: NavBackStackEntry) 
                     group.clusters
                         .filter { it.name.contains(clusterSearchQuery, ignoreCase = true) }
                         .map { cluster -> group to cluster }
-                }.sortedBy { (_, cluster) -> cluster.name.lowercase() }
+                }.sortedBy { [_, cluster] -> cluster.name.lowercase() }
             }
         }
         fun jumpToCluster(groupId: String, clusterId: String) {
@@ -1851,8 +1851,8 @@ fun HomeScreen(navController: NavController, backStackEntry: NavBackStackEntry) 
                         LazyColumn(modifier = Modifier.heightIn(max = 320.dp)) {
                             items(
                                 clusterSearchResults,
-                                key = { (group, cluster) -> "${group.id}::${cluster.id}" }
-                            ) { (group, cluster) ->
+                                key = { [group, cluster] -> "${group.id}::${cluster.id}" }
+                            ) { [group, cluster] ->
                                 ListItem(
                                     headlineContent = { Text(cluster.name) },
                                     supportingContent = { Text(group.name) },
@@ -2131,7 +2131,7 @@ fun HomeScreen(navController: NavController, backStackEntry: NavBackStackEntry) 
                             .find { it.id == pending.groupId }?.panels
                             ?.filter { newClusterId != null && it.clusterId == newClusterId }
                             ?.sortedBy { it.displayOrder } ?: emptyList()
-                        val seedValues = sourcePanels.zip(newPanels).mapNotNull { (source, new) ->
+                        val seedValues = sourcePanels.zip(newPanels).mapNotNull { [source, new] ->
                             if (source !is Panel.Sensor) return@mapNotNull null
                             val raw = app.connectionManager.latestPayloads.value["${source.brokerId}|${source.topic}"]
                             val value = raw?.let { JsonPath.extract(it, source.jsonPath) } ?: return@mapNotNull null
@@ -2826,7 +2826,7 @@ private fun ClusterCard(
             } ?: (null to false)
         }
     }
-    val (ageText, isStale) = ageState.value
+    val [ageText, isStale] = ageState.value
     // Keyed/derived the same way as ageState, so it only recomposes when the result flips.
     val lowBatteryState = remember(panels, batteryType) {
         derivedStateOf { isClusterLowBattery(panels, payloadsState.value, batteryType) }
@@ -3082,7 +3082,9 @@ private data class SensorTileDerived(
     val alert: SensorAlert,
     val isPresenceField: Boolean,
     val isPresent: Boolean,
-    val orphaned: Boolean
+    val orphaned: Boolean,
+    // Feeds a barometer tile's dial needle - see SensorTile's numericValue.
+    val numericValue: Double?
 )
 
 /** Renders a single Sensor or Toggle tile, wired up to its live payload and edit/toggle actions. */
@@ -3125,7 +3127,10 @@ private fun PanelTile(
                         else -> "--"
                     }
                     val alert = idealRangeAlert(panel, payloads)
-                    SensorTileDerived(value, alert, isPresenceField, isPresent, isOrphanedTopic(app, panel.brokerId, panel.topic))
+                    SensorTileDerived(
+                        value, alert, isPresenceField, isPresent, isOrphanedTopic(app, panel.brokerId, panel.topic),
+                        extracted?.toDoubleOrNull()
+                    )
                 }
             }
             SensorTile(
@@ -3142,7 +3147,8 @@ private fun PanelTile(
                 editable = panel.editable || TemperatureAlertManager.isTemperatureAlertPanel(panel) ||
                     isTankLevelPanel(panel) || panel.tankCapacity != null,
                 onEditValue = { onEditSensorValue(panel) },
-                orphaned = derived.orphaned
+                orphaned = derived.orphaned,
+                numericValue = derived.numericValue
             )
         }
 
@@ -3364,7 +3370,7 @@ private fun PermitJoinDialog(
         }
     }
     fun labelFor(topic: Triple<String, String, String>): String {
-        val (_, brokerName, baseTopic) = topic
+        val [_, brokerName, baseTopic] = topic
         return if (showBrokerName) "$baseTopic ($brokerName)" else baseTopic
     }
 
@@ -3410,7 +3416,7 @@ private fun PermitJoinDialog(
                         }
                     }
                     if (selected != null) {
-                        val (brokerId, _, baseTopic) = selected
+                        val [brokerId, _, baseTopic] = selected
                         Spacer(Modifier.height(16.dp))
                         // Only routers/coordinator can be targeted by permit_join's "device" field
                         // (end devices don't route child joins) - see PermitJoin.routerFriendlyNames.

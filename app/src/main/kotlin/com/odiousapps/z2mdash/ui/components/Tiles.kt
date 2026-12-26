@@ -6,6 +6,7 @@ import androidx.compose.animation.core.animateFloat
 import androidx.compose.animation.core.infiniteRepeatable
 import androidx.compose.animation.core.rememberInfiniteTransition
 import androidx.compose.animation.core.tween
+import androidx.compose.foundation.Canvas
 import androidx.compose.foundation.clickable
 import androidx.compose.foundation.layout.Arrangement
 import androidx.compose.foundation.layout.Column
@@ -16,6 +17,7 @@ import androidx.compose.foundation.layout.height
 import androidx.compose.foundation.layout.heightIn
 import androidx.compose.foundation.layout.padding
 import androidx.compose.foundation.layout.size
+import androidx.compose.foundation.layout.width
 import androidx.compose.foundation.shape.RoundedCornerShape
 import androidx.compose.material.icons.Icons
 import androidx.compose.material.icons.filled.Air
@@ -23,6 +25,7 @@ import androidx.compose.material.icons.filled.BatteryFull
 import androidx.compose.material.icons.filled.Blinds
 import androidx.compose.material.icons.filled.Bolt
 import androidx.compose.material.icons.filled.Co2
+import androidx.compose.material.icons.filled.Compress
 import androidx.compose.material.icons.filled.DeviceThermostat
 import androidx.compose.material.icons.filled.Doorbell
 import androidx.compose.material.icons.filled.GasMeter
@@ -61,7 +64,11 @@ import androidx.compose.runtime.Composable
 import androidx.compose.ui.Alignment
 import androidx.compose.ui.Modifier
 import androidx.compose.ui.graphics.Color
+import androidx.compose.ui.geometry.Offset
+import androidx.compose.ui.geometry.Size
 import androidx.compose.ui.graphics.SolidColor
+import androidx.compose.ui.graphics.StrokeCap
+import androidx.compose.ui.graphics.drawscope.Stroke
 import androidx.compose.ui.graphics.lerp
 import androidx.compose.ui.graphics.vector.ImageVector
 import androidx.compose.ui.graphics.vector.addPathNodes
@@ -133,6 +140,8 @@ internal fun iconFor(tileIcon: TileIcon): ImageVector = when (tileIcon) {
     TileIcon.COUNTDOWN -> Icons.Default.Timer
     TileIcon.SEEDLING -> Seedling
     TileIcon.TANK -> Icons.Default.Waves
+    // Only seen in pickers - on a tile it's drawn as BarometerDial instead.
+    TileIcon.BAROMETER -> Icons.Default.Compress
 }
 
 @Composable
@@ -165,7 +174,9 @@ fun SensorTile(
     // Solid bright red when the tile's topic is outside every base topic its broker is set to read
     // and nothing has arrived on it this session - e.g. a base topic since removed from the broker
     // (see isOrphanedTopic in HomeScreen). Overrides any range alert colouring.
-    orphaned: Boolean = false
+    orphaned: Boolean = false,
+    // The reading as a number, for TileIcon.BAROMETER's dial needle - null hides the needle.
+    numericValue: Double? = null
 ) {
     val flashingAlertColor = when (alert) {
         SensorAlert.BELOW_MIN -> AlertRed
@@ -208,14 +219,21 @@ fun SensorTile(
             horizontalAlignment = Alignment.CenterHorizontally,
             verticalArrangement = Arrangement.Center
         ) {
-            Icon(
-                iconFor(icon),
-                contentDescription = null,
-                tint = iconTint ?: LocalContentColor.current,
-                modifier = Modifier.size(24.dp * scale)
-                    .then(if (editable) Modifier.clickable(onClick = onEdit) else Modifier)
-            )
-            Spacer(Modifier.height(8.dp * scale))
+            val iconClick = if (editable) Modifier.clickable(onClick = onEdit) else Modifier
+            if (icon == TileIcon.BAROMETER) {
+                // 40dp + 4dp spacer stands in for the 24dp icon + 8dp spacer, keeping the tile
+                // within its usual 120dp height so it doesn't stretch the row it sits in.
+                BarometerDial(numericValue, Modifier.width(72.dp * scale).height(40.dp * scale).then(iconClick))
+                Spacer(Modifier.height(4.dp * scale))
+            } else {
+                Icon(
+                    iconFor(icon),
+                    contentDescription = null,
+                    tint = iconTint ?: LocalContentColor.current,
+                    modifier = Modifier.size(24.dp * scale).then(iconClick)
+                )
+                Spacer(Modifier.height(8.dp * scale))
+            }
             Text(
                 if (unit.isNotBlank()) "$value$unit" else value,
                 // lineHeight scaled alongside fontSize - Material3's typography styles set an
@@ -246,6 +264,67 @@ fun SensorTile(
                 modifier = Modifier.fillMaxWidth()
             )
         }
+    }
+}
+
+/**
+ * The scale a barometer's dial spans, picked from the reading's own magnitude so it works whatever
+ * unit the sensor reports in - each roughly the classic 950-1050 hPa barometer face.
+ */
+private fun barometerRange(value: Double): ClosedFloatingPointRange<Double> = when {
+    value < 50 -> 28.0..31.0 // inHg
+    value < 200 -> 95.0..105.0 // kPa
+    value < 900 -> 712.0..788.0 // mmHg
+    else -> 950.0..1050.0 // hPa / mbar
+}
+
+/**
+ * A half-circle barometer face: blue for low pressure (rain), neutral through the middle (change),
+ * yellow for high (fair), with a needle at [value]. Null draws the face with no needle.
+ */
+@Composable
+private fun BarometerDial(value: Double?, modifier: Modifier = Modifier) {
+    val needleColor = LocalContentColor.current
+    val neutral = needleColor.copy(alpha = 0.3f)
+    Canvas(modifier) {
+        val stroke = 5.dp.toPx()
+        val pivotRadius = 3.dp.toPx()
+        val radius = minOf(size.width / 2 - stroke / 2, size.height - stroke / 2 - pivotRadius)
+        val centre = Offset(size.width / 2, size.height - pivotRadius)
+        val arcTopLeft = Offset(centre.x - radius, centre.y - radius)
+        val arcSize = Size(radius * 2, radius * 2)
+        // (start fraction, end fraction, colour) across the 180 degrees from left to right.
+        listOf(Triple(0f, 0.45f, AlertBlue), Triple(0.45f, 0.7f, neutral), Triple(0.7f, 1f, AlertYellow))
+            .forEach { (from, to, colour) ->
+                drawArc(colour, 180f + from * 180f, (to - from) * 180f, false, arcTopLeft, arcSize, style = Stroke(stroke))
+            }
+        val tickOuter = radius - stroke / 2 - 1.dp.toPx()
+        val tickInner = tickOuter - 3.dp.toPx()
+        for (i in 0..10) {
+            val angle = Math.toRadians(180.0 + i * 18.0)
+            val cos = kotlin.math.cos(angle).toFloat()
+            val sin = kotlin.math.sin(angle).toFloat()
+            drawLine(
+                neutral,
+                Offset(centre.x + cos * tickInner, centre.y + sin * tickInner),
+                Offset(centre.x + cos * tickOuter, centre.y + sin * tickOuter),
+                strokeWidth = 1.dp.toPx()
+            )
+        }
+        if (value != null) {
+            val range = barometerRange(value)
+            val fraction = ((value - range.start) / (range.endInclusive - range.start)).coerceIn(0.0, 1.0)
+            val angle = Math.toRadians(180.0 + fraction * 180.0)
+            val length = radius - stroke
+            drawLine(
+                needleColor,
+                centre,
+                Offset(centre.x + kotlin.math.cos(angle).toFloat() * length, centre.y + kotlin.math.sin(angle).toFloat() * length),
+                strokeWidth = 2.dp.toPx(),
+                cap = StrokeCap.Round
+            )
+        }
+        drawCircle(needleColor, pivotRadius, centre)
     }
 }
 

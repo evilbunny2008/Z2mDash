@@ -200,7 +200,7 @@ fun AddPanelScreen(navController: NavController, groupId: String, panelId: Strin
                         // group's existing cluster of that name, or starts a new one.
                         val renamingOwnCluster = isEditing && existing.clusterId.isNotBlank() &&
                             clusterName.isNotBlank() && clusterName != originalClusterName
-                        val (clusterId, newCluster) = when {
+                        val [clusterId, newCluster] = when {
                             clusterName.isBlank() -> "" to null
                             originalClusterId.isNotBlank() && clusterName == originalClusterName -> originalClusterId to null
                             renamingOwnCluster -> existing.clusterId to null

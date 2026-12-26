@@ -357,7 +357,7 @@ fun pushClusterRenameForAutoConfiguredDevices(
         if (owned.isEmpty()) null else device to owned
     }
 
-    panelIdsByDevice.forEach { (device, ownedPanelIds) ->
+    panelIdsByDevice.forEach { [device, ownedPanelIds] ->
         val currentPayload = currentPayloadFor(app, device) ?: return@forEach
         val deviceConfig = SensorDiscovery.parseDeviceAppConfig(currentPayload) ?: return@forEach
         val orderedPanels = orderedPanelsOf(app, device)
@@ -517,8 +517,8 @@ fun publishAppTopicForClusterIfMissing(
     val orderedClusterKeys = group.panels
         .groupBy { it.clusterKey }
         .entries
-        .sortedBy { (_, ps) -> ps.minOf { it.displayOrder } }
-        .map { (key, _) -> key }
+        .sortedBy { [_, ps] -> ps.minOf { it.displayOrder } }
+        .map { [key, _] -> key }
     val groupOrder = orderedClusterKeys.indexOf(clusterId).takeIf { it >= 0 }?.plus(1)
 
     val payload = SensorDiscovery.buildAppConfigPayload(
@@ -672,10 +672,10 @@ fun forceRepublishGroupAppTopics(app: Z2mDashApplication, groupId: String) {
     // its own echo gets reconciled, silently scrambling the whole group's order on every Force
     // Upload rather than just republishing content.
     val orderedClusterKeys = clusterBuckets.entries
-        .sortedBy { (_, ps) -> ps.minOf { it.displayOrder } }
-        .map { (key, _) -> key }
+        .sortedBy { [_, ps] -> ps.minOf { it.displayOrder } }
+        .map { [key, _] -> key }
 
-    clusterBuckets.forEach { (clusterKey, panels) ->
+    clusterBuckets.forEach { [clusterKey, panels] ->
         val topic = SensorDiscovery.commonTopicPrefix(panels)
         if (topic.isBlank()) return@forEach
         val clusterId = panels.first().clusterId
@@ -748,7 +748,7 @@ private fun pushRestoredLayout(app: Z2mDashApplication, orderVersion: Long) {
     val config = app.configRepository.config.value
     config.groups.forEachIndexed { groupIndex, group ->
         val clusterOrder = group.panels.groupBy { it.clusterKey }.entries
-            .sortedBy { (_, panels) -> panels.minOf { it.displayOrder } }
+            .sortedBy { [_, panels] -> panels.minOf { it.displayOrder } }
             .map { it.key }
         config.autoConfiguredDevices.forEach { device ->
             val devicePanels = group.panels.filter { it.id in device.createdPanelIds }

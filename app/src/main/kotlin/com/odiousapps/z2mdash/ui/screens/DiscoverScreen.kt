@@ -255,7 +255,7 @@ fun DiscoverScreen(navController: NavController, initialBrokerId: String? = null
                                         idealRangeTopic = sensor.idealRangeTopic?.takeIf { useIdeal } ?: "",
                                         clusterId = ""
                                     )
-                                    val (clusterId, newCluster) = clusterIdsByTopic[sensor.topic]?.let { it.first to null }
+                                    val [clusterId, newCluster] = clusterIdsByTopic[sensor.topic]?.let { it.first to null }
                                         ?: app.configRepository.clusterForName(targetGroupId, sensor.topic.substringAfterLast("/"))
                                             .also { clusterIdsByTopic[sensor.topic] = it }
                                     app.configRepository.addPanelToGroup(targetGroupId, panel.withClusterId(clusterId), newCluster)
