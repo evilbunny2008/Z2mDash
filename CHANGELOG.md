@@ -4,11 +4,11 @@ All notable user-facing changes to Z2M Dash, newest first. Generated from
 `metadata/en-US/changelogs/<versionCode>.txt`; dates are when each versionCode
 first appeared in `app/build.gradle.kts` (or when its changelog was added).
 
-## 0.0.156 (versionCode 156)
+## 0.0.156 (versionCode 156) – 2026-12-26
 
 - Topic and JSON field boxes on the add/edit tile screen now suggest as you type: topics already seen on the broker (plus "/set" command topics), and the field names in that topic's latest message.
 
-## 0.0.155 (versionCode 155)
+## 0.0.155 (versionCode 155) – 2026-12-26
 
 - New WIND_VANE tile icon: a wind direction tile with it shows a compass with an arrow pointing to the bearing, in degrees or as a compass point such as "NE". Wind direction fields now pick it (and °) automatically.
 

@@ -1,5 +1,8 @@
+#!/usr/bin/python3
+
 import os, re, subprocess, sys
-repo = sys.argv[1]
+# Repo root: the first argument if given, else the folder above this script.
+repo = sys.argv[1] if len(sys.argv) > 1 else os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 d = os.path.join(repo, "metadata/en-US/changelogs")
 def git(*a):
     return subprocess.run(["git", "-C", repo, *a], capture_output=True, text=True).stdout
