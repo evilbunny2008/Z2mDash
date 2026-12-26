@@ -21,3 +21,5 @@
 /gradlew.bat
 /.kotlin
 /.run
+# Google Play API service account keys (see scripts/play-upload-native-symbols.py)
+*service-account*.json
