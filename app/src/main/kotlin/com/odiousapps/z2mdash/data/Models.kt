@@ -51,7 +51,8 @@ enum class TileIcon {
     // Draws as a barometer dial rather than a plain glyph - see SensorTile's BarometerDial.
     BAROMETER,
     // Draws as a compass with an arrow at the reported bearing - see SensorTile's WindVaneDial.
-    WIND_VANE
+    WIND_VANE,
+    RAIN
 }
 
 @Serializable

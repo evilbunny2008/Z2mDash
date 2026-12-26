@@ -16,8 +16,9 @@ import androidx.compose.ui.Modifier
 import androidx.compose.ui.focus.onFocusChanged
 import androidx.compose.ui.text.style.TextOverflow
 
-// Enough to pick from without the menu covering the whole form.
-private const val MAX_SUGGESTIONS = 8
+// Only a guard against building thousands of menu rows on a huge broker - the menu scrolls, and
+// every match up to this shows (a cap of 8 hid e.g. a weather station's wind topics behind its others).
+private const val MAX_SUGGESTIONS = 500
 
 /**
  * An OutlinedTextField that offers [suggestions] containing what's typed so far (case ignored),

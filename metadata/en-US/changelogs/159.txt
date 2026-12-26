@@ -1,0 +1,1 @@
+- Topic and JSON field suggestions now list every match instead of only the first 8, so e.g. a weather station's wind topics no longer stay hidden until more is typed.

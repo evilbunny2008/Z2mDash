@@ -649,3 +649,19 @@ first appeared in `app/build.gradle.kts` (or when its changelog was added).
 ## 0.0.158 (versionCode 158) – 2026-12-26
 
 - Wind direction compass points are now translated, e.g. "NO" in German or "北東" in Japanese.
+
+## 0.0.159 (versionCode 159)
+
+- Topic and JSON field suggestions now list every match instead of only the first 8, so e.g. a weather station's wind topics no longer stay hidden until more is typed.
+
+## 0.0.160 (versionCode 160)
+
+- New RAIN tile icon (an umbrella). Rain fields now pick it automatically, with mm (or mm/h for a rain rate) and one decimal place.
+
+## 0.0.161 (versionCode 161)
+
+- Saving a new or edited tile now scrolls back to its own cluster, instead of the top of its group.
+
+## 0.0.162 (versionCode 162)
+
+- Dragging tiles within a cluster no longer makes the cluster jump between the top and bottom of its group, on this phone or on others sharing the broker.

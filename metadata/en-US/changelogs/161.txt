@@ -1,0 +1,1 @@
+- Saving a new or edited tile now scrolls back to its own cluster, instead of the top of its group.

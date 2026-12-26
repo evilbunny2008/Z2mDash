@@ -1,0 +1,1 @@
+- Dragging tiles within a cluster no longer makes the cluster jump between the top and bottom of its group, on this phone or on others sharing the broker.

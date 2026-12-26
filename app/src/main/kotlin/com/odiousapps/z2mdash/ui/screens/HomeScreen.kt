@@ -189,7 +189,7 @@ fun HomeScreen(navController: NavController, backStackEntry: NavBackStackEntry) 
     val listState = rememberLazyListState(
         cacheWindow = LazyLayoutCacheWindow(ahead = 4000.dp, behind = 4000.dp)
     )
-    // AddPanelScreen sets this on save (new panel, not edit) via Navigation Compose's result
+    // AddPanelScreen sets this on save (new panel or edit) via Navigation Compose's result
     // passing pattern, so the newly-added panel's group can scroll into view.
     //
     // Uses this screen's own NavBackStackEntry rather than navController.currentBackStackEntry -
@@ -620,6 +620,16 @@ fun HomeScreen(navController: NavController, backStackEntry: NavBackStackEntry) 
         }
         requester?.bringIntoView()
         pendingScrollToClusterKey = null
+    }
+    // AddPanelScreen sets this ("<groupId>::<clusterKey>") on save alongside scrollToGroupId, so
+    // the saved panel's own cluster scrolls into view rather than just the top of its group.
+    val scrollToClusterKey by backStackEntry.savedStateHandle
+        .getStateFlow<String?>("scrollToClusterKey", null)
+        .collectAsState()
+    LaunchedEffect(scrollToClusterKey) {
+        val targetKey = scrollToClusterKey ?: return@LaunchedEffect
+        pendingScrollToClusterKey = targetKey
+        backStackEntry.savedStateHandle.set<String?>("scrollToClusterKey", null)
     }
 
     // Auto-scrolls the LazyColumn while a group or cluster drag's virtual position nears the top/
@@ -1637,6 +1647,14 @@ fun HomeScreen(navController: NavController, backStackEntry: NavBackStackEntry) 
                                                 DisposableEffect(standalonePanel.id) {
                                                     onDispose { panelBounds.remove(standalonePanel.id) }
                                                 }
+                                                // Registered under its Panel.clusterKey ("__single__<id>"),
+                                                // so saving a standalone tile can scroll to it like a cluster.
+                                                val standaloneKey = "${group.id}::${standalonePanel.clusterKey}"
+                                                val standaloneBringIntoViewRequester = remember(standaloneKey) { BringIntoViewRequester() }
+                                                DisposableEffect(standaloneKey) {
+                                                    clusterBringIntoViewRequesters[standaloneKey] = standaloneBringIntoViewRequester
+                                                    onDispose { clusterBringIntoViewRequesters.remove(standaloneKey) }
+                                                }
                                                 PanelTile(
                                                     panel = standalonePanel,
                                                     groupId = group.id,
@@ -1650,6 +1668,7 @@ fun HomeScreen(navController: NavController, backStackEntry: NavBackStackEntry) 
                                                         .onGloballyPositioned { coordinates ->
                                                             panelBounds[standalonePanel.id] = coordinates.boundsInWindow()
                                                         }
+                                                        .bringIntoViewRequester(standaloneBringIntoViewRequester)
                                                 )
                                             } else {
                                                 val compoundKey = "${group.id}::$clusterId"
@@ -2500,9 +2519,23 @@ private fun pushOrderUpdateIfAutoConfigured(
     }
 
     val orderVersion = System.currentTimeMillis()
-    val updatedPayload = SensorDiscovery.updateOrderingInAppPayload(
+    val reorderedPayload = SensorDiscovery.updateOrderingInAppPayload(
         currentPayload, panelOrderByIndex, controlOrderByIndex, orderVersion
     ) ?: return
+    // Also stamp the cluster's current place in its group (1-based, as pushGroupOrderUpdatesForClusters
+    // numbers it). Another phone rebuilds each panel's order as group_order * 1000 + panel_order, so
+    // without it a payload lacking group_order put the cluster at the top of the group there.
+    val clusterRank = app.configRepository.config.value.groups
+        .find { g -> g.panels.any { it.id in panelIdSet } }
+        ?.let { g ->
+            g.panels.groupBy { it.clusterKey }.values
+                .sortedBy { bucket -> bucket.minOf { it.displayOrder } }
+                .indexOfFirst { bucket -> bucket.any { it.id in panelIdSet } }
+        }
+        ?.takeIf { it >= 0 }
+    val updatedPayload = clusterRank
+        ?.let { SensorDiscovery.updateGroupOrderInAppPayload(reorderedPayload, it + 1, orderVersion) }
+        ?: reorderedPayload
     app.connectionManager.publish(device.brokerId, device.appConfigTopic, updatedPayload, retain = true)
     // See the matching comment in pushGroupOrderUpdatesForClusters below - without
     // this, the "#"-subscribed echo of our own publish (or a stale retained

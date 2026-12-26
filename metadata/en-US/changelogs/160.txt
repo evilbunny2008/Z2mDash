@@ -1,0 +1,1 @@
+- New RAIN tile icon (an umbrella). Rain fields now pick it automatically, with mm (or mm/h for a rain rate) and one decimal place.

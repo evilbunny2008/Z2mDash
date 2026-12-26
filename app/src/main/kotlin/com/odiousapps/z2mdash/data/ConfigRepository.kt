@@ -318,11 +318,24 @@ class ConfigRepository(private val context: Context, private val scope: Coroutin
      * (first = lowest), leaving other clusters/panels untouched. Preserves the cluster's
      * existing minimum displayOrder (rather than resetting to 0) so its position among
      * other clusters doesn't shift.
+     *
+     * A cluster still at the Int.MAX_VALUE "no order" default (an "/app" config with no order
+     * information, or tiles added with a blank order) has no room above that minimum: counting up
+     * from it overflowed to a large negative number, jumping the cluster to the top of its group,
+     * until the device's config put it back at the bottom. So the group is first renumbered into
+     * its current on-screen order (see [normalizedGroupOrder]), which leaves every cluster where it
+     * was.
      */
     fun reorderPanelsInCluster(groupId: String, orderedPanelIds: List<String>) = update { cfg ->
-        val updatedGroups = cfg.groups.map { g ->
-            if (g.id != groupId) return@map g
+        val updatedGroups = cfg.groups.map { original ->
+            if (original.id != groupId) return@map original
             val panelIdSet = orderedPanelIds.toSet()
+            val clusterMin = original.panels.filter { it.id in panelIdSet }.minOfOrNull { it.displayOrder } ?: 0
+            val g = if (clusterMin.toLong() + orderedPanelIds.size > Int.MAX_VALUE) {
+                normalizedGroupOrder(original)
+            } else {
+                original
+            }
             val baseOrder = g.panels.filter { it.id in panelIdSet }
                 .minOfOrNull { it.displayOrder } ?: 0
             val newOrderByPanelId = orderedPanelIds.withIndex()
@@ -332,6 +345,24 @@ class ConfigRepository(private val context: Context, private val scope: Coroutin
             })
         }
         cfg.copy(groups = updatedGroups)
+    }
+
+    /**
+     * [group] renumbered in the order the Home screen shows it - clusters by their lowest
+     * displayOrder (ties in list order), panels by displayOrder within each - spaced like
+     * [reorderClustersInGroup], so nothing moves on screen but every value is finite.
+     */
+    private fun normalizedGroupOrder(group: PanelGroup): PanelGroup {
+        val buckets = group.panels.groupBy { it.clusterKey }.values
+            .map { bucket -> bucket.sortedBy { it.displayOrder } }
+            .sortedBy { bucket -> bucket.minOf { it.displayOrder } }
+        val newOrderByPanelId = mutableMapOf<String, Int>()
+        buckets.forEachIndexed { clusterIndex, bucket ->
+            bucket.forEachIndexed { withinIndex, panel -> newOrderByPanelId[panel.id] = clusterIndex * 1000 + withinIndex }
+        }
+        return group.copy(panels = group.panels.map { panel ->
+            newOrderByPanelId[panel.id]?.let { panel.withDisplayOrder(it) } ?: panel
+        })
     }
 
     /**

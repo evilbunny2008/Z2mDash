@@ -1083,8 +1083,16 @@ object SensorDiscovery {
     private fun isWindDirectionKey(key: String): Boolean =
         key.contains("wind", ignoreCase = true) && key.contains("dir", ignoreCase = true)
 
+    // e.g. "rain", "rain_rate", "dailyrain" - but not "drain".
+    private fun isRainKey(key: String): Boolean =
+        key.contains("rain", ignoreCase = true) && !key.contains("drain", ignoreCase = true)
+
+    // A rate ("rain_rate", "rainrate") rather than an amount fallen.
+    private fun isRainRateKey(key: String): Boolean = isRainKey(key) && key.contains("rate", ignoreCase = true)
+
     fun suggestedIcon(key: String): TileIcon = when {
         isWindDirectionKey(key) -> TileIcon.WIND_VANE
+        isRainKey(key) -> TileIcon.RAIN
         key.contains("fertility", ignoreCase = true) -> TileIcon.SEEDLING
         key.contains("pressure", ignoreCase = true) -> TileIcon.BAROMETER
         key.contains("liquid_level", ignoreCase = true) -> TileIcon.TANK
@@ -1118,6 +1126,8 @@ object SensorDiscovery {
 
     fun suggestedUnit(key: String): String = when {
         isWindDirectionKey(key) -> "\u00b0"
+        isRainRateKey(key) -> "mm/h"
+        isRainKey(key) -> "mm"
         key.contains("temperature", ignoreCase = true) -> "\u00b0C"
         key.contains("humidity", ignoreCase = true) -> "%"
         key.contains("moisture", ignoreCase = true) -> "%"
@@ -1140,6 +1150,7 @@ object SensorDiscovery {
     /** Default decimal places for a field when the device's own "/app" config doesn't specify one via panel_decimals - temperature benefits from a decimal (e.g. "21.5"), everything else defaults to whole numbers. */
     fun suggestedDecimals(key: String): Int = when {
         key.contains("temperature", ignoreCase = true) -> 1
+        isRainKey(key) -> 1
         else -> 0
     }
 

@@ -40,8 +40,8 @@ android {
         applicationId = "com.odiousapps.z2mdash"
         minSdk = 26
         targetSdk = 37
-        versionCode = 158
-        versionName = "0.0.158"
+        versionCode = 162
+        versionName = "0.0.162"
     }
 
     // Generates android:localeConfig from the values-*/ folders, so

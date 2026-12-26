@@ -55,6 +55,7 @@ import com.odiousapps.z2mdash.data.Panel
 import com.odiousapps.z2mdash.data.SensorDiscovery
 import com.odiousapps.z2mdash.data.TileIcon
 import com.odiousapps.z2mdash.data.clearRetainedAppTopicsForOrphanedDevices
+import com.odiousapps.z2mdash.data.clusterKey
 import com.odiousapps.z2mdash.data.clusterName
 import com.odiousapps.z2mdash.data.publishAppTopicForClusterIfMissing
 import com.odiousapps.z2mdash.data.pushClusterRenameForAutoConfiguredDevices
@@ -301,11 +302,6 @@ fun AddPanelScreen(navController: NavController, groupId: String, panelId: Strin
                             }
                         } else {
                             app.configRepository.addPanelToGroup(groupId, panel, newCluster)
-                            // Signal back to HomeScreen which group to scroll to - a newly-added
-                            // panel's cluster is likely to be scrolled out of view already.
-                            navController.previousBackStackEntry
-                                ?.savedStateHandle
-                                ?.set("scrollToGroupId", groupId)
                         }
                         // Backfills a "/app" for this panel's (possibly just-created, possibly
                         // just-renamed) cluster if its topic doesn't already have one - see
@@ -313,6 +309,18 @@ fun AddPanelScreen(navController: NavController, groupId: String, panelId: Strin
                         // or one whose cluster already has a config topic.
                         if (clusterId.isNotBlank()) {
                             publishAppTopicForClusterIfMissing(app, groupId, clusterId)
+                        }
+                        // Signal back to HomeScreen where to scroll: the group (which gets its
+                        // content composed) and then the saved panel's own cluster card, for an
+                        // edit as well as an add - otherwise it was left at the top of the group.
+                        // Read back from the saved config, since saving may have moved the panel
+                        // into another cluster.
+                        val savedClusterKey = app.configRepository.config.value.groups
+                            .find { it.id == groupId }?.panels?.find { it.id == panel.id }?.clusterKey
+                            ?: panel.clusterKey
+                        navController.previousBackStackEntry?.savedStateHandle?.let { handle ->
+                            handle["scrollToGroupId"] = groupId
+                            handle["scrollToClusterKey"] = "$groupId::$savedClusterKey"
                         }
                         navController.popBackStack()
                     },

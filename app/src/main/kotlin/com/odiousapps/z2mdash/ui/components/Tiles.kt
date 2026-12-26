@@ -47,6 +47,7 @@ import androidx.compose.material.icons.filled.Speed
 import androidx.compose.material.icons.filled.Thermostat
 import androidx.compose.material.icons.filled.Timer
 import androidx.compose.material.icons.filled.TouchApp
+import androidx.compose.material.icons.filled.Umbrella
 import androidx.compose.material.icons.filled.Vibration
 import androidx.compose.material.icons.filled.Warning
 import androidx.compose.material.icons.filled.Water
@@ -149,6 +150,7 @@ internal fun iconFor(tileIcon: TileIcon): ImageVector = when (tileIcon) {
     TileIcon.BAROMETER -> Icons.Default.Compress
     // Only seen in pickers - on a tile it's drawn as WindVaneDial instead.
     TileIcon.WIND_VANE -> Icons.Default.Explore
+    TileIcon.RAIN -> Icons.Default.Umbrella
 }
 
 @Composable
