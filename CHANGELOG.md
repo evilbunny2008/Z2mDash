@@ -4,9 +4,26 @@ All notable user-facing changes to Z2M Dash, oldest first. Generated from
 `metadata/en-US/changelogs/<versionCode>.txt`; dates are when each versionCode
 first appeared in `app/build.gradle.kts` (or when its changelog was added).
 
+## 0.0.1 (versionCode 1) – 2026-08-22
+
+- First version: MQTT brokers over TCP, SSL, WS and WSS, with collapsible groups of sensor and toggle tiles.
+- Optional background connection, and configuration export/import as a plain JSON file.
+
 ## 0.0.3 (versionCode 3) – 2026-08-24
 
 - Initial release.
+
+## 0.0.4 (versionCode 4) – 2026-08-24
+
+- MQTT backups are now timestamped, so you can keep several and pick which one to restore.
+- Added "Scan for Backups" to find the backups stored on a broker.
+
+## 0.0.5 (versionCode 5) – 2026-08-25
+
+- Added a Terminal tab showing recent messages from every broker.
+- MQTT backups no longer include broker details, and restoring one keeps the brokers already on your device.
+- MQTT backups can now be deleted from the app.
+- Clusters now sit side by side when the screen is wide enough.
 
 ## 0.0.6 (versionCode 6) – 2026-08-25
 
@@ -88,6 +105,19 @@ first appeared in `app/build.gradle.kts` (or when its changelog was added).
 - Fixed a sensor tile's value getting cut off on narrow tiles, and a cluster's 3rd column clipping its tile content
 - Performance: faster cold start, and tiles no longer redraw on every unrelated incoming MQTT message
 
+## 0.0.20 (versionCode 20) – 2026-09-20
+
+- Code clean-up and library updates, no user-facing changes.
+
+## 0.0.21 (versionCode 21) – 2026-09-22
+
+- Editing a tile's cluster name now renames it for every tile that shared the old name.
+- The "Import via code" service has moved to sync.odiousapps.com.
+
+## 0.0.22 (versionCode 22) – 2026-09-22
+
+- Release builds are now optimised. No other changes.
+
 ## 0.0.23 (versionCode 23) – 2026-09-22
 
 - Updated the credential sync/pairing service address to sync.odiousapps.com.
@@ -161,6 +191,12 @@ first appeared in `app/build.gradle.kts` (or when its changelog was added).
 
 - Added a countdown timer icon (a clock face), used for devices/fields with a countdown feature instead of falling back to the generic gauge icon.
 - The icon picker on the Add/Edit Panel screen now shows each icon next to its name, sorted alphabetically.
+
+## 0.0.40 (versionCode 40) – 2026-09-25
+
+- Fixed dragging groups and clusters: the drop target no longer drifts, and the list scrolls when you drag near the top or bottom of the screen.
+- Dropping a cluster now names the group it landed in and scrolls to it.
+- Added a "collapse/expand all groups" button next to "Add group".
 
 ## 0.0.41 (versionCode 41) – 2026-09-25
 
@@ -327,6 +363,10 @@ first appeared in `app/build.gradle.kts` (or when its changelog was added).
 
 - Fixed a watering alert firing almost every time the app restarts - a stale cached reading loaded before the broker reconnects was being compared against the fresh live one, misread as a sudden rise.
 
+## 0.0.81 (versionCode 81) – 2026-09-29
+
+- Fixed changing a cluster's topic breaking or dropping its switch/button panels, because they still pointed at the old topic.
+
 ## 0.0.82 (versionCode 82) – 2026-09-29
 
 - Fixed changing a cluster's topic (e.g. when splitting a Zigbee network onto a second bridge) breaking or dropping its switch/button panels, because the copied-forward config still pointed those controls at the old topic.
@@ -386,6 +426,13 @@ first appeared in `app/build.gradle.kts` (or when its changelog was added).
 
 - Fixed "Duplicate" silently merging the copied panels into an existing cluster instead of creating a new one, if a cluster already happened to have the suggested "<name> copy" name. The suggested name now avoids any clash with an existing cluster in the group.
 
+## 0.0.96 (versionCode 96) – 2026-10-01
+
+- Fixed renaming a sensor panel's field so the change is saved to the device's own auto-config instead of reverting or duplicating later.
+- Fixed dragging a panel into a cluster sometimes picking the wrong, scrolled-off cluster.
+- Fixed two discovered devices with the same name replacing each other's "new device found" notification.
+- Other fixes to auto-config sync and reordering.
+
 ## 0.0.97 (versionCode 97) – 2026-10-01
 
 - Fixed renaming a sensor panel's field so the change is actually saved back to the device's own auto-config, preventing it from silently reverting or duplicating later.
@@ -405,6 +452,14 @@ first appeared in `app/build.gradle.kts` (or when its changelog was added).
 ## 0.0.100 (versionCode 100) – 2026-10-01
 
 - Fixed a manually-created cluster jumping to the bottom of its group the moment any of its fields were first synced to its own auto-config (e.g. entering an ideal moisture range). Also fixes the same scrambling happening to every cluster in a group on "Force Upload".
+
+## 0.0.101 (versionCode 101) – 2026-10-01
+
+- Fixed an already-configured cluster jumping to the bottom of its group when editing a value panel on it, such as a moisture min/max threshold.
+
+## 0.0.102 (versionCode 102) – 2026-10-01
+
+- The undo message can now be swiped away instead of waiting for it to time out.
 
 ## 0.0.103 (versionCode 103) – 2026-10-02
 
@@ -516,6 +571,12 @@ first appeared in `app/build.gradle.kts` (or when its changelog was added).
 
 - Undo prompt after dragging now defaults to 30 seconds, and can be set up to 60 seconds
 - New 'Lock Layout' setting (on by default) stops tiles, clusters, and groups from being moved by dragging
+
+## 0.0.127 (versionCode 127) – 2026-10-14
+
+- Changing a min/max threshold tile's field to a live reading (e.g. illuminance) now moves it to the sensor's own topic, so it no longer shows "--".
+- Retargeting or deleting a min/max threshold tile, or clearing a tile's ideal range topic, now removes that threshold, so tiles stop being coloured against it.
+- Soil fertility readings get a new seedling icon and µS/cm unit.
 
 ## 0.0.128 (versionCode 128) – 2026-10-14
 
@@ -666,19 +727,21 @@ first appeared in `app/build.gradle.kts` (or when its changelog was added).
 
 - Dragging tiles within a cluster no longer makes the cluster jump between the top and bottom of its group, on this phone or on others sharing the broker.
 
-## 0.0.163 (versionCode 163)
+## 0.0.163 (versionCode 163) – 2026-12-29
 
 - Clusters can now be marked as running on rechargeable alkaline batteries (tap the cluster's battery icon). As going flat can ruin them, they get a critical alert and an in-app popup at 10%, on top of the usual warning at 20%.
 
-## 0.0.164 (versionCode 164)
+## 0.0.164 (versionCode 164) – 2026-12-29
 
 - The 15-minute background check now covers batteries too, so rechargeable alkaline batteries running low are caught while the app is closed (needs retain turned on in Zigbee2MQTT).
 - Critical alerts for rechargeable alkaline batteries now have their own switch and test button in the Alarm/Alert settings.
 
-## 0.0.165 (versionCode 165)
+## 0.0.165 (versionCode 165) – 2026-12-29
 
 - The Rechargeable Alkaline Alerts switch now covers both the usual warning at 20% and the critical alert at 10%, whether or not Low Battery Alerts is on.
 
-## 0.0.166 (versionCode 166)
+## 0.0.166 (versionCode 166) – 2026-12-29
 
-- No user-facing changes - the README and store description now cover rechargeable alkaline batteries.
+- Clusters can now be set to rechargeable alkaline batteries: the usual warning at 20%, then a critical alert and popup at 10%, as going flat can ruin them.
+- These alerts have their own switch in the Alarm/Alert settings.
+- The 15-minute background check now covers batteries too (needs retain turned on in Zigbee2MQTT).

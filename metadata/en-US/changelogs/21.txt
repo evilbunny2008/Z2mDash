@@ -1,0 +1,2 @@
+- Editing a tile's cluster name now renames it for every tile that shared the old name.
+- The "Import via code" service has moved to sync.odiousapps.com.

@@ -1,0 +1,4 @@
+- Fixed renaming a sensor panel's field so the change is saved to the device's own auto-config instead of reverting or duplicating later.
+- Fixed dragging a panel into a cluster sometimes picking the wrong, scrolled-off cluster.
+- Fixed two discovered devices with the same name replacing each other's "new device found" notification.
+- Other fixes to auto-config sync and reordering.

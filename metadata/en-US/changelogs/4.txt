@@ -1,0 +1,2 @@
+- MQTT backups are now timestamped, so you can keep several and pick which one to restore.
+- Added "Scan for Backups" to find the backups stored on a broker.

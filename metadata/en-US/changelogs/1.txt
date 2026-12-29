@@ -1,0 +1,2 @@
+- First version: MQTT brokers over TCP, SSL, WS and WSS, with collapsible groups of sensor and toggle tiles.
+- Optional background connection, and configuration export/import as a plain JSON file.

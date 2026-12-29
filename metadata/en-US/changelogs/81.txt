@@ -1,0 +1,1 @@
+- Fixed changing a cluster's topic breaking or dropping its switch/button panels, because they still pointed at the old topic.

@@ -1,0 +1,3 @@
+- Fixed dragging groups and clusters: the drop target no longer drifts, and the list scrolls when you drag near the top or bottom of the screen.
+- Dropping a cluster now names the group it landed in and scrolls to it.
+- Added a "collapse/expand all groups" button next to "Add group".

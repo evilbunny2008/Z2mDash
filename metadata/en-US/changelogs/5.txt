@@ -1,0 +1,4 @@
+- Added a Terminal tab showing recent messages from every broker.
+- MQTT backups no longer include broker details, and restoring one keeps the brokers already on your device.
+- MQTT backups can now be deleted from the app.
+- Clusters now sit side by side when the screen is wide enough.

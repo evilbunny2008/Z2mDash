@@ -1,1 +1,3 @@
-No user-facing changes - the README and store description now cover rechargeable alkaline batteries.
+- Clusters can now be set to rechargeable alkaline batteries: the usual warning at 20%, then a critical alert and popup at 10%, as going flat can ruin them.
+- These alerts have their own switch in the Alarm/Alert settings.
+- The 15-minute background check now covers batteries too (needs retain turned on in Zigbee2MQTT).
