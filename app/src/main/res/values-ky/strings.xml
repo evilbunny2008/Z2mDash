@@ -3,6 +3,7 @@
 	<string name="add_group_create">Түзүү</string>
 	<string name="add_group_name">Топтун аталышы</string>
 	<string name="add_group_title">Топ кошуу</string>
+	<string name="alerts_alkaline">Кайра заряддалуучу щелочтуу батарея эскертүүлөрү</string>
 	<string name="alerts_allow">Уруксат берүү</string>
 	<string name="alerts_battery">Батареянын заряды аз эскертүүлөрү</string>
 	<string name="alerts_battery_detail" formatted="false">Кайсы бир түзмөк батареянын деңгээлин 20% же андан төмөн деп билдиргенде эскертүү</string>
@@ -11,7 +12,7 @@
 	<string name="alerts_notifications_off_detail">%1$s колдонмосуна билдирме жөнөтүүгө уруксат берилмейинче эскертүүлөр көрсөтүлбөйт</string>
 	<string name="alerts_open_settings">Жөндөөлөр</string>
 	<string name="alerts_retain_off">Айрым датчиктер сакталбайт</string>
-	<string name="alerts_retain_off_detail">Zigbee2MQTT %1$s сактабайт, ошондуктан колдонмо жабык турганда алардын температура эскертүүлөрүн текшерүү мүмкүн эмес – Zigbee2MQTT ичинде алар үчүн retain күйгүзүңүз</string>
+	<string name="alerts_retain_off_detail">Zigbee2MQTT %1$s сактабайт, ошондуктан колдонмо жабык турганда алардын температура жана батарея эскертүүлөрүн текшерүү мүмкүн эмес – Zigbee2MQTT ичинде алар үчүн retain күйгүзүңүз</string>
 	<string name="alerts_smoke">Түтүн эскертүүлөрү</string>
 	<string name="alerts_smoke_detail">Кайсы бир түзмөк түтүн аныктаса, эскертүү</string>
 	<string name="alerts_smoke_test_detail">Чыныгы түтүн эскертүүсү менен так ошол эле логика аркылуу чыныгы билдирме жөнөтөт (жогоруда күйгүзүлгөн болсо, үн менен) – керек боло электе анын көңүлүңүздү чындап бура турганын текшерүүнүн жакшы жолу</string>
@@ -54,6 +55,9 @@
 	<string name="backup_wrong_password">Сырсөз туура эмес же файл бузулган</string>
 	<string name="battery_channel">Батареянын заряды аз эскертүүлөрү</string>
 	<string name="battery_channel_desc">Түзмөктүн батареясынын көрсөткүчү төмөндөгөндө эскертет</string>
+	<string name="battery_critical_channel">Батареянын өтө маанилүү эскертүүлөрү</string>
+	<string name="battery_critical_text">Батареяларды азыр заряддаңыз – толук отуруу кайра заряддалуучу щелочтуу батареяларды биротоло бузушу мүмкүн</string>
+	<string name="battery_critical_title">%1$s: батареянын заряды өтө аз (%2$d%%)</string>
 	<string name="battery_notif_test_text">Батареянын заряды аз билдирмеси ушундай көрүнөт</string>
 	<string name="battery_notif_text">Батареянын заряды азайып баратат – %1$s ачуу үчүн таптаңыз</string>
 	<string name="battery_notif_text_percent">Батарея %1$d%% – %2$s ачуу үчүн таптаңыз</string>
@@ -175,9 +179,12 @@
 	<string name="home_add_panel_to">%1$s тобуна панель кошуу</string>
 	<string name="home_add_tile_to">%1$s тобуна плитка кошуу</string>
 	<string name="home_another_group">башка топ</string>
+	<string name="home_battery_type_alkaline">Кайра заряддалуучу щелочтуу батареялар</string>
+	<string name="home_battery_type_alkaline_detail" formatted="false">Толук отуруп калса, алар экинчи эч качан заряддалбай калышы мүмкүн. 20% же андан аз болгондо эскертет, андан соң 10% же андан аз болгондо өтө маанилүү эскертүү жөнөтүп, калкыма терезе көрсөтөт</string>
 	<string name="home_battery_type_cluster">%1$s батарея түрү</string>
 	<string name="home_battery_type_nimh">Кайра заряддалуучу NiMH батареялары</string>
 	<string name="home_battery_type_nimh_detail" formatted="false">NiMH щелочтуу же литий батареяларга караганда төмөнүрөөк чыңалууда иштейт, ошондуктан сенсорлор аны заряддалып турса да дээрлик бош деп көрсөтөт. 20% ордуна 5% же андан аз болгондо эскертет</string>
+	<string name="home_battery_type_standard">Кадимки батареялар</string>
 	<string name="home_battery_type_title">‘%1$s’ батарея түрү</string>
 	<string name="home_change_topic_broad_warning">Бул кластердин панелдеринин баарына ортоктош бир таза түзмөк темасы жок, жалаң аталыштар мейкиндиги гана – бул бир чыныгы түзмөк эмес, бир нече дал келбеген панель болушу мүмкүн. Жылдыруу ошол ортоктош бөлүктү гана алмаштырат, ошондуктан ал сиз күткөндөй колдонулбашы мүмкүн. Адегенде бул кластердин панелдерин өз–өзүнчө текшерип чыккан жакшы</string>
 	<string name="home_change_topic_cluster">%1$s темасын өзгөртүү</string>
@@ -346,7 +353,7 @@
 	<string name="protocol_ws">WS – Web Sockets</string>
 	<string name="protocol_wss">WSS – Web Sockets Secure</string>
 	<string name="retain_warning_dont_show">Кайра көрсөтпөө</string>
-	<string name="retain_warning_text">Zigbee2MQTT бул датчиктерди сактабайт, ошондуктан колдонмо жабык турганда алардын температура эскертүүлөрүн текшерүү мүмкүн эмес:\n\n%1$s\n\nZigbee2MQTT ичинде алар үчүн retain күйгүзүңүз же Жөндөөлөрдөн «%2$s» күйгүзүңүз.</string>
+	<string name="retain_warning_text">Zigbee2MQTT бул датчиктерди сактабайт, ошондуктан колдонмо жабык турганда алардын температура жана батарея эскертүүлөрүн текшерүү мүмкүн эмес:\n\n%1$s\n\nZigbee2MQTT ичинде алар үчүн retain күйгүзүңүз же Жөндөөлөрдөн «%2$s» күйгүзүңүз.</string>
 	<string name="retain_warning_title">Retain өчүк</string>
 	<string name="settings_about">Колдонмо жөнүндө</string>
 	<string name="settings_about_tagline">%1$s – булутсуз, аккаунтсуз, көз карандылыксыз</string>
@@ -385,7 +392,7 @@
 		<item quantity="other">%1$d панель өчүрүлдү</item>
 	</plurals>
 	<string name="settings_periodic_checks">Мезгилдүү текшерүүлөр</string>
-	<string name="settings_periodic_checks_detail">«%1$s» өчүк турганда, температура эскертүүлөрүн болжол менен ар 15 мүнөттө текшерүү – Zigbee2MQTT ичинде retain күйүк болушу керек</string>
+	<string name="settings_periodic_checks_detail">«%1$s» өчүк турганда, температура жана батарея эскертүүлөрүн болжол менен ар 15 мүнөттө текшерүү – Zigbee2MQTT ичинде retain күйүк болушу керек</string>
 	<string name="settings_tile_width">Плитка жана кластердин туурасы</string>
 	<string name="settings_tile_width_detail">Плиткалар (демек, 3 плитка туурасындагы кластер карталары) экранды толтурганга чейин канчалык кеңейе алат – азыр %1$ddp</string>
 	<string name="settings_lock_layout">Жайгашууну кулпулоо</string>

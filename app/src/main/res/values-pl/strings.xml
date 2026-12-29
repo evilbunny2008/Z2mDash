@@ -3,6 +3,7 @@
 	<string name="add_group_create">Utwórz</string>
 	<string name="add_group_name">Nazwa grupy</string>
 	<string name="add_group_title">Dodaj grupę</string>
+	<string name="alerts_alkaline">Alerty akumulatorów alkalicznych</string>
 	<string name="alerts_allow">Zezwól</string>
 	<string name="alerts_battery">Alerty o niskim poziomie baterii</string>
 	<string name="alerts_battery_detail" formatted="false">Powiadamiaj, gdy dowolne urządzenie zgłosi poziom baterii 20% lub niższy</string>
@@ -11,7 +12,7 @@
 	<string name="alerts_notifications_off_detail">Alerty nie mogą być wyświetlane, dopóki aplikacja %1$s nie otrzyma zgody na wysyłanie powiadomień</string>
 	<string name="alerts_open_settings">Ustawienia</string>
 	<string name="alerts_retain_off">Niektóre czujniki nie są zachowywane</string>
-	<string name="alerts_retain_off_detail">Zigbee2MQTT nie zachowuje %1$s, więc ich alertów temperatury nie można sprawdzać, gdy aplikacja jest zamknięta – włącz dla nich retain w Zigbee2MQTT</string>
+	<string name="alerts_retain_off_detail">Zigbee2MQTT nie zachowuje %1$s, więc ich alertów temperatury i baterii nie można sprawdzać, gdy aplikacja jest zamknięta – włącz dla nich retain w Zigbee2MQTT</string>
 	<string name="alerts_smoke">Alerty o dymie</string>
 	<string name="alerts_smoke_detail">Powiadamiaj, gdy dowolne urządzenie zgłosi wykrycie dymu</string>
 	<string name="alerts_smoke_test_detail">Wysyła prawdziwe powiadomienie (z dźwiękiem, jeśli włączono powyżej) przy użyciu dokładnie tej samej logiki co prawdziwy alert o dymie – dobry sposób, by upewnić się, że naprawdę zwróci Twoją uwagę, zanim będzie potrzebny</string>
@@ -54,6 +55,9 @@
 	<string name="backup_wrong_password">Nieprawidłowe hasło lub plik jest uszkodzony</string>
 	<string name="battery_channel">Alerty o niskim poziomie baterii</string>
 	<string name="battery_channel_desc">Alerty, gdy poziom baterii urządzenia spada</string>
+	<string name="battery_critical_channel">Krytyczne alerty baterii</string>
+	<string name="battery_critical_text">Naładuj akumulatory teraz – całkowite rozładowanie może trwale zniszczyć akumulatory alkaliczne</string>
+	<string name="battery_critical_title">%1$s: krytyczny poziom baterii (%2$d%%)</string>
 	<string name="battery_notif_test_text">Tak wygląda powiadomienie o niskim poziomie baterii</string>
 	<string name="battery_notif_text">Bateria się rozładowuje – dotknij, aby otworzyć %1$s</string>
 	<string name="battery_notif_text_percent">Bateria: %1$d%% – dotknij, aby otworzyć %2$s</string>
@@ -185,9 +189,12 @@
 	<string name="home_add_panel_to">Dodaj panel do %1$s</string>
 	<string name="home_add_tile_to">Dodaj kafelek do %1$s</string>
 	<string name="home_another_group">inna grupa</string>
+	<string name="home_battery_type_alkaline">Akumulatory alkaliczne</string>
+	<string name="home_battery_type_alkaline_detail" formatted="false">Po całkowitym rozładowaniu mogą już nigdy się nie naładować. Ostrzega przy 20% lub mniej, a przy 10% lub mniej wysyła alert krytyczny i pokazuje wyskakujące okienko</string>
 	<string name="home_battery_type_cluster">Typ baterii dla %1$s</string>
 	<string name="home_battery_type_nimh">Akumulatory NiMH</string>
 	<string name="home_battery_type_nimh_detail" formatted="false">NiMH działają przy niższym napięciu niż baterie alkaliczne lub litowe, więc czujniki pokazują je jako prawie rozładowane nawet po naładowaniu. Ostrzega przy 5% lub mniej zamiast 20%</string>
+	<string name="home_battery_type_standard">Zwykłe baterie</string>
 	<string name="home_battery_type_title">Typ baterii dla „%1$s”</string>
 	<string name="home_change_topic_broad_warning">Panele tego klastra nie mają jednego wspólnego tematu urządzenia, łączy je tylko ogólna przestrzeń nazw – prawdopodobnie to kilka niepasujących paneli, a nie jedno prawdziwe urządzenie. Przeniesienie zastąpi tylko tę wspólną część, więc może nie zadziałać zgodnie z oczekiwaniami. Warto najpierw sprawdzić panele tego klastra pojedynczo</string>
 	<string name="home_change_topic_cluster">Zmień temat dla %1$s</string>
@@ -362,7 +369,7 @@
 	<string name="protocol_ws">WS – Web Sockets</string>
 	<string name="protocol_wss">WSS – Web Sockets Secure</string>
 	<string name="retain_warning_dont_show">Nie pokazuj ponownie</string>
-	<string name="retain_warning_text">Zigbee2MQTT nie zachowuje tych czujników, więc ich alertów temperatury nie można sprawdzać, gdy aplikacja jest zamknięta:\n\n%1$s\n\nWłącz dla nich retain w Zigbee2MQTT lub włącz „%2$s” w Ustawieniach.</string>
+	<string name="retain_warning_text">Zigbee2MQTT nie zachowuje tych czujników, więc ich alertów temperatury i baterii nie można sprawdzać, gdy aplikacja jest zamknięta:\n\n%1$s\n\nWłącz dla nich retain w Zigbee2MQTT lub włącz „%2$s” w Ustawieniach.</string>
 	<string name="retain_warning_title">Retain jest wyłączony</string>
 	<string name="settings_about">Informacje</string>
 	<string name="settings_about_tagline">%1$s – bez chmury, bez konta, bez uzależnienia</string>
@@ -411,7 +418,7 @@
 		<item quantity="other">Usunięto %1$d panelu</item>
 	</plurals>
 	<string name="settings_periodic_checks">Okresowe sprawdzanie</string>
-	<string name="settings_periodic_checks_detail">Gdy „%1$s” jest wyłączone, sprawdzaj alerty temperatury mniej więcej co 15 minut – wymaga włączonego retain w Zigbee2MQTT</string>
+	<string name="settings_periodic_checks_detail">Gdy „%1$s” jest wyłączone, sprawdzaj alerty temperatury i baterii mniej więcej co 15 minut – wymaga włączonego retain w Zigbee2MQTT</string>
 	<string name="settings_tile_width">Szerokość kafelków i klastrów</string>
 	<string name="settings_tile_width_detail">Jak szerokie mogą być kafelki (a więc i karty klastrów, szerokie na 3 kafelki), aż do wypełnienia ekranu – obecnie %1$ddp</string>
 	<string name="settings_lock_layout">Zablokuj układ</string>

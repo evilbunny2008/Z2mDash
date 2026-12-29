@@ -3,6 +3,7 @@
 	<string name="add_group_create">तयार करा</string>
 	<string name="add_group_name">गटाचे नाव</string>
 	<string name="add_group_title">गट जोडा</string>
+	<string name="alerts_alkaline">रिचार्ज करता येणाऱ्या अल्कलाइन सूचना</string>
 	<string name="alerts_allow">परवानगी द्या</string>
 	<string name="alerts_battery">कमी बॅटरी सूचना</string>
 	<string name="alerts_battery_detail" formatted="false">जेव्हा कोणतेही डिव्हाइस 20% किंवा त्यापेक्षा कमी बॅटरी पातळी नोंदवते तेव्हा सूचित करा</string>
@@ -11,7 +12,7 @@
 	<string name="alerts_notifications_off_detail">जोपर्यंत %1$s ला सूचना पोस्ट करण्याची परवानगी मिळत नाही तोपर्यंत सूचना दाखवल्या जाऊ शकत नाहीत</string>
 	<string name="alerts_open_settings">सेटिंग्ज</string>
 	<string name="alerts_retain_off">काही सेन्सर राखून ठेवले जात नाहीत</string>
-	<string name="alerts_retain_off_detail">Zigbee2MQTT %1$s राखून ठेवत नाही, त्यामुळे अ‍ॅप बंद असताना त्यांचे तापमान सूचना तपासता येत नाहीत – Zigbee2MQTT मध्ये त्यांच्यासाठी retain चालू करा</string>
+	<string name="alerts_retain_off_detail">Zigbee2MQTT %1$s राखून ठेवत नाही, त्यामुळे अ‍ॅप बंद असताना त्यांचे तापमान आणि बॅटरी सूचना तपासता येत नाहीत – Zigbee2MQTT मध्ये त्यांच्यासाठी retain चालू करा</string>
 	<string name="alerts_smoke">स्मोक अलर्ट</string>
 	<string name="alerts_smoke_detail">कोणत्याही डिव्हाइसला धूर आढळल्यास सूचित करा</string>
 	<string name="alerts_smoke_test_detail">वास्तविक स्मोक अलर्ट सारखेच तर्क वापरून खरी सूचना (वर सक्षम असल्यास ध्वनीसह) देते – आपल्याला ती आवश्यक होण्यापूर्वीच लक्ष वेधून घेण्यासाठी चांगला मार्ग आहे</string>
@@ -54,6 +55,9 @@
 	<string name="backup_wrong_password">चुकीचा पासवर्ड, किंवा फाईल दूषित आहे</string>
 	<string name="battery_channel">कमी बॅटरी अलर्ट</string>
 	<string name="battery_channel_desc">डिव्हाइसचे बॅटरी वाचन कमी झाल्यावर सूचना</string>
+	<string name="battery_critical_channel">गंभीर बॅटरी सूचना</string>
+	<string name="battery_critical_text">बॅटऱ्या आत्ताच रिचार्ज करा – पूर्णपणे संपल्याने रिचार्ज करता येणाऱ्या अल्कलाइन बॅटऱ्या कायमच्या खराब होऊ शकतात</string>
+	<string name="battery_critical_title">%1$s बॅटरी अत्यंत कमी आहे (%2$d%%)</string>
 	<string name="battery_notif_test_text">हे एक कमी बॅटरी नोटिफिकेशन कसे दिसेल</string>
 	<string name="battery_notif_text">बॅटरी कमी होत आहे – %1$s उघडण्यासाठी टॅप करा</string>
 	<string name="battery_notif_text_percent">बॅटरी %1$d%% वर – %2$s उघडण्यासाठी टॅप करा</string>
@@ -175,9 +179,12 @@
 	<string name="home_add_panel_to">पॅनेल %1$s मध्ये जोडा</string>
 	<string name="home_add_tile_to">टाइल %1$s मध्ये जोडा</string>
 	<string name="home_another_group">दुसरा गट</string>
+	<string name="home_battery_type_alkaline">रिचार्ज करता येणाऱ्या अल्कलाइन बॅटऱ्या</string>
+	<string name="home_battery_type_alkaline_detail" formatted="false">पूर्णपणे संपल्यास त्या पुन्हा कधीही चार्ज होणार नाहीत अशी शक्यता असते. 20% किंवा त्याखाली इशारा देते, नंतर 10% किंवा त्याखाली गंभीर सूचना पाठवते आणि पॉपअप दाखवते</string>
 	<string name="home_battery_type_cluster">%1$s साठी बॅटरी प्रकार</string>
 	<string name="home_battery_type_nimh">रिचार्ज करता येणाऱ्या NiMH बॅटऱ्या</string>
 	<string name="home_battery_type_nimh_detail" formatted="false">NiMH अल्कलाइन किंवा लिथियमपेक्षा कमी व्होल्टेजवर चालते, त्यामुळे चार्ज असतानाही सेन्सर ती जवळजवळ संपलेली दाखवतात. 20% ऐवजी 5% किंवा त्याखाली गेल्यावर इशारा देते</string>
+	<string name="home_battery_type_standard">सामान्य बॅटऱ्या</string>
 	<string name="home_battery_type_title">‘%1$s’ साठी बॅटरी प्रकार</string>
 	<string name="home_change_topic_broad_warning">या क्लस्टरचे पॅनेल सर्व एकाच स्वच्छ डिव्हाइस विषयाला सामायिक करत नाहीत, फक्त तो आधारभूत नेमस्पेस आहे – हे कदाचित वास्तविक उपकरणाऐवजी काही जुळणारे पॅनेल असू शकते. याला हलवल्याने केवळ ती सामायिक भाग बदलेल, त्यामुळे तुम्हाला तसा अपेक्षित परिणाम दिसू शकत नाही. आधी हे क्लस्टरचे पॅनेल वैयक्तिकरित्या तपासणे योग्य आहे</string>
 	<string name="home_change_topic_cluster">विषयासाठी %1$s बदला</string>
@@ -346,7 +353,7 @@
 	<string name="protocol_ws">WS – वेब सॉकेट्स</string>
 	<string name="protocol_wss">WSS – सुरक्षित वेब सॉकेट्स</string>
 	<string name="retain_warning_dont_show">पुन्हा दाखवू नका</string>
-	<string name="retain_warning_text">Zigbee2MQTT हे सेन्सर राखून ठेवत नाही, त्यामुळे अ‍ॅप बंद असताना त्यांचे तापमान सूचना तपासता येत नाहीत:\n\n%1$s\n\nZigbee2MQTT मध्ये त्यांच्यासाठी retain चालू करा, किंवा सेटिंग्जमध्ये %2$s चालू करा.</string>
+	<string name="retain_warning_text">Zigbee2MQTT हे सेन्सर राखून ठेवत नाही, त्यामुळे अ‍ॅप बंद असताना त्यांचे तापमान आणि बॅटरी सूचना तपासता येत नाहीत:\n\n%1$s\n\nZigbee2MQTT मध्ये त्यांच्यासाठी retain चालू करा, किंवा सेटिंग्जमध्ये %2$s चालू करा.</string>
 	<string name="retain_warning_title">Retain बंद आहे</string>
 	<string name="settings_about">माहिती</string>
 	<string name="settings_about_tagline">%1$s – कोणतेही क्लाउड नाही, कोणतेही खाते नाही, कोणताही लॉक-इन नाही</string>
@@ -385,7 +392,7 @@
 		<item quantity="other">%1$d पॅनेल काढून टाकले</item>
 	</plurals>
 	<string name="settings_periodic_checks">नियतकालिक तपासण्या</string>
-	<string name="settings_periodic_checks_detail">%1$s बंद असताना, साधारण दर 15 मिनिटांनी तापमान सूचना तपासा – Zigbee2MQTT मध्ये retain चालू असणे आवश्यक आहे</string>
+	<string name="settings_periodic_checks_detail">%1$s बंद असताना, साधारण दर 15 मिनिटांनी तापमान आणि बॅटरी सूचना तपासा – Zigbee2MQTT मध्ये retain चालू असणे आवश्यक आहे</string>
 	<string name="settings_tile_width">टाइल आणि क्लस्टर रुंदी</string>
 	<string name="settings_tile_width_detail">किती रुंद टाइल्स (आणि त्यामुळे क्लस्टर कार्ड, ३ टाइल रुंदीचे) वाढू शकतात, स्क्रीन भरण्यापर्यंत – सध्या %1$ddp</string>
 	<string name="settings_lock_layout">लेआउट लॉक करा</string>

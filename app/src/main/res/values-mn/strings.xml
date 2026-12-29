@@ -3,6 +3,7 @@
 	<string name="add_group_create">Үүсгэх</string>
 	<string name="add_group_name">Бүлгийн нэр</string>
 	<string name="add_group_title">Бүлэг нэмэх</string>
+	<string name="alerts_alkaline">Цэнэглэдэг шүлтлэг батарейн сануулга</string>
 	<string name="alerts_allow">Зөвшөөрөх</string>
 	<string name="alerts_battery">Батарей сул байгаа тухай сануулга</string>
 	<string name="alerts_battery_detail" formatted="false">Аль нэг төхөөрөмж 20% буюу түүнээс доош батарейн түвшин мэдээлэх үед мэдэгдэх</string>
@@ -11,7 +12,7 @@
 	<string name="alerts_notifications_off_detail">%1$s–д мэдэгдэл нийтлэх зөвшөөрөл олгох хүртэл сануулга харуулах боломжгүй</string>
 	<string name="alerts_open_settings">Тохиргоо</string>
 	<string name="alerts_retain_off">Зарим мэдрэгч хадгалагдаагүй байна</string>
-	<string name="alerts_retain_off_detail">Zigbee2MQTT %1$s-г хадгалахгүй байгаа тул апп хаалттай үед тэдгээрийн температурын сануулгыг шалгах боломжгүй – Zigbee2MQTT дээр тэдгээрт retain-г асаана уу</string>
+	<string name="alerts_retain_off_detail">Zigbee2MQTT %1$s-г хадгалахгүй байгаа тул апп хаалттай үед тэдгээрийн температур, батарейн сануулгыг шалгах боломжгүй – Zigbee2MQTT дээр тэдгээрт retain-г асаана уу</string>
 	<string name="alerts_smoke">Утааны сануулга</string>
 	<string name="alerts_smoke_detail">Аль нэг төхөөрөмж утаа илрүүлсэн тухай мэдээлбэл мэдэгдэх</string>
 	<string name="alerts_smoke_test_detail">Жинхэнэ утааны сануулгатай яг ижил логикоор жинхэнэ мэдэгдэл (дээр идэвхжүүлсэн бол дуутай) илгээнэ – хэрэг болохоос өмнө таны анхаарлыг үнэхээр татах эсэхийг шалгах сайн арга</string>
@@ -54,6 +55,9 @@
 	<string name="backup_wrong_password">Нууц үг буруу, эсвэл файл гэмтсэн байна</string>
 	<string name="battery_channel">Батарей сул байгаа тухай сануулга</string>
 	<string name="battery_channel_desc">Төхөөрөмжийн батарейн заалт буурах үед сануулна</string>
+	<string name="battery_critical_channel">Батарейн ноцтой сануулга</string>
+	<string name="battery_critical_text">Батарейг одоо цэнэглэнэ үү – бүрэн дуусах нь цэнэглэдэг шүлтлэг батарейг бүрмөсөн гэмтээж болзошгүй</string>
+	<string name="battery_critical_title">%1$s: батарей маш сул (%2$d%%)</string>
 	<string name="battery_notif_test_text">Батарей сул байгаа тухай мэдэгдэл ийм харагдана</string>
 	<string name="battery_notif_text">Батарей дуусч байна – %1$s–г нээхийн тулд товшино уу</string>
 	<string name="battery_notif_text_percent">Батарей %1$d%% – %2$s–г нээхийн тулд товшино уу</string>
@@ -175,9 +179,12 @@
 	<string name="home_add_panel_to">%1$s–д самбар нэмэх</string>
 	<string name="home_add_tile_to">%1$s–д хавтан нэмэх</string>
 	<string name="home_another_group">өөр бүлэг</string>
+	<string name="home_battery_type_alkaline">Цэнэглэдэг шүлтлэг батарей</string>
+	<string name="home_battery_type_alkaline_detail" formatted="false">Бүрэн дуусвал дахин хэзээ ч цэнэглэгдэхгүй болж магадгүй. 20% буюу түүнээс бага үед сануулж, 10% буюу түүнээс бага үед ноцтой сануулга илгээн, попап цонх харуулна</string>
 	<string name="home_battery_type_cluster">%1$s–ийн батарейн төрөл</string>
 	<string name="home_battery_type_nimh">Цэнэглэдэг NiMH батарей</string>
 	<string name="home_battery_type_nimh_detail" formatted="false">NiMH нь шүлтлэг эсвэл литиөөс бага хүчдэлтэй ажилладаг тул мэдрэгчүүд цэнэглэгдсэн үед ч бараг дууссан гэж мэдээлдэг. 20% буюу түүнээс багын оронд 5%–иас доош үед сануулна</string>
+	<string name="home_battery_type_standard">Энгийн батарей</string>
 	<string name="home_battery_type_title">‘%1$s’–ийн батарейн төрөл</string>
 	<string name="home_change_topic_broad_warning">Энэ кластерын самбарууд бүгд нэг цэвэр төхөөрөмжийн сэдвийг хуваалцдаггүй, зөвхөн тэр нүцгэн нэрийн орон зайг л хуваалцдаг – нэг жинхэнэ төхөөрөмж гэхээсээ илүү хэд хэдэн таарамжгүй самбар байх магадлалтай. Зөөх нь зөвхөн тэр нийтлэг хэсгийг солих тул таны хүлээж буйгаар хэрэгжихгүй байж болно. Эхлээд энэ кластерын самбаруудыг нэг бүрчлэн шалгах нь зүйтэй</string>
 	<string name="home_change_topic_cluster">%1$s–ийн сэдвийг өөрчлөх</string>
@@ -346,7 +353,7 @@
 	<string name="protocol_ws">WS – Web Sockets</string>
 	<string name="protocol_wss">WSS – Web Sockets Secure</string>
 	<string name="retain_warning_dont_show">Дахин бүү харуул</string>
-	<string name="retain_warning_text">Zigbee2MQTT эдгээр мэдрэгчийг хадгалахгүй байгаа тул апп хаалттай үед тэдгээрийн температурын сануулгыг шалгах боломжгүй:\n\n%1$s\n\nZigbee2MQTT дээр тэдгээрт retain-г асаах эсвэл Тохиргоонд %2$s-г асаана уу.</string>
+	<string name="retain_warning_text">Zigbee2MQTT эдгээр мэдрэгчийг хадгалахгүй байгаа тул апп хаалттай үед тэдгээрийн температур, батарейн сануулгыг шалгах боломжгүй:\n\n%1$s\n\nZigbee2MQTT дээр тэдгээрт retain-г асаах эсвэл Тохиргоонд %2$s-г асаана уу.</string>
 	<string name="retain_warning_title">Retain унтраалттай</string>
 	<string name="settings_about">Тухай</string>
 	<string name="settings_about_tagline">%1$s – үүлгүй, бүртгэлгүй, түгжээгүй</string>
@@ -385,7 +392,7 @@
 		<item quantity="other">%1$d самбарыг устгасан</item>
 	</plurals>
 	<string name="settings_periodic_checks">Үечилсэн шалгалт</string>
-	<string name="settings_periodic_checks_detail">%1$s унтраалттай үед температурын сануулгыг ойролцоогоор 15 минут тутамд шалгана – Zigbee2MQTT дээр retain асаалттай байх шаардлагатай</string>
+	<string name="settings_periodic_checks_detail">%1$s унтраалттай үед температур, батарейн сануулгыг ойролцоогоор 15 минут тутамд шалгана – Zigbee2MQTT дээр retain асаалттай байх шаардлагатай</string>
 	<string name="settings_tile_width">Хавтан &amp; кластерын өргөн</string>
 	<string name="settings_tile_width_detail">Хавтангууд (тиймээс 3 хавтангийн өргөнтэй кластерын картууд) хэр өргөн болж болох, дэлгэцийг дүүргэх хүртэл – одоо %1$ddp</string>
 	<string name="settings_lock_layout">Байршлыг түгжих</string>

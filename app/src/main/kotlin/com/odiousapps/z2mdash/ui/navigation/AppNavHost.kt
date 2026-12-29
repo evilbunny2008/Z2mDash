@@ -6,18 +6,22 @@ import androidx.compose.foundation.layout.Box
 import androidx.compose.foundation.layout.Column
 import androidx.compose.foundation.layout.padding
 import androidx.compose.material.icons.Icons
+import androidx.compose.material.icons.filled.BatteryAlert
 import androidx.compose.material.icons.filled.Home
 import androidx.compose.material.icons.filled.Settings
 import androidx.compose.material.icons.filled.Terminal
+import androidx.compose.material3.AlertDialog
 import androidx.compose.material3.Icon
 import androidx.compose.material3.MaterialTheme
 import androidx.compose.material3.NavigationBar
 import androidx.compose.material3.NavigationBarItem
 import androidx.compose.material3.Scaffold
 import androidx.compose.material3.Text
+import androidx.compose.material3.TextButton
 import androidx.compose.runtime.CompositionLocalProvider
 import androidx.compose.runtime.Composable
 import androidx.compose.runtime.LaunchedEffect
+import androidx.compose.runtime.collectAsState
 import androidx.compose.runtime.getValue
 import androidx.compose.runtime.remember
 import androidx.compose.runtime.staticCompositionLocalOf
@@ -27,6 +31,7 @@ import androidx.compose.ui.focus.focusRequester
 import androidx.compose.ui.graphics.vector.ImageVector
 import androidx.compose.ui.platform.LocalContext
 import androidx.compose.ui.res.stringResource
+import androidx.compose.ui.window.DialogProperties
 import androidx.navigation.NavGraph.Companion.findStartDestination
 import androidx.navigation.NavHostController
 import androidx.navigation.compose.NavHost
@@ -38,6 +43,7 @@ import androidx.tv.material3.NavigationDrawer
 import androidx.tv.material3.NavigationDrawerItem
 import androidx.tv.material3.rememberDrawerState
 import com.odiousapps.z2mdash.R
+import com.odiousapps.z2mdash.Z2mDashApplication
 import com.odiousapps.z2mdash.ui.screens.AddEditBrokerScreen
 import com.odiousapps.z2mdash.ui.screens.AddGroupScreen
 import com.odiousapps.z2mdash.ui.screens.AddPanelScreen
@@ -86,7 +92,30 @@ fun AppNavHost() {
         } else {
             PhoneNavShell(navController, currentRoute) { modifier -> AppNavGraph(navController, modifier) }
         }
+        CriticalBatteryPopup()
     }
+}
+
+/**
+ * Warns, over whichever screen is open, about rechargeable alkaline batteries about to go flat -
+ * one device at a time, the next showing as each is dismissed. See LowBatteryAlertManager.
+ */
+@Composable
+private fun CriticalBatteryPopup() {
+    val alertManager = (LocalContext.current.applicationContext as Z2mDashApplication).lowBatteryAlertManager
+    val popups by alertManager.criticalPopups.collectAsState()
+    val popup = popups.firstOrNull() ?: return
+    AlertDialog(
+        onDismissRequest = { alertManager.dismissCriticalPopup(popup) },
+        // Too easy to lose to a stray tap otherwise.
+        properties = DialogProperties(dismissOnClickOutside = false),
+        icon = { Icon(Icons.Default.BatteryAlert, contentDescription = null, tint = MaterialTheme.colorScheme.error) },
+        title = { Text(stringResource(R.string.battery_critical_title, popup.deviceName, popup.battery.toInt())) },
+        text = { Text(stringResource(R.string.battery_critical_text)) },
+        confirmButton = {
+            TextButton(onClick = { alertManager.dismissCriticalPopup(popup) }) { Text(stringResource(R.string.common_ok)) }
+        }
+    )
 }
 
 /** Today's touch-first shell: a bottom [NavigationBar], shown only on the 3 main tab destinations. */

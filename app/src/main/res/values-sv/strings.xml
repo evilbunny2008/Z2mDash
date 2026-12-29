@@ -3,6 +3,7 @@
 	<string name="add_group_create">Skapa</string>
 	<string name="add_group_name">Gruppnamn</string>
 	<string name="add_group_title">Lägg till grupp</string>
+	<string name="alerts_alkaline">Varningar för laddningsbara alkaliska batterier</string>
 	<string name="alerts_allow">Tillåt</string>
 	<string name="alerts_battery">Varningar för låg batterinivå</string>
 	<string name="alerts_battery_detail" formatted="false">Meddela när någon enhet rapporterar en batterinivå på 20% eller lägre</string>
@@ -11,7 +12,7 @@
 	<string name="alerts_notifications_off_detail">Varningar kan inte visas förrän %1$s får tillåtelse att skicka aviseringar</string>
 	<string name="alerts_open_settings">Inställningar</string>
 	<string name="alerts_retain_off">Vissa sensorer behålls inte</string>
-	<string name="alerts_retain_off_detail">Zigbee2MQTT behåller inte %1$s, så deras temperaturvarningar kan inte kontrolleras medan appen är stängd – slå på retain för dem i Zigbee2MQTT</string>
+	<string name="alerts_retain_off_detail">Zigbee2MQTT behåller inte %1$s, så deras temperatur– och batterivarningar kan inte kontrolleras medan appen är stängd – slå på retain för dem i Zigbee2MQTT</string>
 	<string name="alerts_smoke">Rökvarningar</string>
 	<string name="alerts_smoke_detail">Meddela om någon enhet rapporterar att rök har upptäckts</string>
 	<string name="alerts_smoke_test_detail">Skickar en riktig avisering (med ljud, om det är aktiverat ovan) med exakt samma logik som en äkta rökvarning – ett bra sätt att bekräfta att den verkligen fångar din uppmärksamhet innan du behöver den</string>
@@ -54,6 +55,9 @@
 	<string name="backup_wrong_password">Fel lösenord, eller så är filen skadad</string>
 	<string name="battery_channel">Varningar för låg batterinivå</string>
 	<string name="battery_channel_desc">Varningar när en enhets batterinivå blir låg</string>
+	<string name="battery_critical_channel">Kritiska batterivarningar</string>
+	<string name="battery_critical_text">Ladda batterierna nu – full urladdning kan förstöra laddningsbara alkaliska batterier för gott</string>
+	<string name="battery_critical_title">%1$s: kritiskt låg batterinivå (%2$d%%)</string>
 	<string name="battery_notif_test_text">Så här ser en avisering om låg batterinivå ut</string>
 	<string name="battery_notif_text">Batteriet håller på att ta slut – tryck för att öppna %1$s</string>
 	<string name="battery_notif_text_percent">Batteri på %1$d%% – tryck för att öppna %2$s</string>
@@ -175,9 +179,12 @@
 	<string name="home_add_panel_to">Lägg till panel i %1$s</string>
 	<string name="home_add_tile_to">Lägg till ruta i %1$s</string>
 	<string name="home_another_group">en annan grupp</string>
+	<string name="home_battery_type_alkaline">Laddningsbara alkaliska batterier</string>
+	<string name="home_battery_type_alkaline_detail" formatted="false">Om de laddas ur helt kanske de aldrig går att ladda igen. Varnar vid 20% eller mindre och skickar sedan en kritisk varning och visar ett popup–fönster vid 10% eller mindre</string>
 	<string name="home_battery_type_cluster">Batterityp för %1$s</string>
 	<string name="home_battery_type_nimh">Laddningsbara NiMH–batterier</string>
 	<string name="home_battery_type_nimh_detail" formatted="false">NiMH har lägre spänning än alkaliska eller litiumbatterier, så sensorer visar dem som nästan urladdade även när de är laddade. Varnar vid 5% eller mindre i stället för 20%</string>
+	<string name="home_battery_type_standard">Vanliga batterier</string>
 	<string name="home_battery_type_title">Batterityp för ”%1$s”</string>
 	<string name="home_change_topic_broad_warning">Det här klustrets paneler delar inte alla ett tydligt enhetsämne, bara det rena namnområdet – troligen några paneler som inte hör ihop snarare än en verklig enhet. Flytten ersätter bara den gemensamma delen, så den kanske inte fungerar som du förväntar dig. Det är värt att först kontrollera klustrets paneler en och en</string>
 	<string name="home_change_topic_cluster">Ändra ämne för %1$s</string>
@@ -346,7 +353,7 @@
 	<string name="protocol_ws">WS – Web Sockets</string>
 	<string name="protocol_wss">WSS – Web Sockets Secure</string>
 	<string name="retain_warning_dont_show">Visa inte igen</string>
-	<string name="retain_warning_text">Zigbee2MQTT behåller inte dessa sensorer, så deras temperaturvarningar kan inte kontrolleras medan appen är stängd:\n\n%1$s\n\nSlå på retain för dem i Zigbee2MQTT, eller slå på %2$s i Inställningar.</string>
+	<string name="retain_warning_text">Zigbee2MQTT behåller inte dessa sensorer, så deras temperatur– och batterivarningar kan inte kontrolleras medan appen är stängd:\n\n%1$s\n\nSlå på retain för dem i Zigbee2MQTT, eller slå på %2$s i Inställningar.</string>
 	<string name="retain_warning_title">Retain är av</string>
 	<string name="settings_about">Om</string>
 	<string name="settings_about_tagline">%1$s – inget moln, inget konto, ingen inlåsning</string>
@@ -385,7 +392,7 @@
 		<item quantity="other">Tog bort %1$d paneler</item>
 	</plurals>
 	<string name="settings_periodic_checks">Regelbundna kontroller</string>
-	<string name="settings_periodic_checks_detail">Medan %1$s är av, kontrollera temperaturvarningar ungefär var 15:e minut – kräver att retain är på i Zigbee2MQTT</string>
+	<string name="settings_periodic_checks_detail">Medan %1$s är av, kontrollera temperatur– och batterivarningar ungefär var 15:e minut – kräver att retain är på i Zigbee2MQTT</string>
 	<string name="settings_tile_width">Bredd på rutor &amp; kluster</string>
 	<string name="settings_tile_width_detail">Hur breda rutor (och därmed klusterkort, 3 rutor breda) kan bli, upp till att fylla skärmen – för närvarande %1$ddp</string>
 	<string name="settings_lock_layout">Lås layout</string>

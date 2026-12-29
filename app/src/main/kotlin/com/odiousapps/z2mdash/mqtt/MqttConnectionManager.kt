@@ -117,6 +117,7 @@ class MqttConnectionManager(
 
     // See watchRetain. probePayloads holds each key's latest live payload while its probe runs.
     @Volatile private var retainWatchKeys: Set<String> = emptySet()
+    private val retainWatchKeysByOwner = mutableMapOf<String, Set<String>>()
     private val probedKeys = ConcurrentHashMap.newKeySet<String>()
     private val probePayloads = ConcurrentHashMap<String, String>()
     private val _unretainedKeys = MutableStateFlow<Set<String>>(emptySet())
@@ -132,10 +133,15 @@ class MqttConnectionManager(
      * different (stale, left over from back when retain was on) one, proves it isn't. Waiting for
      * a live message rather than judging from the connect-time replay alone avoids flagging a
      * sensor that simply hasn't reported since the broker or Zigbee2MQTT last restarted.
+     *
+     * Each alert manager watches its own keys, so [keys] only replaces what [owner] last passed.
      */
-    fun watchRetain(keys: Set<String>) {
-        retainWatchKeys = keys
-        _unretainedKeys.update { it intersect keys }
+    @Synchronized
+    fun watchRetain(owner: String, keys: Set<String>) {
+        if (retainWatchKeysByOwner.put(owner, keys) == keys) return
+        val allKeys = retainWatchKeysByOwner.values.flatten().toSet()
+        retainWatchKeys = allKeys
+        _unretainedKeys.update { it intersect allKeys }
     }
 
     private fun onRetainProbeMessage(conn: MqttConnection, key: String, msg: IncomingMessage) {

@@ -6,7 +6,7 @@ Nadzorna ploča
 • Prekidači pokazuju stvarno stanje uređaja, a ne samo zadnju poslanu naredbu.
 • Senzori prisutnosti i zauzetosti prikazuju se kao "Otkriveno" ili "Slobodno".
 • Povucite i ispustite za promjenu redoslijeda grupa, klastera i pločica, uz poništavanje. "Zaključaj raspored" (zadano uključeno) sprječava slučajna pomicanja.
-• Klaster dobiva obrub kad se uređaj nije javio više od sat vremena (crveni), ima slabu bateriju (plavi) ili slab Zigbee signal (žuti). Klasteri na punjivim NiMH baterijama smatraju se praznima tek na 5 %.
+• Klaster dobiva obrub kad se uređaj nije javio više od sat vremena (crveni), ima slabu bateriju (plavi) ili slab Zigbee signal (žuti). Klasteri na punjivim NiMH baterijama smatraju se praznima tek na 5 %. Za punjive alkalne baterije stiže i kritično upozorenje na 10 %, jer ih potpuno pražnjenje može uništiti.
 • Izbornik filtara prikazuje samo uređaje sa slabom baterijom ili slabim signalom, ili senzore vlage ispod ili iznad idealnog raspona.
 • Radi na telefonima i Android TV-u.
 

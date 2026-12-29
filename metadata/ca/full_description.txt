@@ -6,7 +6,7 @@ Tauler
 • Els interruptors mostren l'estat real del dispositiu, no només l'última ordre enviada.
 • Els sensors de presència i d'ocupació es mostren com a "Detectat" o "Lliure".
 • Arrossegueu i deixeu anar per reordenar grups, clústers i rajoles, amb opció de desfer. "Bloqueja la disposició" (activat per defecte) evita moviments accidentals.
-• Els clústers es contornegen quan un dispositiu fa més d'una hora que no informa (vermell), té la bateria baixa (blau) o té un senyal Zigbee feble (groc). Els clústers amb bateries recarregables NiMH només es consideren baixos al 5%.
+• Els clústers es contornegen quan un dispositiu fa més d'una hora que no informa (vermell), té la bateria baixa (blau) o té un senyal Zigbee feble (groc). Els clústers amb bateries recarregables NiMH només es consideren baixos al 5%. Les piles alcalines recarregables també tenen una alerta crítica al 10%, perquè esgotar-les del tot les pot fer malbé.
 • Un menú de filtres mostra només els dispositius amb bateria baixa o senyal feble, o els sensors d'humitat per sota o per sobre del seu interval ideal.
 • Funciona en telèfons i Android TV.
 

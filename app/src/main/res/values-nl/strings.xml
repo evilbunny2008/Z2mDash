@@ -3,6 +3,7 @@
 	<string name="add_group_create">Aanmaken</string>
 	<string name="add_group_name">Groepsnaam</string>
 	<string name="add_group_title">Groep toevoegen</string>
+	<string name="alerts_alkaline">Meldingen voor oplaadbare alkalinebatterijen</string>
 	<string name="alerts_allow">Toestaan</string>
 	<string name="alerts_battery">Meldingen bij lege batterij</string>
 	<string name="alerts_battery_detail" formatted="false">Melden wanneer een apparaat een batterijniveau van 20% of lager meldt</string>
@@ -11,7 +12,7 @@
 	<string name="alerts_notifications_off_detail">Waarschuwingen kunnen pas worden getoond als %1$s meldingen mag plaatsen</string>
 	<string name="alerts_open_settings">Instellingen</string>
 	<string name="alerts_retain_off">Sommige sensoren worden niet bewaard</string>
-	<string name="alerts_retain_off_detail">Zigbee2MQTT bewaart %1$s niet, dus hun temperatuurmeldingen kunnen niet worden gecontroleerd terwijl de app gesloten is – zet retain voor ze aan in Zigbee2MQTT</string>
+	<string name="alerts_retain_off_detail">Zigbee2MQTT bewaart %1$s niet, dus hun temperatuur– en batterijmeldingen kunnen niet worden gecontroleerd terwijl de app gesloten is – zet retain voor ze aan in Zigbee2MQTT</string>
 	<string name="alerts_smoke">Rookmeldingen</string>
 	<string name="alerts_smoke_detail">Melden als een apparaat rook detecteert</string>
 	<string name="alerts_smoke_test_detail">Stuurt een echte melding (met geluid, indien hierboven ingeschakeld) met precies dezelfde logica als een echte rookmelding – een goede manier om te controleren dat hij echt je aandacht trekt voordat je hem nodig hebt</string>
@@ -54,6 +55,9 @@
 	<string name="backup_wrong_password">Onjuist wachtwoord, of het bestand is beschadigd</string>
 	<string name="battery_channel">Meldingen bij lege batterij</string>
 	<string name="battery_channel_desc">Meldingen wanneer de batterijwaarde van een apparaat laag wordt</string>
+	<string name="battery_critical_channel">Kritieke batterijmeldingen</string>
+	<string name="battery_critical_text">Laad de batterijen nu op – volledig leeglopen kan oplaadbare alkalinebatterijen voorgoed vernielen</string>
+	<string name="battery_critical_title">%1$s: batterij kritiek (%2$d%%)</string>
 	<string name="battery_notif_test_text">Zo ziet een melding bij lege batterij eruit</string>
 	<string name="battery_notif_text">Batterij raakt leeg – tik om %1$s te openen</string>
 	<string name="battery_notif_text_percent">Batterij op %1$d%% – tik om %2$s te openen</string>
@@ -175,9 +179,12 @@
 	<string name="home_add_panel_to">Paneel toevoegen aan %1$s</string>
 	<string name="home_add_tile_to">Tegel toevoegen aan %1$s</string>
 	<string name="home_another_group">een andere groep</string>
+	<string name="home_battery_type_alkaline">Oplaadbare alkalinebatterijen</string>
+	<string name="home_battery_type_alkaline_detail" formatted="false">Als ze helemaal leeglopen, laden ze mogelijk nooit meer op. Waarschuwt bij 20% of minder en stuurt daarna bij 10% of minder een kritieke melding en toont een pop–up</string>
 	<string name="home_battery_type_cluster">Batterijtype voor %1$s</string>
 	<string name="home_battery_type_nimh">Oplaadbare NiMH–batterijen</string>
 	<string name="home_battery_type_nimh_detail" formatted="false">NiMH werkt op een lagere spanning dan alkaline of lithium, dus sensoren tonen ze als bijna leeg, zelfs als ze vol zijn. Waarschuwt pas bij 5% of minder in plaats van 20%</string>
+	<string name="home_battery_type_standard">Standaardbatterijen</string>
 	<string name="home_battery_type_title">Batterijtype voor ‘%1$s’</string>
 	<string name="home_change_topic_broad_warning">De panelen van dit cluster delen niet allemaal één duidelijk apparaattopic, alleen die kale namespace – waarschijnlijk een paar niet–passende panelen in plaats van één echt apparaat. Verplaatsen vervangt alleen dat gedeelde deel, dus het werkt mogelijk niet zoals je verwacht. Controleer de panelen van dit cluster eerst afzonderlijk</string>
 	<string name="home_change_topic_cluster">Topic wijzigen voor %1$s</string>
@@ -346,7 +353,7 @@
 	<string name="protocol_ws">WS – Web Sockets</string>
 	<string name="protocol_wss">WSS – Web Sockets Secure</string>
 	<string name="retain_warning_dont_show">Niet meer tonen</string>
-	<string name="retain_warning_text">Zigbee2MQTT bewaart deze sensoren niet, dus hun temperatuurmeldingen kunnen niet worden gecontroleerd terwijl de app gesloten is:\n\n%1$s\n\nZet retain voor ze aan in Zigbee2MQTT, of zet %2$s aan in Instellingen.</string>
+	<string name="retain_warning_text">Zigbee2MQTT bewaart deze sensoren niet, dus hun temperatuur– en batterijmeldingen kunnen niet worden gecontroleerd terwijl de app gesloten is:\n\n%1$s\n\nZet retain voor ze aan in Zigbee2MQTT, of zet %2$s aan in Instellingen.</string>
 	<string name="retain_warning_title">Retain staat uit</string>
 	<string name="settings_about">Over</string>
 	<string name="settings_about_tagline">%1$s – geen cloud, geen account, geen lock–in</string>
@@ -385,7 +392,7 @@
 		<item quantity="other">%1$d panelen verwijderd</item>
 	</plurals>
 	<string name="settings_periodic_checks">Periodieke controles</string>
-	<string name="settings_periodic_checks_detail">Zolang %1$s uit staat, temperatuurmeldingen ongeveer elke 15 minuten controleren – vereist dat retain aan staat in Zigbee2MQTT</string>
+	<string name="settings_periodic_checks_detail">Zolang %1$s uit staat, temperatuur– en batterijmeldingen ongeveer elke 15 minuten controleren – vereist dat retain aan staat in Zigbee2MQTT</string>
 	<string name="settings_tile_width">Tegel– &amp; clusterbreedte</string>
 	<string name="settings_tile_width_detail">Hoe breed tegels (en dus clusterkaarten, 3 tegels breed) mogen worden, tot het hele scherm – nu %1$ddp</string>
 	<string name="settings_lock_layout">Indeling vergrendelen</string>

@@ -6,7 +6,7 @@ Panou
 • Comutatoarele arată starea reală a dispozitivului, nu doar ultima comandă trimisă.
 • Senzorii de prezență și ocupare apar ca "Detectat" sau "Liber".
 • Trage și plasează pentru a reordona grupuri, clustere și plăci, cu anulare. "Blochează aspectul" (activat implicit) previne mutările accidentale.
-• Clusterele primesc un contur când un dispozitiv nu a raportat de peste o oră (roșu), are bateria descărcată (albastru) sau semnal Zigbee slab (galben). Clusterele cu acumulatori NiMH sunt considerate descărcate abia la 5%.
+• Clusterele primesc un contur când un dispozitiv nu a raportat de peste o oră (roșu), are bateria descărcată (albastru) sau semnal Zigbee slab (galben). Clusterele cu acumulatori NiMH sunt considerate descărcate abia la 5%. Bateriile alcaline reîncărcabile primesc și o alertă critică la 10%, deoarece descărcarea completă le poate distruge.
 • Un meniu de filtre arată doar dispozitivele cu baterie descărcată sau semnal slab, ori senzorii de umiditate sub sau peste intervalul lor ideal.
 • Funcționează pe telefoane și Android TV.
 

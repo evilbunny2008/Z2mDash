@@ -6,7 +6,7 @@ Juhtpaneel
 • Lülitid näitavad seadme tegelikku olekut, mitte ainult viimast saadetud käsku.
 • Kohalolu- ja hõivatusandurid kuvatakse kui "Tuvastatud" või "Vaba".
 • Lohistage gruppe, klastreid ja paane nende järjekorra muutmiseks, koos tagasivõtmisega. "Lukusta paigutus" (vaikimisi sees) takistab juhuslikke liigutusi.
-• Klaster saab äärise, kui seade pole üle tunni aru andnud (punane), aku on tühjenemas (sinine) või Zigbee signaal on nõrk (kollane). Laetavate NiMH-akudega klastreid loetakse tühjenevaks alles 5% juures.
+• Klaster saab äärise, kui seade pole üle tunni aru andnud (punane), aku on tühjenemas (sinine) või Zigbee signaal on nõrk (kollane). Laetavate NiMH-akudega klastreid loetakse tühjenevaks alles 5% juures. Laetavate leelispatareide puhul tuleb 10% juures ka kriitiline hoiatus, sest täielik tühjenemine võib need rikkuda.
 • Filtrimenüü näitab ainult nõrga aku või signaaliga seadmeid või niiskusandureid, mis on alla või üle oma ideaalvahemiku.
 • Töötab telefonides ja Android TV-s.
 

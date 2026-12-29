@@ -6,7 +6,7 @@ Skydelis
 • Jungikliai rodo tikrąją įrenginio būseną, o ne tik paskutinę išsiųstą komandą.
 • Buvimo ir užimtumo jutikliai rodomi kaip "Aptikta" arba "Laisva".
 • Vilkite ir numeskite grupes, klasterius ir plyteles, kad pakeistumėte jų tvarką, su galimybe anuliuoti. "Užrakinti išdėstymą" (numatytai įjungta) apsaugo nuo atsitiktinio perkėlimo.
-• Klasteris apvedamas rėmeliu, kai įrenginys nepranešė ilgiau nei valandą (raudonas), turi silpną bateriją (mėlynas) ar silpną Zigbee signalą (geltonas). Klasteriai su įkraunamomis NiMH baterijomis laikomi išsikraunančiais tik pasiekę 5 %.
+• Klasteris apvedamas rėmeliu, kai įrenginys nepranešė ilgiau nei valandą (raudonas), turi silpną bateriją (mėlynas) ar silpną Zigbee signalą (geltonas). Klasteriai su įkraunamomis NiMH baterijomis laikomi išsikraunančiais tik pasiekę 5 %. Įkraunamoms šarminėms baterijoms ties 10 % siunčiamas ir kritinis įspėjimas, nes visiškas išsikrovimas gali jas sugadinti.
 • Filtrų meniu rodo tik įrenginius su silpna baterija ar silpnu signalu arba drėgmės jutiklius žemiau ar aukščiau jų idealaus diapazono.
 • Veikia telefonuose ir Android TV.
 

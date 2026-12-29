@@ -39,8 +39,7 @@ import androidx.compose.ui.unit.dp
 import androidx.navigation.NavController
 import com.odiousapps.z2mdash.R
 import com.odiousapps.z2mdash.Z2mDashApplication
-import com.odiousapps.z2mdash.data.clusterNameOf
-import com.odiousapps.z2mdash.mqtt.TemperatureAlertManager
+import com.odiousapps.z2mdash.mqtt.unretainedAlertSensors
 import com.odiousapps.z2mdash.ui.components.rememberNotificationPermissionState
 import com.odiousapps.z2mdash.ui.tv.toggleableRow
 
@@ -50,12 +49,10 @@ fun AlertSettingsScreen(navController: NavController) {
     val app = LocalContext.current.applicationContext as Z2mDashApplication
     val config by app.configRepository.config.collectAsState()
     val unretainedKeys by app.connectionManager.unretainedKeys.collectAsState()
-    val unretainedNames = TemperatureAlertManager.unretainedAlertPanels(config, unretainedKeys)
-        .map { config.clusterNameOf(it).ifBlank { it.label } }
-        .distinct()
+    val unretainedNames = unretainedAlertSensors(config, unretainedKeys).map { it.name }.distinct()
     val notificationPermission = rememberNotificationPermissionState()
     val anyAlertEnabled = config.smokeAlertsEnabled || config.wateringAlertsEnabled || config.lowBatteryAlertsEnabled ||
-        config.temperatureAlertsEnabled
+        config.alkalineBatteryAlertsEnabled || config.temperatureAlertsEnabled
 
     Scaffold(
         contentWindowInsets = WindowInsets(0, 0, 0, 0),
@@ -180,6 +177,34 @@ fun AlertSettingsScreen(navController: NavController) {
                 Button(onClick = {
                     notificationPermission.request()
                     app.lowBatteryAlertManager.triggerTestAlert()
+                }) {
+                    Icon(Icons.Default.BatteryAlert, contentDescription = null)
+                    Spacer(Modifier.padding(4.dp))
+                    Text(stringResource(R.string.alerts_test))
+                }
+                Text(
+                    stringResource(R.string.alerts_battery_test_detail),
+                    style = MaterialTheme.typography.bodySmall,
+                    textAlign = TextAlign.Center
+                )
+            }
+            ListItem(
+                headlineContent = { Text(stringResource(R.string.alerts_alkaline)) },
+                supportingContent = { Text(stringResource(R.string.home_battery_type_alkaline_detail)) },
+                trailingContent = { Switch(checked = config.alkalineBatteryAlertsEnabled, onCheckedChange = null) },
+                modifier = Modifier.toggleableRow(config.alkalineBatteryAlertsEnabled) { enabled ->
+                    if (enabled) notificationPermission.request()
+                    app.configRepository.update { it.copy(alkalineBatteryAlertsEnabled = enabled) }
+                }
+            )
+            Column(
+                modifier = Modifier.fillMaxWidth().padding(16.dp),
+                horizontalAlignment = Alignment.CenterHorizontally,
+                verticalArrangement = Arrangement.spacedBy(8.dp)
+            ) {
+                Button(onClick = {
+                    notificationPermission.request()
+                    app.lowBatteryAlertManager.triggerCriticalTestAlert()
                 }) {
                     Icon(Icons.Default.BatteryAlert, contentDescription = null)
                     Spacer(Modifier.padding(4.dp))

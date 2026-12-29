@@ -6,7 +6,7 @@ Dashboard
 • Gli interruttori mostrano lo stato reale del dispositivo, non solo l'ultimo comando inviato.
 • I sensori di presenza e occupazione appaiono come "Rilevato" o "Libero".
 • Trascina e rilascia per riordinare gruppi, cluster e riquadri, con annullamento. "Blocca layout" (attivo per impostazione predefinita) evita spostamenti accidentali.
-• I cluster vengono contornati quando un dispositivo non invia dati da più di un'ora (rosso), ha la batteria scarica (blu) o un segnale Zigbee debole (giallo). I cluster con batterie ricaricabili NiMH risultano scarichi solo al 5%.
+• I cluster vengono contornati quando un dispositivo non invia dati da più di un'ora (rosso), ha la batteria scarica (blu) o un segnale Zigbee debole (giallo). I cluster con batterie ricaricabili NiMH risultano scarichi solo al 5%. Per le batterie alcaline ricaricabili c'è anche un avviso critico al 10%, perché scaricarle del tutto può rovinarle.
 • Un menu di filtri mostra solo i dispositivi con batteria scarica o segnale debole, oppure i sensori di umidità sotto o sopra il loro intervallo ideale.
 • Funziona su telefoni e Android TV.
 

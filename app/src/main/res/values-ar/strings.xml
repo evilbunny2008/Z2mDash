@@ -3,6 +3,7 @@
 	<string name="add_group_create">يخلق</string>
 	<string name="add_group_name">اسم المجموعة</string>
 	<string name="add_group_title">أضف مجموعة</string>
+	<string name="alerts_alkaline">تنبيهات البطاريات القلوية القابلة للشحن</string>
 	<string name="alerts_allow">يسمح</string>
 	<string name="alerts_battery">تنبيهات انخفاض البطارية</string>
 	<string name="alerts_battery_detail" formatted="false">إعلام عندما يبلغ أي جهاز عن مستوى بطارية يبلغ 20% أو أقل</string>
@@ -11,7 +12,7 @@
 	<string name="alerts_notifications_off_detail">لا يمكن عرض التنبيهات إلا بعد السماح لـ %1$s بنشر الإشعارات</string>
 	<string name="alerts_open_settings">إعدادات</string>
 	<string name="alerts_retain_off">بعض المستشعرات غير محتفَظ بها</string>
-	<string name="alerts_retain_off_detail">لا يحتفظ Zigbee2MQTT بـ %1$s، لذا لا يمكن فحص تنبيهات الحرارة الخاصة بها أثناء إغلاق التطبيق – فعّل retain لها في Zigbee2MQTT</string>
+	<string name="alerts_retain_off_detail">لا يحتفظ Zigbee2MQTT بـ %1$s، لذا لا يمكن فحص تنبيهات الحرارة والبطارية الخاصة بها أثناء إغلاق التطبيق – فعّل retain لها في Zigbee2MQTT</string>
 	<string name="alerts_smoke">تنبيهات الدخان</string>
 	<string name="alerts_smoke_detail">قم بإبلاغ ما إذا كان أي جهاز قد أبلغ عن اكتشاف دخان</string>
 	<string name="alerts_smoke_test_detail">يطلق إشعارًا حقيقيًا (بصوت، إذا تم تمكينه أعلاه) باستخدام نفس المنطق تمامًا مثل تنبيه الدخان الحقيقي – وهي طريقة جيدة للتأكد من أنه سيجذب انتباهك بالفعل قبل أن تحتاج إليه</string>
@@ -54,6 +55,9 @@
 	<string name="backup_wrong_password">كلمة المرور خاطئة، أو الملف تالف</string>
 	<string name="battery_channel">تنبيهات انخفاض البطارية</string>
 	<string name="battery_channel_desc">تنبيهات عند انخفاض قراءة بطارية الجهاز</string>
+	<string name="battery_critical_channel">تنبيهات البطارية الحرجة</string>
+	<string name="battery_critical_text">أعد شحن البطاريات الآن – قد يؤدي فراغها تمامًا إلى تلف البطاريات القلوية القابلة لإعادة الشحن نهائيًا</string>
+	<string name="battery_critical_title">بطارية %1$s في مستوى حرج (%2$d%%)</string>
 	<string name="battery_notif_test_text">هذا ما يبدو عليه إشعار انخفاض طاقة البطارية</string>
 	<string name="battery_notif_text">البطارية على وشك النفاد – انقر لفتح %1$s</string>
 	<string name="battery_notif_text_percent">البطارية عند %1$d%% – انقر لفتح %2$s</string>
@@ -195,9 +199,12 @@
 	<string name="home_add_panel_to">إضافة لوحة إلى %1$s</string>
 	<string name="home_add_tile_to">أضف بلاطة إلى %1$s</string>
 	<string name="home_another_group">مجموعة أخرى</string>
+	<string name="home_battery_type_alkaline">بطاريات قلوية قابلة لإعادة الشحن</string>
+	<string name="home_battery_type_alkaline_detail" formatted="false">قد لا تُشحن مجددًا أبدًا إذا فرغت تمامًا. ينبّه عند 20% أو أقل، ثم يرسل تنبيهًا حرجًا ويعرض نافذة منبثقة عند 10% أو أقل</string>
 	<string name="home_battery_type_cluster">نوع البطارية لـ %1$s</string>
 	<string name="home_battery_type_nimh">بطاريات NiMH قابلة لإعادة الشحن</string>
 	<string name="home_battery_type_nimh_detail" formatted="false">تعمل NiMH بجهد أقل من القلوية أو الليثيوم، لذا تعرضها المستشعرات كأنها شبه فارغة حتى وهي مشحونة. ينبّه عند 5% أو أقل بدلًا من 20%</string>
+	<string name="home_battery_type_standard">بطاريات عادية</string>
 	<string name="home_battery_type_title">نوع البطارية لـ ‘%1$s’</string>
 	<string name="home_change_topic_broad_warning">لا تشترك لوحات هذه المجموعة جميعًا في موضوع جهاز واحد نظيف، بل مساحة الاسم العارية فقط – من المحتمل أن تكون هناك لوحات قليلة غير متطابقة بدلاً من جهاز حقيقي واحد. يؤدي نقله إلى استبدال ذلك الجزء المشترك فقط، لذا قد لا ينطبق بالطريقة التي تتوقعها. يستحق التحقق من لوحات هذه المجموعة بشكل فردي أولاً</string>
 	<string name="home_change_topic_cluster">تغيير الموضوع لـ %1$s</string>
@@ -378,7 +385,7 @@
 	<string name="protocol_ws">WS – مآخذ الويب</string>
 	<string name="protocol_wss">WSS – مقابس الويب الآمنة</string>
 	<string name="retain_warning_dont_show">عدم الإظهار مجددًا</string>
-	<string name="retain_warning_text">لا يحتفظ Zigbee2MQTT بهذه المستشعرات، لذا لا يمكن فحص تنبيهات الحرارة الخاصة بها أثناء إغلاق التطبيق:\n\n%1$s\n\nفعّل retain لها في Zigbee2MQTT، أو فعّل %2$s في الإعدادات.</string>
+	<string name="retain_warning_text">لا يحتفظ Zigbee2MQTT بهذه المستشعرات، لذا لا يمكن فحص تنبيهات الحرارة والبطارية الخاصة بها أثناء إغلاق التطبيق:\n\n%1$s\n\nفعّل retain لها في Zigbee2MQTT، أو فعّل %2$s في الإعدادات.</string>
 	<string name="retain_warning_title">خيار retain متوقف</string>
 	<string name="settings_about">عن</string>
 	<string name="settings_about_tagline">%1$s – لا توجد سحابة، ولا حساب، ولا قفل</string>
@@ -437,7 +444,7 @@
 		<item quantity="zero">تمت إزالة %1$d من اللوحات</item>
 	</plurals>
 	<string name="settings_periodic_checks">فحوصات دورية</string>
-	<string name="settings_periodic_checks_detail">أثناء إيقاف %1$s، افحص تنبيهات الحرارة كل 15 دقيقة تقريبًا – يتطلب تفعيل retain في Zigbee2MQTT</string>
+	<string name="settings_periodic_checks_detail">أثناء إيقاف %1$s، افحص تنبيهات الحرارة والبطارية كل 15 دقيقة تقريبًا – يتطلب تفعيل retain في Zigbee2MQTT</string>
 	<string name="settings_tile_width">عرض المربعات والكتل</string>
 	<string name="settings_tile_width_detail">مدى عرض المربعات (وبالتالي البطاقات العنقودية، التي يبلغ عرضها 3 مربعات) يمكن أن تنمو، حتى ملء الشاشة – حاليًا %1$ddp</string>
 	<string name="settings_lock_layout">قفل التخطيط</string>

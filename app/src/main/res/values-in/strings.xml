@@ -3,6 +3,7 @@
 	<string name="add_group_create">Membuat</string>
 	<string name="add_group_name">Nama grup</string>
 	<string name="add_group_title">Tambahkan Grup</string>
+	<string name="alerts_alkaline">Peringatan alkaline isi ulang</string>
 	<string name="alerts_allow">Mengizinkan</string>
 	<string name="alerts_battery">Peringatan Baterai Lemah</string>
 	<string name="alerts_battery_detail" formatted="false">Beritahukan bila ada perangkat yang melaporkan tingkat baterai 20% atau lebih rendah</string>
@@ -11,7 +12,7 @@
 	<string name="alerts_notifications_off_detail">Lansiran tidak dapat ditampilkan sampai %1$s diizinkan mengeposkan pemberitahuan</string>
 	<string name="alerts_open_settings">Pengaturan</string>
 	<string name="alerts_retain_off">Beberapa sensor tidak dipertahankan</string>
-	<string name="alerts_retain_off_detail">Zigbee2MQTT tidak mempertahankan %1$s, jadi peringatan suhunya tidak dapat diperiksa saat aplikasi ditutup – aktifkan retain untuknya di Zigbee2MQTT</string>
+	<string name="alerts_retain_off_detail">Zigbee2MQTT tidak mempertahankan %1$s, jadi peringatan suhu dan baterainya tidak dapat diperiksa saat aplikasi ditutup – aktifkan retain untuknya di Zigbee2MQTT</string>
 	<string name="alerts_smoke">Peringatan Asap</string>
 	<string name="alerts_smoke_detail">Beri tahu jika ada perangkat yang melaporkan asap terdeteksi</string>
 	<string name="alerts_smoke_test_detail">Menembakkan notifikasi nyata (dengan suara, jika diaktifkan di atas) menggunakan logika yang sama persis dengan peringatan asap asli – cara yang baik untuk mengonfirmasi bahwa notifikasi tersebut benar–benar menarik perhatian Anda sebelum Anda memerlukannya</string>
@@ -54,6 +55,9 @@
 	<string name="backup_wrong_password">Kata sandi salah, atau file rusak</string>
 	<string name="battery_channel">Peringatan baterai lemah</string>
 	<string name="battery_channel_desc">Memberi peringatan ketika pembacaan baterai perangkat hampir habis</string>
+	<string name="battery_critical_channel">Peringatan baterai kritis</string>
+	<string name="battery_critical_text">Isi ulang baterai sekarang – kehabisan daya sepenuhnya dapat merusak baterai alkaline isi ulang secara permanen</string>
+	<string name="battery_critical_title">Baterai %1$s kritis (%2$d%%)</string>
 	<string name="battery_notif_test_text">Seperti inilah notifikasi baterai lemah</string>
 	<string name="battery_notif_text">Baterai hampir habis – ketuk untuk membuka %1$s</string>
 	<string name="battery_notif_text_percent">Baterai pada %1$d%% – ketuk untuk membuka %2$s</string>
@@ -170,9 +174,12 @@
 	<string name="home_add_panel_to">Tambahkan panel ke %1$s</string>
 	<string name="home_add_tile_to">Tambahkan ubin ke %1$s</string>
 	<string name="home_another_group">kelompok lain</string>
+	<string name="home_battery_type_alkaline">Baterai alkaline isi ulang</string>
+	<string name="home_battery_type_alkaline_detail" formatted="false">Jika benar–benar habis, baterai ini mungkin tidak akan pernah bisa diisi lagi. Memperingatkan pada 20% atau kurang, lalu mengirim peringatan kritis dan menampilkan popup pada 10% atau kurang</string>
 	<string name="home_battery_type_cluster">Jenis baterai untuk %1$s</string>
 	<string name="home_battery_type_nimh">Baterai isi ulang NiMH</string>
 	<string name="home_battery_type_nimh_detail" formatted="false">NiMH bekerja pada tegangan lebih rendah daripada alkaline atau litium, sehingga sensor menampilkannya hampir habis meskipun terisi penuh. Memperingatkan pada 5% atau kurang, bukan 20%</string>
+	<string name="home_battery_type_standard">Baterai standar</string>
 	<string name="home_battery_type_title">Jenis baterai untuk ‘%1$s’</string>
 	<string name="home_change_topic_broad_warning">Panel cluster ini tidak semuanya berbagi satu topik perangkat yang bersih, hanya namespace yang kosong – kemungkinan beberapa panel tidak cocok dan bukan satu perangkat sebenarnya. Memindahkannya hanya akan menggantikan bagian yang dibagikan, sehingga mungkin tidak berlaku seperti yang Anda harapkan. Sebaiknya periksa panel cluster ini satu per satu terlebih dahulu</string>
 	<string name="home_change_topic_cluster">Ganti topik untuk %1$s</string>
@@ -338,7 +345,7 @@
 	<string name="protocol_ws">WS – Soket Web</string>
 	<string name="protocol_wss">WSS – Soket Web Aman</string>
 	<string name="retain_warning_dont_show">Jangan tampilkan lagi</string>
-	<string name="retain_warning_text">Zigbee2MQTT tidak mempertahankan sensor ini, jadi peringatan suhunya tidak dapat diperiksa saat aplikasi ditutup:\n\n%1$s\n\nAktifkan retain untuknya di Zigbee2MQTT, atau aktifkan %2$s di Setelan.</string>
+	<string name="retain_warning_text">Zigbee2MQTT tidak mempertahankan sensor ini, jadi peringatan suhu dan baterainya tidak dapat diperiksa saat aplikasi ditutup:\n\n%1$s\n\nAktifkan retain untuknya di Zigbee2MQTT, atau aktifkan %2$s di Setelan.</string>
 	<string name="retain_warning_title">Retain nonaktif</string>
 	<string name="settings_about">Tentang</string>
 	<string name="settings_about_tagline">%1$s – tanpa cloud, tanpa akun, tanpa penguncian</string>
@@ -372,7 +379,7 @@
 		<item quantity="other">Menghapus %1$d panel</item>
 	</plurals>
 	<string name="settings_periodic_checks">Pemeriksaan Berkala</string>
-	<string name="settings_periodic_checks_detail">Saat %1$s nonaktif, periksa peringatan suhu kira-kira setiap 15 menit – memerlukan retain aktif di Zigbee2MQTT</string>
+	<string name="settings_periodic_checks_detail">Saat %1$s nonaktif, periksa peringatan suhu dan baterai kira-kira setiap 15 menit – memerlukan retain aktif di Zigbee2MQTT</string>
 	<string name="settings_tile_width">Lebar Ubin &amp; Cluster</string>
 	<string name="settings_tile_width_detail">Seberapa lebar ubin (dan juga kartu cluster, selebar 3 ubin) dapat bertambah, hingga memenuhi layar – saat ini %1$ddp</string>
 	<string name="settings_lock_layout">Kunci Tata Letak</string>

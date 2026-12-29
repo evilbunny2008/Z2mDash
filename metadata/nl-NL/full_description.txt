@@ -6,7 +6,7 @@ Dashboard
 • Schakelaars tonen de werkelijke toestand van het apparaat, niet alleen het laatst verzonden commando.
 • Aanwezigheids- en bezettingssensoren worden getoond als "Gedetecteerd" of "Vrij".
 • Versleep groepen, clusters en tegels om ze opnieuw te ordenen, met ongedaan maken. "Indeling vergrendelen" (standaard aan) voorkomt per ongeluk verplaatsen.
-• Clusters krijgen een rand wanneer een apparaat al meer dan een uur niets heeft gemeld (rood), een lege batterij heeft (blauw) of een zwak Zigbee-signaal heeft (geel). Clusters op oplaadbare NiMH-batterijen tellen pas bij 5% als bijna leeg.
+• Clusters krijgen een rand wanneer een apparaat al meer dan een uur niets heeft gemeld (rood), een lege batterij heeft (blauw) of een zwak Zigbee-signaal heeft (geel). Clusters op oplaadbare NiMH-batterijen tellen pas bij 5% als bijna leeg. Oplaadbare alkalinebatterijen krijgen bij 10% ook een kritieke melding, omdat volledig leeglopen ze kan vernielen.
 • Een filtermenu toont alleen apparaten met een bijna lege batterij of zwak signaal, of vochtsensoren onder of boven hun ideale bereik.
 • Werkt op telefoons en Android TV.
 

@@ -3,6 +3,7 @@
 	<string name="add_group_create">Créer</string>
 	<string name="add_group_name">Nom du groupe</string>
 	<string name="add_group_title">Ajouter un groupe</string>
+	<string name="alerts_alkaline">Alertes de piles alcalines rechargeables</string>
 	<string name="alerts_allow">Permettre</string>
 	<string name="alerts_battery">Alertes de batterie faible</string>
 	<string name="alerts_battery_detail" formatted="false">Avertir lorsqu’un appareil signale un niveau de batterie de 20% ou moins</string>
@@ -11,7 +12,7 @@
 	<string name="alerts_notifications_off_detail">Les alertes ne peuvent pas être affichées tant que %1$s n’est pas autorisé à publier des notifications</string>
 	<string name="alerts_open_settings">Paramètres</string>
 	<string name="alerts_retain_off">Certains capteurs ne sont pas conservés</string>
-	<string name="alerts_retain_off_detail">Zigbee2MQTT ne conserve pas %1$s, donc leurs alertes de température ne peuvent pas être vérifiées quand l’appli est fermée – activez retain pour eux dans Zigbee2MQTT</string>
+	<string name="alerts_retain_off_detail">Zigbee2MQTT ne conserve pas %1$s, donc leurs alertes de température et de batterie ne peuvent pas être vérifiées quand l’appli est fermée – activez retain pour eux dans Zigbee2MQTT</string>
 	<string name="alerts_smoke">Alertes à la fumée</string>
 	<string name="alerts_smoke_detail">Avertir si un appareil signale de la fumée détectée</string>
 	<string name="alerts_smoke_test_detail">Déclenche une véritable notification (avec son, si activé ci–dessus) en utilisant exactement la même logique qu’une véritable alerte à la fumée – un bon moyen de confirmer qu’elle attirera réellement votre attention avant que vous en ayez besoin</string>
@@ -54,6 +55,9 @@
 	<string name="backup_wrong_password">Mot de passe incorrect ou fichier corrompu</string>
 	<string name="battery_channel">Alertes de batterie faible</string>
 	<string name="battery_channel_desc">Alertes lorsque le niveau de batterie d’un appareil devient faible</string>
+	<string name="battery_critical_channel">Alertes de batterie critique</string>
+	<string name="battery_critical_text">Rechargez les piles maintenant – une décharge complète peut détruire définitivement les piles alcalines rechargeables</string>
+	<string name="battery_critical_title">%1$s batterie critique (%2$d%%)</string>
 	<string name="battery_notif_test_text">Voici à quoi ressemble une notification de batterie faible</string>
 	<string name="battery_notif_text">La batterie est faible – appuyez pour ouvrir %1$s</string>
 	<string name="battery_notif_text_percent">Batterie à %1$d%% – appuyez pour ouvrir %2$s</string>
@@ -180,9 +184,12 @@
 	<string name="home_add_panel_to">Ajouter un panneau à %1$s</string>
 	<string name="home_add_tile_to">Ajouter une vignette à %1$s</string>
 	<string name="home_another_group">un autre groupe</string>
+	<string name="home_battery_type_alkaline">Piles alcalines rechargeables</string>
+	<string name="home_battery_type_alkaline_detail" formatted="false">Si elles se vident complètement, elles risquent de ne plus jamais se recharger. Alerte à 20% ou moins, puis envoie une alerte critique et affiche une fenêtre contextuelle à 10% ou moins</string>
 	<string name="home_battery_type_cluster">Type de pile pour %1$s</string>
 	<string name="home_battery_type_nimh">Piles rechargeables NiMH</string>
 	<string name="home_battery_type_nimh_detail" formatted="false">Les NiMH fonctionnent à une tension plus basse que les alcalines ou au lithium, donc les capteurs les affichent presque vides même chargées. Alerte à 5% ou moins au lieu de 20%</string>
+	<string name="home_battery_type_standard">Piles standard</string>
 	<string name="home_battery_type_title">Type de pile pour ‘ %1$s ’</string>
 	<string name="home_change_topic_broad_warning">Les panneaux de ce cluster ne partagent pas tous un seul sujet de périphérique propre, seulement cet espace de noms nu – probablement quelques panneaux incompatibles plutôt qu’un seul périphérique réel. Le déplacer remplace uniquement cette partie partagée, il se peut donc qu’il ne s’applique pas comme prévu. Cela vaut la peine de vérifier d’abord les panneaux de ce cluster individuellement</string>
 	<string name="home_change_topic_cluster">Changer de sujet pour %1$s</string>
@@ -354,7 +361,7 @@
 	<string name="protocol_ws">WS – Sockets Web</string>
 	<string name="protocol_wss">WSS – Web Sockets sécurisé</string>
 	<string name="retain_warning_dont_show">Ne plus afficher</string>
-	<string name="retain_warning_text">Zigbee2MQTT ne conserve pas ces capteurs, donc leurs alertes de température ne peuvent pas être vérifiées quand l’appli est fermée :\n\n%1$s\n\nActivez retain pour eux dans Zigbee2MQTT, ou activez %2$s dans les Paramètres.</string>
+	<string name="retain_warning_text">Zigbee2MQTT ne conserve pas ces capteurs, donc leurs alertes de température et de batterie ne peuvent pas être vérifiées quand l’appli est fermée :\n\n%1$s\n\nActivez retain pour eux dans Zigbee2MQTT, ou activez %2$s dans les Paramètres.</string>
 	<string name="retain_warning_title">Retain est désactivé</string>
 	<string name="settings_about">À propos</string>
 	<string name="settings_about_tagline">%1$s – pas de cloud, pas de compte, pas de verrouillage</string>
@@ -398,7 +405,7 @@
 		<item quantity="other">%1$d panneaux supprimés</item>
 	</plurals>
 	<string name="settings_periodic_checks">Vérifications périodiques</string>
-	<string name="settings_periodic_checks_detail">Tant que %1$s est désactivé, vérifier les alertes de température environ toutes les 15 minutes – nécessite retain activé dans Zigbee2MQTT</string>
+	<string name="settings_periodic_checks_detail">Tant que %1$s est désactivé, vérifier les alertes de température et de batterie environ toutes les 15 minutes – nécessite retain activé dans Zigbee2MQTT</string>
 	<string name="settings_tile_width">Largeur des tuiles et des clusters</string>
 	<string name="settings_tile_width_detail">Quelle largeur les tuiles (et donc les cartes de cluster, 3 tuiles de large) peuvent croître, jusqu’à remplir l’écran – actuellement %1$ddp</string>
 	<string name="settings_lock_layout">Verrouiller la disposition</string>

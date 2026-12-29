@@ -6,7 +6,7 @@ Nadzorna plošča
 • Stikala kažejo dejansko stanje naprave, ne le zadnjega poslanega ukaza.
 • Senzorji prisotnosti in zasedenosti so prikazani kot "Zaznano" ali "Prosto".
 • Povlecite in spustite, da spremenite vrstni red skupin, gruč in ploščic, z možnostjo razveljavitve. "Zakleni postavitev" (privzeto vklopljeno) preprečuje nenamerne premike.
-• Gruča dobi obrobo, ko se naprava ni oglasila več kot uro (rdeča), ima šibko baterijo (modra) ali šibak signal Zigbee (rumena). Gruče na polnilnih baterijah NiMH veljajo za izpraznjene šele pri 5 %.
+• Gruča dobi obrobo, ko se naprava ni oglasila več kot uro (rdeča), ima šibko baterijo (modra) ali šibak signal Zigbee (rumena). Gruče na polnilnih baterijah NiMH veljajo za izpraznjene šele pri 5 %. Za polnilne alkalne baterije pride pri 10 % tudi kritično opozorilo, saj jih popolna izpraznitev lahko uniči.
 • Meni filtrov prikaže le naprave s šibko baterijo ali šibkim signalom ali senzorje vlage pod ali nad njihovim idealnim razponom.
 • Deluje na telefonih in Android TV.
 

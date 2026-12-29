@@ -115,8 +115,9 @@ object SensorDiscovery {
         // stale retained redelivery when reconciling. Missing means "no order authority" -
         // the locally-applied order is left alone.
         val orderVersion: Long? = null,
-        // Optional "battery_type" - "nimh" for a device running on rechargeable NiMH cells, else
-        // (missing, or anything else) STANDARD. Device-level since the battery belongs to the
+        // Optional "battery_type" - "nimh" for a device running on rechargeable NiMH cells,
+        // "rechargeable_alkaline" for rechargeable alkaline ones, else (missing, or anything
+        // else) STANDARD. Device-level since the battery belongs to the
         // physical device; applied to every cluster this payload's panels land in, so phones
         // sharing the broker agree on where that cluster's low-battery line sits.
         val batteryType: BatteryType = BatteryType.STANDARD
@@ -583,7 +584,8 @@ object SensorDiscovery {
             when (newBatteryType) {
                 null -> Unit
                 BatteryType.STANDARD -> mutableFields.remove("battery_type")
-                BatteryType.NIMH -> mutableFields["battery_type"] = JsonPrimitive(newBatteryType.name.lowercase())
+                BatteryType.NIMH, BatteryType.RECHARGEABLE_ALKALINE ->
+                    mutableFields["battery_type"] = JsonPrimitive(newBatteryType.name.lowercase())
             }
 
             Json.encodeToString(JsonElement.serializer(), JsonObject(mutableFields))

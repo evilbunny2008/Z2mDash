@@ -3,6 +3,7 @@
 	<string name="add_group_create">Izveidot</string>
 	<string name="add_group_name">Grupas nosaukums</string>
 	<string name="add_group_title">Pievienot grupu</string>
+	<string name="alerts_alkaline">Uzlādējamo sārma bateriju brīdinājumi</string>
 	<string name="alerts_allow">Atļaut</string>
 	<string name="alerts_battery">Brīdinājumi par zemu akumulatora līmeni</string>
 	<string name="alerts_battery_detail" formatted="false">Paziņot, kad kāda ierīce ziņo par akumulatora līmeni 20% vai zemāku</string>
@@ -11,7 +12,7 @@
 	<string name="alerts_notifications_off_detail">Brīdinājumus nevar parādīt, kamēr lietotnei %1$s nav atļauts sūtīt paziņojumus</string>
 	<string name="alerts_open_settings">Iestatījumi</string>
 	<string name="alerts_retain_off">Daži sensori netiek saglabāti</string>
-	<string name="alerts_retain_off_detail">Zigbee2MQTT nesaglabā %1$s, tāpēc to temperatūras brīdinājumus nevar pārbaudīt, kamēr lietotne ir aizvērta – ieslēdziet tiem retain programmā Zigbee2MQTT</string>
+	<string name="alerts_retain_off_detail">Zigbee2MQTT nesaglabā %1$s, tāpēc to temperatūras un akumulatora brīdinājumus nevar pārbaudīt, kamēr lietotne ir aizvērta – ieslēdziet tiem retain programmā Zigbee2MQTT</string>
 	<string name="alerts_smoke">Brīdinājumi par dūmiem</string>
 	<string name="alerts_smoke_detail">Paziņot, ja kāda ierīce konstatē dūmus</string>
 	<string name="alerts_smoke_test_detail">Nosūta īstu paziņojumu (ar skaņu, ja tā ir ieslēgta augstāk), izmantojot tieši to pašu loģiku kā īsts dūmu brīdinājums – labs veids, kā pārliecināties, ka tas tiešām piesaistīs jūsu uzmanību, pirms tas būs vajadzīgs</string>
@@ -54,6 +55,9 @@
 	<string name="backup_wrong_password">Nepareiza parole vai fails ir bojāts</string>
 	<string name="battery_channel">Brīdinājumi par zemu akumulatora līmeni</string>
 	<string name="battery_channel_desc">Brīdina, kad ierīces akumulatora līmenis kļūst zems</string>
+	<string name="battery_critical_channel">Kritiski akumulatora brīdinājumi</string>
+	<string name="battery_critical_text">Uzlādējiet baterijas tagad – pilnīga izlāde var neatgriezeniski sabojāt uzlādējamās sārma baterijas</string>
+	<string name="battery_critical_title">%1$s: kritiski zems akumulatora līmenis (%2$d%%)</string>
 	<string name="battery_notif_test_text">Šādi izskatās paziņojums par zemu akumulatora līmeni</string>
 	<string name="battery_notif_text">Akumulators izlādējas – pieskarieties, lai atvērtu %1$s</string>
 	<string name="battery_notif_text_percent">Akumulators %1$d%% – pieskarieties, lai atvērtu %2$s</string>
@@ -180,9 +184,12 @@
 	<string name="home_add_panel_to">Pievienot paneli grupai %1$s</string>
 	<string name="home_add_tile_to">Pievienot flīzi grupai %1$s</string>
 	<string name="home_another_group">citu grupu</string>
+	<string name="home_battery_type_alkaline">Uzlādējamas sārma baterijas</string>
+	<string name="home_battery_type_alkaline_detail" formatted="false">Pilnībā izlādējoties, tās var vairs nekad neuzlādēties. Brīdina pie 20% vai mazāk, pēc tam pie 10% vai mazāk nosūta kritisku brīdinājumu un parāda uznirstošo logu</string>
 	<string name="home_battery_type_cluster">Klastera %1$s bateriju veids</string>
 	<string name="home_battery_type_nimh">Uzlādējamas NiMH baterijas</string>
 	<string name="home_battery_type_nimh_detail" formatted="false">NiMH darbojas ar zemāku spriegumu nekā sārma vai litija baterijas, tāpēc sensori tās rāda kā gandrīz tukšas pat uzlādētas. Brīdina pie 5% vai mazāk, nevis pie 20%</string>
+	<string name="home_battery_type_standard">Parastās baterijas</string>
 	<string name="home_battery_type_title">Klastera ‘%1$s’ bateriju veids</string>
 	<string name="home_change_topic_broad_warning">Šī klastera paneļiem nav vienas kopīgas tīras ierīces tēmas, tikai tukša nosaukumtelpa – visticamāk, tie ir daži nesaskaņoti paneļi, nevis viena īsta ierīce. Pārvietošana aizstāj tikai šo kopīgo daļu, tāpēc tā var netikt piemērota tā, kā gaidāt. Ieteicams vispirms pārbaudīt šī klastera paneļus atsevišķi</string>
 	<string name="home_change_topic_cluster">Mainīt tēmu klasterim %1$s</string>
@@ -354,7 +361,7 @@
 	<string name="protocol_ws">WS – Web Sockets</string>
 	<string name="protocol_wss">WSS – Web Sockets Secure</string>
 	<string name="retain_warning_dont_show">Vairs nerādīt</string>
-	<string name="retain_warning_text">Zigbee2MQTT nesaglabā šos sensorus, tāpēc to temperatūras brīdinājumus nevar pārbaudīt, kamēr lietotne ir aizvērta:\n\n%1$s\n\nIeslēdziet tiem retain programmā Zigbee2MQTT vai ieslēdziet “%2$s” Iestatījumos.</string>
+	<string name="retain_warning_text">Zigbee2MQTT nesaglabā šos sensorus, tāpēc to temperatūras un akumulatora brīdinājumus nevar pārbaudīt, kamēr lietotne ir aizvērta:\n\n%1$s\n\nIeslēdziet tiem retain programmā Zigbee2MQTT vai ieslēdziet “%2$s” Iestatījumos.</string>
 	<string name="retain_warning_title">Retain ir izslēgts</string>
 	<string name="settings_about">Par lietotni</string>
 	<string name="settings_about_tagline">%1$s – bez mākoņa, bez konta, bez piesaistes</string>
@@ -398,7 +405,7 @@
 		<item quantity="other">Noņemti %1$d paneļi</item>
 	</plurals>
 	<string name="settings_periodic_checks">Periodiskas pārbaudes</string>
-	<string name="settings_periodic_checks_detail">Kamēr “%1$s” ir izslēgts, pārbaudīt temperatūras brīdinājumus aptuveni ik pēc 15 minūtēm – nepieciešams ieslēgts retain programmā Zigbee2MQTT</string>
+	<string name="settings_periodic_checks_detail">Kamēr “%1$s” ir izslēgts, pārbaudīt temperatūras un akumulatora brīdinājumus aptuveni ik pēc 15 minūtēm – nepieciešams ieslēgts retain programmā Zigbee2MQTT</string>
 	<string name="settings_tile_width">Flīžu un klasteru platums</string>
 	<string name="settings_tile_width_detail">Cik platas var kļūt flīzes (un līdz ar to klasteru kartītes, 3 flīzes platas), līdz pat visam ekrānam – pašlaik %1$ddp</string>
 	<string name="settings_lock_layout">Bloķēt izkārtojumu</string>

@@ -6,7 +6,7 @@ Dashbord
 • Brytere viser enhetens faktiske tilstand, ikke bare den sist sendte kommandoen.
 • Tilstedeværelses- og belegningssensorer vises som "Oppdaget" eller "Fritt".
 • Dra og slipp for å endre rekkefølgen på grupper, klynger og fliser, med angring. "Lås oppsett" (på som standard) hindrer utilsiktede flyttinger.
-• Klynger får en ramme når en enhet ikke har rapportert på over en time (rød), har lavt batteri (blå) eller svakt Zigbee-signal (gul). Klynger på oppladbare NiMH-batterier regnes først som lave ved 5 %.
+• Klynger får en ramme når en enhet ikke har rapportert på over en time (rød), har lavt batteri (blå) eller svakt Zigbee-signal (gul). Klynger på oppladbare NiMH-batterier regnes først som lave ved 5 %. Oppladbare alkaliske batterier får også et kritisk varsel ved 10 %, siden full utlading kan ødelegge dem.
 • En filtermeny viser bare enheter med lavt batteri eller svakt signal, eller fuktsensorer under eller over sitt ideelle område.
 • Fungerer på telefoner og Android TV.
 

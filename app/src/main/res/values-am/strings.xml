@@ -3,6 +3,7 @@
 	<string name="add_group_create">ፍጠር</string>
 	<string name="add_group_name">የቡድን ስም</string>
 	<string name="add_group_title">ቡድን አክል</string>
+	<string name="alerts_alkaline">ዳግም ሊሞሉ የሚችሉ አልካላይን ማንቂያዎች</string>
 	<string name="alerts_allow">ፍቀድ</string>
 	<string name="alerts_battery">የዝቅተኛ ባትሪ ማንቂያዎች</string>
 	<string name="alerts_battery_detail" formatted="false">ማንኛውም መሣሪያ 20% ወይም ከዚያ በታች የባትሪ ደረጃ ሲዘግብ አሳውቅ</string>
@@ -11,7 +12,7 @@
 	<string name="alerts_notifications_off_detail">%1$s ማሳወቂያዎችን እንዲለጥፍ እስኪፈቀድለት ድረስ ማንቂያዎች ሊታዩ አይችሉም</string>
 	<string name="alerts_open_settings">ቅንብሮች</string>
 	<string name="alerts_retain_off">አንዳንድ ዳሳሾች አልተያዙም</string>
-	<string name="alerts_retain_off_detail">Zigbee2MQTT %1$sን እየያዘ አይደለም፣ ስለዚህ መተግበሪያው ሲዘጋ የሙቀት ማንቂያዎቻቸው ሊፈተሹ አይችሉም – በZigbee2MQTT ውስጥ retainን ያብሩላቸው</string>
+	<string name="alerts_retain_off_detail">Zigbee2MQTT %1$sን እየያዘ አይደለም፣ ስለዚህ መተግበሪያው ሲዘጋ የሙቀት እና የባትሪ ማንቂያዎቻቸው ሊፈተሹ አይችሉም – በZigbee2MQTT ውስጥ retainን ያብሩላቸው</string>
 	<string name="alerts_smoke">የጭስ ማንቂያዎች</string>
 	<string name="alerts_smoke_detail">ማንኛውም መሣሪያ ጭስ መገኘቱን ከዘገበ አሳውቅ</string>
 	<string name="alerts_smoke_test_detail">ከእውነተኛ የጭስ ማንቂያ ጋር ተመሳሳይ አመክንዮ በመጠቀም እውነተኛ ማሳወቂያ (ከላይ ከነቃ ከድምፅ ጋር) ይልካል – ከመፈለግዎ በፊት በእርግጥ ትኩረትዎን እንደሚስብ ለማረጋገጥ ጥሩ መንገድ ነው</string>
@@ -54,6 +55,9 @@
 	<string name="backup_wrong_password">የተሳሳተ የይለፍ ቃል፣ ወይም ፋይሉ ተበላሽቷል</string>
 	<string name="battery_channel">የዝቅተኛ ባትሪ ማንቂያዎች</string>
 	<string name="battery_channel_desc">የመሣሪያ የባትሪ ንባብ ሲቀንስ ያስጠነቅቃል</string>
+	<string name="battery_critical_channel">ወሳኝ የባትሪ ማንቂያዎች</string>
+	<string name="battery_critical_text">ባትሪዎቹን አሁን ይሙሉ – ሙሉ በሙሉ ማለቅ ዳግም ሊሞሉ የሚችሉ አልካላይን ባትሪዎችን እስከመጨረሻው ሊያበላሽ ይችላል</string>
+	<string name="battery_critical_title">የ%1$s ባትሪ በጣም ዝቅተኛ ነው (%2$d%%)</string>
 	<string name="battery_notif_test_text">የዝቅተኛ ባትሪ ማሳወቂያ ይህን ይመስላል</string>
 	<string name="battery_notif_text">ባትሪ እያለቀ ነው – %1$sን ለመክፈት መታ ያድርጉ</string>
 	<string name="battery_notif_text_percent">ባትሪ %1$d%% ላይ ነው – %2$sን ለመክፈት መታ ያድርጉ</string>
@@ -175,9 +179,12 @@
 	<string name="home_add_panel_to">ወደ %1$s ፓነል አክል</string>
 	<string name="home_add_tile_to">ወደ %1$s ሰቅ አክል</string>
 	<string name="home_another_group">ሌላ ቡድን</string>
+	<string name="home_battery_type_alkaline">ዳግም ሊሞሉ የሚችሉ አልካላይን ባትሪዎች</string>
+	<string name="home_battery_type_alkaline_detail" formatted="false">ሙሉ በሙሉ ካለቁ ዳግም ላይሞሉ ይችላሉ። በ20% ወይም ከዚያ በታች ያስጠነቅቃል፣ ከዚያም በ10% ወይም ከዚያ በታች ወሳኝ ማንቂያ ይልካል እና ብቅ ባይ መልዕክት ያሳያል</string>
 	<string name="home_battery_type_cluster">ለ%1$s የባትሪ ዓይነት</string>
 	<string name="home_battery_type_nimh">ዳግም ሊሞሉ የሚችሉ NiMH ባትሪዎች</string>
 	<string name="home_battery_type_nimh_detail" formatted="false">NiMH ከአልካላይን ወይም ከሊቲየም ባነሰ ቮልቴጅ ይሠራል፣ ስለዚህ ዳሳሾች ሙሉ ቢሆንም እንኳ ሊያልቅ እንደተቃረበ ይዘግቡታል። ከ20% ወይም ከዚያ በታች ይልቅ ከ5% በታች ያስጠነቅቃል</string>
+	<string name="home_battery_type_standard">መደበኛ ባትሪዎች</string>
 	<string name="home_battery_type_title">ለ‘%1$s’ የባትሪ ዓይነት</string>
 	<string name="home_change_topic_broad_warning">የዚህ ክላስተር ፓነሎች ሁሉም አንድ ንጹሕ የመሣሪያ ርዕስ አይጋሩም፣ ያንን ባዶ የስም ቦታ ብቻ – ምናልባት ከአንድ እውነተኛ መሣሪያ ይልቅ ጥቂት ያልተዛመዱ ፓነሎች ሊሆኑ ይችላሉ። ማንቀሳቀሱ ያንን የጋራ ክፍል ብቻ ይተካል፣ ስለዚህ እንደጠበቁት ላይተገበር ይችላል። መጀመሪያ የዚህን ክላስተር ፓነሎች በተናጠል መፈተሽ ጠቃሚ ነው</string>
 	<string name="home_change_topic_cluster">ለ%1$s ርዕስ ቀይር</string>
@@ -346,7 +353,7 @@
 	<string name="protocol_ws">WS – Web Sockets</string>
 	<string name="protocol_wss">WSS – Web Sockets Secure</string>
 	<string name="retain_warning_dont_show">ዳግም አታሳይ</string>
-	<string name="retain_warning_text">Zigbee2MQTT እነዚህን ዳሳሾች እየያዘ አይደለም፣ ስለዚህ መተግበሪያው ሲዘጋ የሙቀት ማንቂያዎቻቸው ሊፈተሹ አይችሉም፦\n\n%1$s\n\nበZigbee2MQTT ውስጥ retainን ያብሩላቸው፣ ወይም በቅንብሮች ውስጥ %2$sን ያብሩ።</string>
+	<string name="retain_warning_text">Zigbee2MQTT እነዚህን ዳሳሾች እየያዘ አይደለም፣ ስለዚህ መተግበሪያው ሲዘጋ የሙቀት እና የባትሪ ማንቂያዎቻቸው ሊፈተሹ አይችሉም፦\n\n%1$s\n\nበZigbee2MQTT ውስጥ retainን ያብሩላቸው፣ ወይም በቅንብሮች ውስጥ %2$sን ያብሩ።</string>
 	<string name="retain_warning_title">Retain ጠፍቷል</string>
 	<string name="settings_about">ስለ</string>
 	<string name="settings_about_tagline">%1$s – ደመና የለም፣ መለያ የለም፣ መቆለፊያ የለም</string>
@@ -385,7 +392,7 @@
 		<item quantity="other">%1$d ፓነሎች ተወግደዋል</item>
 	</plurals>
 	<string name="settings_periodic_checks">ወቅታዊ ፍተሻዎች</string>
-	<string name="settings_periodic_checks_detail">%1$s ሲጠፋ፣ የሙቀት ማንቂያዎችን በግምት በየ15 ደቂቃው ፈትሽ – በZigbee2MQTT ውስጥ retain መብራት አለበት</string>
+	<string name="settings_periodic_checks_detail">%1$s ሲጠፋ፣ የሙቀት እና የባትሪ ማንቂያዎችን በግምት በየ15 ደቂቃው ፈትሽ – በZigbee2MQTT ውስጥ retain መብራት አለበት</string>
 	<string name="settings_tile_width">የሰቅ &amp; የክላስተር ስፋት</string>
 	<string name="settings_tile_width_detail">ሰቆች (እና ስለዚህ የክላስተር ካርዶች፣ 3 ሰቆች ስፋት) ምን ያህል ሊሰፉ እንደሚችሉ፣ ማያ ገጹን እስኪሞሉ ድረስ – አሁን %1$ddp</string>
 	<string name="settings_lock_layout">አቀማመጥን ቆልፍ</string>

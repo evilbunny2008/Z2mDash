@@ -3,6 +3,7 @@
 	<string name="add_group_create">Stvori</string>
 	<string name="add_group_name">Naziv grupe</string>
 	<string name="add_group_title">Dodaj grupu</string>
+	<string name="alerts_alkaline">Upozorenja za punjive alkalne baterije</string>
 	<string name="alerts_allow">Dopusti</string>
 	<string name="alerts_battery">Upozorenja o slaboj bateriji</string>
 	<string name="alerts_battery_detail" formatted="false">Obavijesti kada bilo koji uređaj prijavi razinu baterije od 20% ili manje</string>
@@ -11,7 +12,7 @@
 	<string name="alerts_notifications_off_detail">Upozorenja se ne mogu prikazati dok aplikacija %1$s ne dobije dopuštenje za slanje obavijesti</string>
 	<string name="alerts_open_settings">Postavke</string>
 	<string name="alerts_retain_off">Neki senzori se ne zadržavaju</string>
-	<string name="alerts_retain_off_detail">Zigbee2MQTT ne zadržava %1$s, pa se njihova upozorenja o temperaturi ne mogu provjeravati dok je aplikacija zatvorena – uključite retain za njih u Zigbee2MQTT-u</string>
+	<string name="alerts_retain_off_detail">Zigbee2MQTT ne zadržava %1$s, pa se njihova upozorenja o temperaturi i bateriji ne mogu provjeravati dok je aplikacija zatvorena – uključite retain za njih u Zigbee2MQTT-u</string>
 	<string name="alerts_smoke">Upozorenja o dimu</string>
 	<string name="alerts_smoke_detail">Obavijesti ako bilo koji uređaj otkrije dim</string>
 	<string name="alerts_smoke_test_detail">Šalje pravu obavijest (sa zvukom, ako je uključen iznad) s potpuno istom logikom kao stvarno upozorenje o dimu – dobar način da provjerite hoće li vam stvarno privući pažnju prije nego što zatreba</string>
@@ -54,6 +55,9 @@
 	<string name="backup_wrong_password">Pogrešna lozinka ili je datoteka oštećena</string>
 	<string name="battery_channel">Upozorenja o slaboj bateriji</string>
 	<string name="battery_channel_desc">Upozorava kada razina baterije uređaja padne nisko</string>
+	<string name="battery_critical_channel">Kritična upozorenja o bateriji</string>
+	<string name="battery_critical_text">Napunite baterije odmah – potpuno pražnjenje može trajno uništiti punjive alkalne baterije</string>
+	<string name="battery_critical_title">%1$s: kritično slaba baterija (%2$d%%)</string>
 	<string name="battery_notif_test_text">Ovako izgleda obavijest o slaboj bateriji</string>
 	<string name="battery_notif_text">Baterija je pri kraju – dodirnite za otvaranje aplikacije %1$s</string>
 	<string name="battery_notif_text_percent">Baterija na %1$d%% – dodirnite za otvaranje aplikacije %2$s</string>
@@ -180,9 +184,12 @@
 	<string name="home_add_panel_to">Dodaj ploču u %1$s</string>
 	<string name="home_add_tile_to">Dodaj pločicu u %1$s</string>
 	<string name="home_another_group">druge grupe</string>
+	<string name="home_battery_type_alkaline">Punjive alkalne baterije</string>
+	<string name="home_battery_type_alkaline_detail" formatted="false">Ako se potpuno isprazne, možda se više nikada neće moći napuniti. Upozorava na 20% ili manje, a zatim na 10% ili manje šalje kritično upozorenje i prikazuje skočni prozor</string>
 	<string name="home_battery_type_cluster">Vrsta baterije za %1$s</string>
 	<string name="home_battery_type_nimh">Punjive NiMH baterije</string>
 	<string name="home_battery_type_nimh_detail" formatted="false">NiMH radi na nižem naponu od alkalnih ili litijskih, pa ih senzori prikazuju gotovo praznima čak i kad su pune. Upozorava na 5% ili manje umjesto na 20%</string>
+	<string name="home_battery_type_standard">Standardne baterije</string>
 	<string name="home_battery_type_title">Vrsta baterije za ‘%1$s’</string>
 	<string name="home_change_topic_broad_warning">Ploče ovog klastera ne dijele sve jednu čistu temu uređaja, nego samo goli imenski prostor – vjerojatno nekoliko neusklađenih ploča, a ne jedan stvarni uređaj. Premještanje zamjenjuje samo taj zajednički dio, pa se možda neće primijeniti kako očekujete. Vrijedi najprije pojedinačno provjeriti ploče ovog klastera</string>
 	<string name="home_change_topic_cluster">Promijeni temu za %1$s</string>
@@ -354,7 +361,7 @@
 	<string name="protocol_ws">WS – Web Sockets</string>
 	<string name="protocol_wss">WSS – Web Sockets Secure</string>
 	<string name="retain_warning_dont_show">Ne prikazuj ponovno</string>
-	<string name="retain_warning_text">Zigbee2MQTT ne zadržava ove senzore, pa se njihova upozorenja o temperaturi ne mogu provjeravati dok je aplikacija zatvorena:\n\n%1$s\n\nUključite retain za njih u Zigbee2MQTT-u ili uključite %2$s u Postavkama.</string>
+	<string name="retain_warning_text">Zigbee2MQTT ne zadržava ove senzore, pa se njihova upozorenja o temperaturi i bateriji ne mogu provjeravati dok je aplikacija zatvorena:\n\n%1$s\n\nUključite retain za njih u Zigbee2MQTT-u ili uključite %2$s u Postavkama.</string>
 	<string name="retain_warning_title">Retain je isključen</string>
 	<string name="settings_about">O aplikaciji</string>
 	<string name="settings_about_tagline">%1$s – bez oblaka, bez računa, bez zaključavanja</string>
@@ -398,7 +405,7 @@
 		<item quantity="other">Uklonjeno %1$d ploča</item>
 	</plurals>
 	<string name="settings_periodic_checks">Povremene provjere</string>
-	<string name="settings_periodic_checks_detail">Dok je %1$s isključen, provjeravaj upozorenja o temperaturi otprilike svakih 15 minuta – potreban je uključen retain u Zigbee2MQTT-u</string>
+	<string name="settings_periodic_checks_detail">Dok je %1$s isključen, provjeravaj upozorenja o temperaturi i bateriji otprilike svakih 15 minuta – potreban je uključen retain u Zigbee2MQTT-u</string>
 	<string name="settings_tile_width">Širina pločica i klastera</string>
 	<string name="settings_tile_width_detail">Koliko široke pločice (a time i kartice klastera, široke 3 pločice) mogu narasti, sve do ispunjavanja zaslona – trenutačno %1$ddp</string>
 	<string name="settings_lock_layout">Zaključaj raspored</string>

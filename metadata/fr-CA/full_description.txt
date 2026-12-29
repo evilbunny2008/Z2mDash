@@ -6,7 +6,7 @@ Tableau de bord
 • Les interrupteurs affichent l'état réel de l'appareil, pas seulement la dernière commande envoyée.
 • Les capteurs de présence et d'occupation s'affichent en "Détecté" ou "Libre".
 • Glisser-déposer pour réorganiser groupes, grappes et tuiles, avec annulation. "Verrouiller la disposition" (activé par défaut) empêche les déplacements accidentels.
-• Les grappes sont encadrées quand un appareil n'a rien signalé depuis plus d'une heure (rouge), a une pile faible (bleu) ou un signal Zigbee faible (jaune). Les grappes sur piles rechargeables NiMH ne sont considérées comme faibles qu'à 5 %.
+• Les grappes sont encadrées quand un appareil n'a rien signalé depuis plus d'une heure (rouge), a une pile faible (bleu) ou un signal Zigbee faible (jaune). Les grappes sur piles rechargeables NiMH ne sont considérées comme faibles qu'à 5 %. Les piles alcalines rechargeables ont aussi une alerte critique à 10 %, car une décharge complète peut les détruire.
 • Un menu de filtres n'affiche que les appareils à pile faible ou à signal faible, ou les capteurs d'humidité sous ou au-dessus de leur plage idéale.
 • Fonctionne sur téléphones et Android TV.
 

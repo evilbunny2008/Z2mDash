@@ -3,6 +3,7 @@
 	<string name="add_group_create">Crear</string>
 	<string name="add_group_name">Num da la gruppa</string>
 	<string name="add_group_title">Agiuntar ina gruppa</string>
+	<string name="alerts_alkaline">Avertiments per battarias alcalinas chargiablas</string>
 	<string name="alerts_allow">Permetter</string>
 	<string name="alerts_battery">Avertiments da battaria flaivla</string>
 	<string name="alerts_battery_detail" formatted="false">Infurmar cur ch’in apparat annunzia in nivel da battaria da 20% u pli pauc</string>
@@ -11,7 +12,7 @@
 	<string name="alerts_notifications_off_detail">Avertiments na pon betg vegnir mussads, enfin che %1$s ha il permiss da publitgar notificaziuns</string>
 	<string name="alerts_open_settings">Parameters</string>
 	<string name="alerts_retain_off">Intgins sensurs na vegnan betg mantegnids</string>
-	<string name="alerts_retain_off_detail">Zigbee2MQTT na mantegna betg %1$s, perquai na pon lur avertiments da temperatura betg vegnir controllads durant che l’app è serrada – activai retain per els en Zigbee2MQTT</string>
+	<string name="alerts_retain_off_detail">Zigbee2MQTT na mantegna betg %1$s, perquai na pon lur avertiments da temperatura e battaria betg vegnir controllads durant che l’app è serrada – activai retain per els en Zigbee2MQTT</string>
 	<string name="alerts_smoke">Avertiments da fim</string>
 	<string name="alerts_smoke_detail">Infurmar sch’in apparat annunzia ch’el ha percurschì fim</string>
 	<string name="alerts_smoke_test_detail">Tramet ina vaira notificaziun (cun tun, sche activà survart) cun exactamain la medema logica sco in vair avertiment da fim – ina buna moda da verifitgar ch’ella attira propi Vossa attenziun avant che Vus duvrais ella</string>
@@ -54,6 +55,9 @@
 	<string name="backup_wrong_password">Pled–clav fallà, u la datoteca è donnegiada</string>
 	<string name="battery_channel">Avertiments da battaria flaivla</string>
 	<string name="battery_channel_desc">Avertescha cur che la mesira da la battaria d’in apparat croda</string>
+	<string name="battery_critical_channel">Avertiments critics da battaria</string>
+	<string name="battery_critical_text">Chargiai las battarias ussa – ina svidada cumpletta po donnegiar per adina battarias alcalinas chargiablas</string>
+	<string name="battery_critical_title">%1$s: battaria critica (%2$d%%)</string>
 	<string name="battery_notif_test_text">Uschia vesa ora ina notificaziun da battaria flaivla</string>
 	<string name="battery_notif_text">La battaria vegn flaivla – tutgai per avrir %1$s</string>
 	<string name="battery_notif_text_percent">Battaria a %1$d%% – tutgai per avrir %2$s</string>
@@ -175,9 +179,12 @@
 	<string name="home_add_panel_to">Agiuntar in panel a %1$s</string>
 	<string name="home_add_tile_to">Agiuntar ina plattina a %1$s</string>
 	<string name="home_another_group">in’autra gruppa</string>
+	<string name="home_battery_type_alkaline">Battarias alcalinas chargiablas</string>
+	<string name="home_battery_type_alkaline_detail" formatted="false">Sch’ellas sa svidan dal tut, na sa laschan ellas forsa mai pli chargiar. Avertescha tar 20% u pli pauc, e trametta lura in avertiment critic e mussa ina fanestra tar 10% u pli pauc</string>
 	<string name="home_battery_type_cluster">Tip da battaria per %1$s</string>
 	<string name="home_battery_type_nimh">Battarias NiMH chargiablas</string>
 	<string name="home_battery_type_nimh_detail" formatted="false">NiMH funcziuna cun ina tensiun pli bassa che battarias alcalinas u da litium, perquai annunzian sensors ch’ellas sajan quasi vidas, schizunt cur ch’ellas èn chargiadas. Avertescha sut 5% empè da 20% u pli pauc</string>
+	<string name="home_battery_type_standard">Battarias da standard</string>
 	<string name="home_battery_type_title">Tip da battaria per ‘%1$s’</string>
 	<string name="home_change_topic_broad_warning">Ils panels da quest cluster na partan betg tuts in sulet tema d’apparat net, mo quel spazi da num nivel – probablamain in pèr panels che na correspundan betg empè d’in sulet vair apparat. Il spustar remplazza mo questa part cuminaivla, perquai na funcziuna quai forsa betg sco spetgà. I vala la paina da controllar l’emprim ils panels da quest cluster in per in</string>
 	<string name="home_change_topic_cluster">Midar il tema per %1$s</string>
@@ -346,7 +353,7 @@
 	<string name="protocol_ws">WS – Web Sockets</string>
 	<string name="protocol_wss">WSS – Web Sockets Secure</string>
 	<string name="retain_warning_dont_show">Betg pli mussar</string>
-	<string name="retain_warning_text">Zigbee2MQTT na mantegna betg quests sensurs, perquai na pon lur avertiments da temperatura betg vegnir controllads durant che l’app è serrada:\n\n%1$s\n\nActivai retain per els en Zigbee2MQTT u activai %2$s en las Configuraziuns.</string>
+	<string name="retain_warning_text">Zigbee2MQTT na mantegna betg quests sensurs, perquai na pon lur avertiments da temperatura e battaria betg vegnir controllads durant che l’app è serrada:\n\n%1$s\n\nActivai retain per els en Zigbee2MQTT u activai %2$s en las Configuraziuns.</string>
 	<string name="retain_warning_title">Retain è deactivà</string>
 	<string name="settings_about">Davart</string>
 	<string name="settings_about_tagline">%1$s – nagin cloud, nagin conto, nagina dependenza</string>
@@ -385,7 +392,7 @@
 		<item quantity="other">%1$d panels allontanads</item>
 	</plurals>
 	<string name="settings_periodic_checks">Controllas periodicas</string>
-	<string name="settings_periodic_checks_detail">Durant che %1$s è deactivà, controllar ils avertiments da temperatura var mintga 15 minutas – dovra retain activà en Zigbee2MQTT</string>
+	<string name="settings_periodic_checks_detail">Durant che %1$s è deactivà, controllar ils avertiments da temperatura e battaria var mintga 15 minutas – dovra retain activà en Zigbee2MQTT</string>
 	<string name="settings_tile_width">Ladezza da plattinas &amp; clusters</string>
 	<string name="settings_tile_width_detail">Quant ladas che las plattinas (e perquai las cartas da clusters, 3 plattinas ladas) pon daventar, enfin ch’ellas emplenan il visur – actualmain %1$ddp</string>
 	<string name="settings_lock_layout">Bloccar la disposiziun</string>

@@ -3,6 +3,7 @@
 	<string name="add_group_create">സൃഷ്ടിക്കുക</string>
 	<string name="add_group_name">ഗ്രൂപ്പിന്റെ പേര്</string>
 	<string name="add_group_title">ഗ്രൂപ്പ് ചേർക്കുക</string>
+	<string name="alerts_alkaline">റീചാർജ് ചെയ്യാവുന്ന ആൽക്കലൈൻ മുന്നറിയിപ്പുകൾ</string>
 	<string name="alerts_allow">അനുവദിക്കുക</string>
 	<string name="alerts_battery">കുറഞ്ഞ ബാറ്ററി മുന്നറിയിപ്പുകൾ</string>
 	<string name="alerts_battery_detail" formatted="false">ഏതെങ്കിലും ഉപകരണം 20% അല്ലെങ്കിൽ അതിൽ കുറവ് ബാറ്ററി നില റിപ്പോർട്ട് ചെയ്യുമ്പോൾ അറിയിക്കുക</string>
@@ -11,7 +12,7 @@
 	<string name="alerts_notifications_off_detail">%1$s-ന് അറിയിപ്പുകൾ അയയ്ക്കാൻ അനുമതി നൽകുന്നത് വരെ മുന്നറിയിപ്പുകൾ കാണിക്കാനാകില്ല</string>
 	<string name="alerts_open_settings">ക്രമീകരണം</string>
 	<string name="alerts_retain_off">ചില സെൻസറുകൾ നിലനിർത്തുന്നില്ല</string>
-	<string name="alerts_retain_off_detail">Zigbee2MQTT %1$s നിലനിർത്തുന്നില്ല, അതിനാൽ ആപ്പ് അടച്ചിരിക്കുമ്പോൾ അവയുടെ താപനില മുന്നറിയിപ്പുകൾ പരിശോധിക്കാനാവില്ല – Zigbee2MQTT-ൽ അവയ്ക്ക് retain ഓണാക്കുക</string>
+	<string name="alerts_retain_off_detail">Zigbee2MQTT %1$s നിലനിർത്തുന്നില്ല, അതിനാൽ ആപ്പ് അടച്ചിരിക്കുമ്പോൾ അവയുടെ താപനില, ബാറ്ററി മുന്നറിയിപ്പുകൾ പരിശോധിക്കാനാവില്ല – Zigbee2MQTT-ൽ അവയ്ക്ക് retain ഓണാക്കുക</string>
 	<string name="alerts_smoke">പുക മുന്നറിയിപ്പുകൾ</string>
 	<string name="alerts_smoke_detail">ഏതെങ്കിലും ഉപകരണം പുക കണ്ടെത്തിയതായി റിപ്പോർട്ട് ചെയ്താൽ അറിയിക്കുക</string>
 	<string name="alerts_smoke_test_detail">യഥാർത്ഥ പുക മുന്നറിയിപ്പിന്റെ അതേ ലോജിക് ഉപയോഗിച്ച് ഒരു യഥാർത്ഥ അറിയിപ്പ് (മുകളിൽ പ്രവർത്തനക്ഷമമാക്കിയിട്ടുണ്ടെങ്കിൽ ശബ്ദത്തോടെ) അയയ്ക്കുന്നു – ആവശ്യം വരുന്നതിന് മുമ്പ് അത് ശരിക്കും നിങ്ങളുടെ ശ്രദ്ധ പിടിച്ചുപറ്റുമെന്ന് ഉറപ്പാക്കാനുള്ള നല്ല മാർഗം</string>
@@ -54,6 +55,9 @@
 	<string name="backup_wrong_password">പാസ്‌വേഡ് തെറ്റാണ്, അല്ലെങ്കിൽ ഫയൽ കേടായി</string>
 	<string name="battery_channel">കുറഞ്ഞ ബാറ്ററി മുന്നറിയിപ്പുകൾ</string>
 	<string name="battery_channel_desc">ഒരു ഉപകരണത്തിന്റെ ബാറ്ററി നില കുറയുമ്പോൾ മുന്നറിയിപ്പ് നൽകുന്നു</string>
+	<string name="battery_critical_channel">ഗുരുതര ബാറ്ററി മുന്നറിയിപ്പുകൾ</string>
+	<string name="battery_critical_text">ബാറ്ററികൾ ഇപ്പോൾ റീചാർജ് ചെയ്യുക – പൂർണ്ണമായും തീർന്നാൽ റീചാർജ് ചെയ്യാവുന്ന ആൽക്കലൈൻ ബാറ്ററികൾ എന്നെന്നേക്കുമായി കേടായേക്കാം</string>
+	<string name="battery_critical_title">%1$s ബാറ്ററി വളരെ കുറവ് (%2$d%%)</string>
 	<string name="battery_notif_test_text">കുറഞ്ഞ ബാറ്ററി അറിയിപ്പ് ഇങ്ങനെയാണ് കാണപ്പെടുക</string>
 	<string name="battery_notif_text">ബാറ്ററി കുറയുന്നു – %1$s തുറക്കാൻ ടാപ്പ് ചെയ്യുക</string>
 	<string name="battery_notif_text_percent">ബാറ്ററി %1$d%% – %2$s തുറക്കാൻ ടാപ്പ് ചെയ്യുക</string>
@@ -175,9 +179,12 @@
 	<string name="home_add_panel_to">%1$s-ലേക്ക് പാനൽ ചേർക്കുക</string>
 	<string name="home_add_tile_to">%1$s-ലേക്ക് ടൈൽ ചേർക്കുക</string>
 	<string name="home_another_group">മറ്റൊരു ഗ്രൂപ്പ്</string>
+	<string name="home_battery_type_alkaline">റീചാർജ് ചെയ്യാവുന്ന ആൽക്കലൈൻ ബാറ്ററികൾ</string>
+	<string name="home_battery_type_alkaline_detail" formatted="false">പൂർണ്ണമായും തീർന്നാൽ ഇവ പിന്നീട് ഒരിക്കലും ചാർജ് ആയില്ലെന്ന് വരാം. 20% അല്ലെങ്കിൽ കുറവാകുമ്പോൾ മുന്നറിയിപ്പ് നൽകുന്നു, തുടർന്ന് 10% അല്ലെങ്കിൽ കുറവാകുമ്പോൾ ഗുരുതര മുന്നറിയിപ്പ് അയച്ച് പോപ്പ്അപ്പ് കാണിക്കുന്നു</string>
 	<string name="home_battery_type_cluster">%1$s-ന്റെ ബാറ്ററി തരം</string>
 	<string name="home_battery_type_nimh">റീചാർജ് ചെയ്യാവുന്ന NiMH ബാറ്ററികൾ</string>
 	<string name="home_battery_type_nimh_detail" formatted="false">NiMH ആൽക്കലൈൻ അല്ലെങ്കിൽ ലിഥിയത്തേക്കാൾ കുറഞ്ഞ വോൾട്ടേജിലാണ് പ്രവർത്തിക്കുന്നത്, അതിനാൽ ചാർജ് ഉള്ളപ്പോഴും സെൻസറുകൾ അത് ഏതാണ്ട് തീർന്നതായി കാണിക്കും. 20%-ന് പകരം 5% അല്ലെങ്കിൽ കുറവാകുമ്പോൾ മുന്നറിയിപ്പ് നൽകുന്നു</string>
+	<string name="home_battery_type_standard">സാധാരണ ബാറ്ററികൾ</string>
 	<string name="home_battery_type_title">‘%1$s’-ന്റെ ബാറ്ററി തരം</string>
 	<string name="home_change_topic_broad_warning">ഈ ക്ലസ്റ്ററിലെ എല്ലാ പാനലുകളും ഒരൊറ്റ വ്യക്തമായ ഉപകരണ ടോപ്പിക് പങ്കിടുന്നില്ല, ആ നെയിംസ്പേസ് മാത്രമാണ് പൊതുവായത് – ഇത് ഒരു യഥാർത്ഥ ഉപകരണത്തേക്കാൾ പൊരുത്തപ്പെടാത്ത കുറച്ച് പാനലുകളാകാനാണ് സാധ്യത. ഇത് നീക്കുന്നത് പങ്കിട്ട ഭാഗം മാത്രം മാറ്റിസ്ഥാപിക്കുന്നു, അതിനാൽ നിങ്ങൾ പ്രതീക്ഷിക്കുന്നത് പോലെ പ്രയോഗിക്കപ്പെടണമെന്നില്ല. ആദ്യം ഈ ക്ലസ്റ്ററിലെ പാനലുകൾ ഓരോന്നായി പരിശോധിക്കുന്നതാണ് നല്ലത്</string>
 	<string name="home_change_topic_cluster">%1$s-ന്റെ ടോപ്പിക് മാറ്റുക</string>
@@ -346,7 +353,7 @@
 	<string name="protocol_ws">WS – Web Sockets</string>
 	<string name="protocol_wss">WSS – Web Sockets Secure</string>
 	<string name="retain_warning_dont_show">വീണ്ടും കാണിക്കരുത്</string>
-	<string name="retain_warning_text">Zigbee2MQTT ഈ സെൻസറുകൾ നിലനിർത്തുന്നില്ല, അതിനാൽ ആപ്പ് അടച്ചിരിക്കുമ്പോൾ അവയുടെ താപനില മുന്നറിയിപ്പുകൾ പരിശോധിക്കാനാവില്ല:\n\n%1$s\n\nZigbee2MQTT-ൽ അവയ്ക്ക് retain ഓണാക്കുക, അല്ലെങ്കിൽ ക്രമീകരണങ്ങളിൽ %2$s ഓണാക്കുക.</string>
+	<string name="retain_warning_text">Zigbee2MQTT ഈ സെൻസറുകൾ നിലനിർത്തുന്നില്ല, അതിനാൽ ആപ്പ് അടച്ചിരിക്കുമ്പോൾ അവയുടെ താപനില, ബാറ്ററി മുന്നറിയിപ്പുകൾ പരിശോധിക്കാനാവില്ല:\n\n%1$s\n\nZigbee2MQTT-ൽ അവയ്ക്ക് retain ഓണാക്കുക, അല്ലെങ്കിൽ ക്രമീകരണങ്ങളിൽ %2$s ഓണാക്കുക.</string>
 	<string name="retain_warning_title">Retain ഓഫാണ്</string>
 	<string name="settings_about">വിവരം</string>
 	<string name="settings_about_tagline">%1$s – ക്ലൗഡ് ഇല്ല, അക്കൗണ്ട് ഇല്ല, ലോക്ക്–ഇൻ ഇല്ല</string>
@@ -385,7 +392,7 @@
 		<item quantity="other">%1$d പാനലുകൾ നീക്കം ചെയ്തു</item>
 	</plurals>
 	<string name="settings_periodic_checks">ആനുകാലിക പരിശോധനകൾ</string>
-	<string name="settings_periodic_checks_detail">%1$s ഓഫായിരിക്കുമ്പോൾ, ഏകദേശം ഓരോ 15 മിനിറ്റിലും താപനില മുന്നറിയിപ്പുകൾ പരിശോധിക്കുക – Zigbee2MQTT-ൽ retain ഓണായിരിക്കണം</string>
+	<string name="settings_periodic_checks_detail">%1$s ഓഫായിരിക്കുമ്പോൾ, ഏകദേശം ഓരോ 15 മിനിറ്റിലും താപനില, ബാറ്ററി മുന്നറിയിപ്പുകൾ പരിശോധിക്കുക – Zigbee2MQTT-ൽ retain ഓണായിരിക്കണം</string>
 	<string name="settings_tile_width">ടൈൽ, ക്ലസ്റ്റർ വീതി</string>
 	<string name="settings_tile_width_detail">ടൈലുകൾക്ക് (അതിനാൽ 3 ടൈൽ വീതിയുള്ള ക്ലസ്റ്റർ കാർഡുകൾക്കും) സ്ക്രീൻ നിറയുന്നത് വരെ എത്ര വീതി കൂടാം – നിലവിൽ %1$ddp</string>
 	<string name="settings_lock_layout">ലേഔട്ട് ലോക്ക് ചെയ്യുക</string>

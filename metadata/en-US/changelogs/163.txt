@@ -1,0 +1,1 @@
+- Clusters can now be marked as running on rechargeable alkaline batteries (tap the cluster's battery icon). As going flat can ruin them, they get a critical alert and an in-app popup at 10%, on top of the usual warning at 20%.

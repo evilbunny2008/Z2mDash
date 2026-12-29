@@ -3,6 +3,7 @@
 	<string name="add_group_create">Erstellen</string>
 	<string name="add_group_name">Gruppenname</string>
 	<string name="add_group_title">Gruppe hinzufügen</string>
+	<string name="alerts_alkaline">Warnungen für wiederaufladbare Alkalibatterien</string>
 	<string name="alerts_allow">Erlauben</string>
 	<string name="alerts_battery">Warnungen bei niedrigem Batteriestand</string>
 	<string name="alerts_battery_detail" formatted="false">Benachrichtigen Sie, wenn ein Gerät einen Akkustand von 20% oder weniger meldet</string>
@@ -11,7 +12,7 @@
 	<string name="alerts_notifications_off_detail">Benachrichtigungen können erst angezeigt werden, wenn %1$s berechtigt ist, Benachrichtigungen zu posten</string>
 	<string name="alerts_open_settings">Einstellungen</string>
 	<string name="alerts_retain_off">Einige Sensoren werden nicht gespeichert</string>
-	<string name="alerts_retain_off_detail">Zigbee2MQTT speichert %1$s nicht (retain), daher können ihre Temperaturwarnungen bei geschlossener App nicht geprüft werden – aktiviere retain für sie in Zigbee2MQTT</string>
+	<string name="alerts_retain_off_detail">Zigbee2MQTT speichert %1$s nicht (retain), daher können ihre Temperatur– und Batteriewarnungen bei geschlossener App nicht geprüft werden – aktiviere retain für sie in Zigbee2MQTT</string>
 	<string name="alerts_smoke">Rauchwarnungen</string>
 	<string name="alerts_smoke_detail">Benachrichtigen Sie, wenn ein Gerät Rauch meldet</string>
 	<string name="alerts_smoke_test_detail">Löst eine echte Benachrichtigung aus (mit Ton, sofern oben aktiviert) und verwendet dabei genau die gleiche Logik wie ein echter Rauchalarm – eine gute Möglichkeit, zu bestätigen, dass er tatsächlich Ihre Aufmerksamkeit erregt, bevor Sie es brauchen</string>
@@ -54,6 +55,9 @@
 	<string name="backup_wrong_password">Falsches Passwort oder die Datei ist beschädigt</string>
 	<string name="battery_channel">Warnungen bei niedrigem Batteriestand</string>
 	<string name="battery_channel_desc">Warnt, wenn der Batteriestand eines Geräts zur Neige geht</string>
+	<string name="battery_critical_channel">Kritische Batteriewarnungen</string>
+	<string name="battery_critical_text">Laden Sie die Batterien jetzt auf – vollständiges Entladen kann wiederaufladbare Alkalibatterien dauerhaft zerstören</string>
+	<string name="battery_critical_title">%1$s Batterie kritisch (%2$d%%)</string>
 	<string name="battery_notif_test_text">So sieht eine Benachrichtigung über niedrigen Batteriestand aus</string>
 	<string name="battery_notif_text">Der Akku ist fast leer – tippen Sie, um %1$s zu öffnen</string>
 	<string name="battery_notif_text_percent">Batterie bei %1$d%% – tippen Sie, um %2$s zu öffnen</string>
@@ -175,9 +179,12 @@
 	<string name="home_add_panel_to">Panel zu %1$s hinzufügen</string>
 	<string name="home_add_tile_to">Kachel zu %1$s hinzufügen</string>
 	<string name="home_another_group">eine andere Gruppe</string>
+	<string name="home_battery_type_alkaline">Wiederaufladbare Alkalibatterien</string>
+	<string name="home_battery_type_alkaline_detail" formatted="false">Nach vollständiger Entladung lassen sie sich möglicherweise nie wieder laden. Warnt bei 20 % oder weniger, sendet dann bei 10 % oder weniger eine kritische Warnung und zeigt ein Pop–up an</string>
 	<string name="home_battery_type_cluster">Batterietyp für %1$s</string>
 	<string name="home_battery_type_nimh">Wiederaufladbare NiMH–Akkus</string>
 	<string name="home_battery_type_nimh_detail" formatted="false">NiMH–Akkus haben eine niedrigere Spannung als Alkali– oder Lithiumbatterien, daher melden Sensoren sie selbst geladen als fast leer. Warnt erst bei 5 % oder weniger statt bei 20 %</string>
+	<string name="home_battery_type_standard">Standardbatterien</string>
 	<string name="home_battery_type_title">Batterietyp für ‘%1$s’</string>
 	<string name="home_change_topic_broad_warning">Die Panels dieses Clusters haben nicht alle ein sauberes Gerätethema gemeinsam, sondern nur diesen bloßen Namensraum – wahrscheinlich eher ein paar nicht übereinstimmende Panels als ein echtes Gerät. Durch das Verschieben wird nur der gemeinsam genutzte Teil ersetzt, sodass er möglicherweise nicht wie erwartet angewendet wird. Es lohnt sich, zunächst die Panels dieses Clusters einzeln zu prüfen</string>
 	<string name="home_change_topic_cluster">Thema für %1$s ändern</string>
@@ -346,7 +353,7 @@
 	<string name="protocol_ws">WS – Web–Sockets</string>
 	<string name="protocol_wss">WSS – Web Sockets Secure</string>
 	<string name="retain_warning_dont_show">Nicht mehr anzeigen</string>
-	<string name="retain_warning_text">Zigbee2MQTT speichert diese Sensoren nicht (retain), daher können ihre Temperaturwarnungen bei geschlossener App nicht geprüft werden:\n\n%1$s\n\nAktiviere retain für sie in Zigbee2MQTT oder schalte %2$s in den Einstellungen ein.</string>
+	<string name="retain_warning_text">Zigbee2MQTT speichert diese Sensoren nicht (retain), daher können ihre Temperatur– und Batteriewarnungen bei geschlossener App nicht geprüft werden:\n\n%1$s\n\nAktiviere retain für sie in Zigbee2MQTT oder schalte %2$s in den Einstellungen ein.</string>
 	<string name="retain_warning_title">Retain ist aus</string>
 	<string name="settings_about">Um</string>
 	<string name="settings_about_tagline">%1$s – keine Cloud, kein Konto, keine Bindung</string>
@@ -385,7 +392,7 @@
 		<item quantity="other">%1$d Panels entfernt</item>
 	</plurals>
 	<string name="settings_periodic_checks">Regelmäßige Prüfungen</string>
-	<string name="settings_periodic_checks_detail">Solange %1$s aus ist, Temperaturwarnungen etwa alle 15 Minuten prüfen – erfordert aktiviertes retain in Zigbee2MQTT</string>
+	<string name="settings_periodic_checks_detail">Solange %1$s aus ist, Temperatur– und Batteriewarnungen etwa alle 15 Minuten prüfen – erfordert aktiviertes retain in Zigbee2MQTT</string>
 	<string name="settings_tile_width">Kachel– und Clusterbreite</string>
 	<string name="settings_tile_width_detail">Wie breit Kacheln (und damit Clusterkarten, 3 Kacheln breit) werden können, bis sie den Bildschirm ausfüllen – derzeit %1$ddp</string>
 	<string name="settings_lock_layout">Layout sperren</string>

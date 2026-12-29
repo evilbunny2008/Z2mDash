@@ -3,6 +3,7 @@
 	<string name="add_group_create">สร้าง</string>
 	<string name="add_group_name">ชื่อกลุ่ม</string>
 	<string name="add_group_title">เพิ่มกลุ่ม</string>
+	<string name="alerts_alkaline">การเตือนแบตเตอรี่อัลคาไลน์แบบชาร์จได้</string>
 	<string name="alerts_allow">อนุญาต</string>
 	<string name="alerts_battery">การเตือนแบตเตอรี่ต่ำ</string>
 	<string name="alerts_battery_detail" formatted="false">แจ้งเตือนเมื่ออุปกรณ์ใดรายงานระดับแบตเตอรี่ 20% หรือต่ำกว่า</string>
@@ -11,7 +12,7 @@
 	<string name="alerts_notifications_off_detail">จะแสดงการเตือนไม่ได้จนกว่าจะอนุญาตให้ %1$s ส่งการแจ้งเตือน</string>
 	<string name="alerts_open_settings">การตั้งค่า</string>
 	<string name="alerts_retain_off">เซ็นเซอร์บางตัวไม่ได้ถูกเก็บไว้</string>
-	<string name="alerts_retain_off_detail">Zigbee2MQTT ไม่ได้เก็บ %1$s ไว้ จึงตรวจสอบการแจ้งเตือนอุณหภูมิของเซ็นเซอร์เหล่านี้ไม่ได้ขณะที่แอปปิดอยู่ – เปิด retain ให้เซ็นเซอร์เหล่านี้ใน Zigbee2MQTT</string>
+	<string name="alerts_retain_off_detail">Zigbee2MQTT ไม่ได้เก็บ %1$s ไว้ จึงตรวจสอบการแจ้งเตือนอุณหภูมิและแบตเตอรี่ของเซ็นเซอร์เหล่านี้ไม่ได้ขณะที่แอปปิดอยู่ – เปิด retain ให้เซ็นเซอร์เหล่านี้ใน Zigbee2MQTT</string>
 	<string name="alerts_smoke">การเตือนควัน</string>
 	<string name="alerts_smoke_detail">แจ้งเตือนหากอุปกรณ์ใดรายงานว่าตรวจพบควัน</string>
 	<string name="alerts_smoke_test_detail">ส่งการแจ้งเตือนจริง (พร้อมเสียง หากเปิดไว้ด้านบน) โดยใช้ตรรกะเดียวกับการเตือนควันจริงทุกประการ – เป็นวิธีที่ดีในการยืนยันว่ามันจะดึงความสนใจของคุณได้จริงก่อนที่คุณจะต้องใช้</string>
@@ -54,6 +55,9 @@
 	<string name="backup_wrong_password">รหัสผ่านไม่ถูกต้อง หรือไฟล์เสียหาย</string>
 	<string name="battery_channel">การเตือนแบตเตอรี่ต่ำ</string>
 	<string name="battery_channel_desc">เตือนเมื่อระดับแบตเตอรี่ของอุปกรณ์ลดต่ำลง</string>
+	<string name="battery_critical_channel">การเตือนแบตเตอรี่ขั้นวิกฤต</string>
+	<string name="battery_critical_text">ชาร์จแบตเตอรี่ตอนนี้ – การปล่อยให้หมดเกลี้ยงอาจทำให้แบตเตอรี่อัลคาไลน์แบบชาร์จได้เสียถาวร</string>
+	<string name="battery_critical_title">แบตเตอรี่ของ %1$s ต่ำขั้นวิกฤต (%2$d%%)</string>
 	<string name="battery_notif_test_text">การแจ้งเตือนแบตเตอรี่ต่ำจะมีลักษณะแบบนี้</string>
 	<string name="battery_notif_text">แบตเตอรี่ใกล้หมด – แตะเพื่อเปิด %1$s</string>
 	<string name="battery_notif_text_percent">แบตเตอรี่ %1$d%% – แตะเพื่อเปิด %2$s</string>
@@ -170,9 +174,12 @@
 	<string name="home_add_panel_to">เพิ่มพาเนลไปยัง %1$s</string>
 	<string name="home_add_tile_to">เพิ่มไทล์ไปยัง %1$s</string>
 	<string name="home_another_group">กลุ่มอื่น</string>
+	<string name="home_battery_type_alkaline">แบตเตอรี่อัลคาไลน์แบบชาร์จได้</string>
+	<string name="home_battery_type_alkaline_detail" formatted="false">หากหมดเกลี้ยง อาจชาร์จไม่ได้อีกเลย จะเตือนเมื่อเหลือ 20% หรือต่ำกว่า จากนั้นส่งการเตือนขั้นวิกฤตและแสดงป๊อปอัปเมื่อเหลือ 10% หรือต่ำกว่า</string>
 	<string name="home_battery_type_cluster">ประเภทแบตเตอรี่ของ %1$s</string>
 	<string name="home_battery_type_nimh">แบตเตอรี่ NiMH แบบชาร์จได้</string>
 	<string name="home_battery_type_nimh_detail" formatted="false">NiMH ทำงานที่แรงดันต่ำกว่าอัลคาไลน์หรือลิเธียม เซนเซอร์จึงแสดงว่าเกือบหมดแม้ชาร์จเต็มแล้ว จะเตือนเมื่อเหลือ 5% หรือต่ำกว่าแทน 20%</string>
+	<string name="home_battery_type_standard">แบตเตอรี่ทั่วไป</string>
 	<string name="home_battery_type_title">ประเภทแบตเตอรี่ของ ‘%1$s’</string>
 	<string name="home_change_topic_broad_warning">พาเนลของคลัสเตอร์นี้ไม่ได้ใช้หัวข้ออุปกรณ์เดียวกันที่ชัดเจน มีเพียง namespace นั้นร่วมกัน – น่าจะเป็นพาเนลที่ไม่ตรงกันหลายรายการมากกว่าอุปกรณ์จริงเครื่องเดียว การย้ายจะแทนที่เฉพาะส่วนที่ใช้ร่วมกันนั้น จึงอาจไม่เป็นไปตามที่คุณคาดไว้ ควรตรวจสอบพาเนลของคลัสเตอร์นี้ทีละรายการก่อน</string>
 	<string name="home_change_topic_cluster">เปลี่ยนหัวข้อของ %1$s</string>
@@ -338,7 +345,7 @@
 	<string name="protocol_ws">WS – Web Sockets</string>
 	<string name="protocol_wss">WSS – Web Sockets Secure</string>
 	<string name="retain_warning_dont_show">ไม่ต้องแสดงอีก</string>
-	<string name="retain_warning_text">Zigbee2MQTT ไม่ได้เก็บเซ็นเซอร์เหล่านี้ไว้ จึงตรวจสอบการแจ้งเตือนอุณหภูมิไม่ได้ขณะที่แอปปิดอยู่:\n\n%1$s\n\nเปิด retain ให้เซ็นเซอร์เหล่านี้ใน Zigbee2MQTT หรือเปิด %2$s ในการตั้งค่า</string>
+	<string name="retain_warning_text">Zigbee2MQTT ไม่ได้เก็บเซ็นเซอร์เหล่านี้ไว้ จึงตรวจสอบการแจ้งเตือนอุณหภูมิและแบตเตอรี่ไม่ได้ขณะที่แอปปิดอยู่:\n\n%1$s\n\nเปิด retain ให้เซ็นเซอร์เหล่านี้ใน Zigbee2MQTT หรือเปิด %2$s ในการตั้งค่า</string>
 	<string name="retain_warning_title">Retain ปิดอยู่</string>
 	<string name="settings_about">เกี่ยวกับ</string>
 	<string name="settings_about_tagline">%1$s – ไม่มีคลาวด์ ไม่มีบัญชี ไม่มีการผูกมัด</string>
@@ -372,7 +379,7 @@
 		<item quantity="other">ลบ %1$d พาเนลแล้ว</item>
 	</plurals>
 	<string name="settings_periodic_checks">การตรวจสอบเป็นระยะ</string>
-	<string name="settings_periodic_checks_detail">ขณะที่ %1$s ปิดอยู่ ตรวจสอบการแจ้งเตือนอุณหภูมิประมาณทุก 15 นาที – ต้องเปิด retain ใน Zigbee2MQTT</string>
+	<string name="settings_periodic_checks_detail">ขณะที่ %1$s ปิดอยู่ ตรวจสอบการแจ้งเตือนอุณหภูมิและแบตเตอรี่ประมาณทุก 15 นาที – ต้องเปิด retain ใน Zigbee2MQTT</string>
 	<string name="settings_tile_width">ความกว้างของไทล์และคลัสเตอร์</string>
 	<string name="settings_tile_width_detail">ไทล์ (และการ์ดคลัสเตอร์ที่กว้าง 3 ไทล์) ขยายได้กว้างแค่ไหน จนเต็มหน้าจอ – ปัจจุบัน %1$ddp</string>
 	<string name="settings_lock_layout">ล็อกเลย์เอาต์</string>

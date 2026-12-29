@@ -3,6 +3,7 @@
 	<string name="add_group_create">Sortu</string>
 	<string name="add_group_name">Taldearen izena</string>
 	<string name="add_group_title">Gehitu taldea</string>
+	<string name="alerts_alkaline">Pila alkalino kargagarrien alertak</string>
 	<string name="alerts_allow">Baimendu</string>
 	<string name="alerts_battery">Bateria baxuaren alertak</string>
 	<string name="alerts_battery_detail" formatted="false">Jakinarazi edozein gailuk % 20ko edo txikiagoko bateria maila jakinarazten duenean</string>
@@ -11,7 +12,7 @@
 	<string name="alerts_notifications_off_detail">Alertak ezin dira erakutsi %1$s aplikazioari jakinarazpenak argitaratzeko baimena eman arte</string>
 	<string name="alerts_open_settings">Ezarpenak</string>
 	<string name="alerts_retain_off">Sentsore batzuk ez dira gordetzen</string>
-	<string name="alerts_retain_off_detail">Zigbee2MQTT-k ez ditu %1$s gordetzen, beraz haien tenperatura-alertak ezin dira egiaztatu aplikazioa itxita dagoen bitartean – aktibatu retain haientzat Zigbee2MQTT-n</string>
+	<string name="alerts_retain_off_detail">Zigbee2MQTT-k ez ditu %1$s gordetzen, beraz haien tenperatura– eta bateria–alertak ezin dira egiaztatu aplikazioa itxita dagoen bitartean – aktibatu retain haientzat Zigbee2MQTT-n</string>
 	<string name="alerts_smoke">Ke alertak</string>
 	<string name="alerts_smoke_detail">Jakinarazi edozein gailuk kea detektatzen badu</string>
 	<string name="alerts_smoke_test_detail">Benetako jakinarazpen bat bidaltzen du (soinuarekin, goian gaituta badago) benetako ke alerta baten logika berbera erabiliz – behar baino lehen zure arreta benetan erakarriko duela egiaztatzeko modu ona</string>
@@ -54,6 +55,9 @@
 	<string name="backup_wrong_password">Pasahitz okerra, edo fitxategia hondatuta dago</string>
 	<string name="battery_channel">Bateria baxuaren alertak</string>
 	<string name="battery_channel_desc">Gailu baten bateria irakurketa baxua denean ohartarazten du</string>
+	<string name="battery_critical_channel">Bateriaren alerta kritikoak</string>
+	<string name="battery_critical_text">Kargatu pilak orain – erabat agortzeak betiko honda ditzake pila alkalino kargagarriak</string>
+	<string name="battery_critical_title">%1$s: bateria maila kritikoan (%% %2$d)</string>
 	<string name="battery_notif_test_text">Horrela ikusten da bateria baxuaren jakinarazpen bat</string>
 	<string name="battery_notif_text">Bateria agortzen ari da – sakatu %1$s irekitzeko</string>
 	<string name="battery_notif_text_percent">Bateria %% %1$d – sakatu %2$s irekitzeko</string>
@@ -175,9 +179,12 @@
 	<string name="home_add_panel_to">Gehitu panela hona: %1$s</string>
 	<string name="home_add_tile_to">Gehitu lauza hona: %1$s</string>
 	<string name="home_another_group">beste talde bat</string>
+	<string name="home_battery_type_alkaline">Pila alkalino kargagarriak</string>
+	<string name="home_battery_type_alkaline_detail" formatted="false">Erabat agortuz gero, baliteke inoiz gehiago ez kargatzea. % 20 edo gutxiagorekin abisatzen du, eta % 10 edo gutxiagorekin alerta kritikoa bidali eta leiho gainerakorra erakusten du</string>
 	<string name="home_battery_type_cluster">%1$s–(r)en bateria mota</string>
 	<string name="home_battery_type_nimh">NiMH bateria kargagarriak</string>
 	<string name="home_battery_type_nimh_detail" formatted="false">NiMH bateriek alkalinoek edo litiozkoek baino tentsio txikiagoa dute, beraz sentsoreek ia hutsik daudela erakusten dute kargatuta egonda ere. % 5 edo gutxiagorekin abisatzen du, % 20 beharrean</string>
+	<string name="home_battery_type_standard">Pila estandarrak</string>
 	<string name="home_battery_type_title">‘%1$s’–(r)en bateria mota</string>
 	<string name="home_change_topic_broad_warning">Kluster honetako panelek ez dute gailu gai garbi bakar bat partekatzen, izen–espazio soil hori bakarrik – seguruenik bat ez datozen panel batzuk dira, ez benetako gailu bakar bat. Mugitzeak zati komun hori bakarrik ordezten du, beraz agian ez da espero duzun moduan aplikatuko. Merezi du lehenik kluster honetako panelak banan–banan egiaztatzea</string>
 	<string name="home_change_topic_cluster">Aldatu %1$s(r)en gaia</string>
@@ -346,7 +353,7 @@
 	<string name="protocol_ws">WS – Web Sockets</string>
 	<string name="protocol_wss">WSS – Web Sockets Secure</string>
 	<string name="retain_warning_dont_show">Ez erakutsi berriro</string>
-	<string name="retain_warning_text">Zigbee2MQTT-k ez ditu sentsore hauek gordetzen, beraz haien tenperatura-alertak ezin dira egiaztatu aplikazioa itxita dagoen bitartean:\n\n%1$s\n\nAktibatu retain haientzat Zigbee2MQTT-n, edo aktibatu %2$s Ezarpenetan.</string>
+	<string name="retain_warning_text">Zigbee2MQTT-k ez ditu sentsore hauek gordetzen, beraz haien tenperatura– eta bateria–alertak ezin dira egiaztatu aplikazioa itxita dagoen bitartean:\n\n%1$s\n\nAktibatu retain haientzat Zigbee2MQTT-n, edo aktibatu %2$s Ezarpenetan.</string>
 	<string name="retain_warning_title">Retain desaktibatuta dago</string>
 	<string name="settings_about">Honi buruz</string>
 	<string name="settings_about_tagline">%1$s – hodeirik ez, konturik ez, lotura derrigorrezkorik ez</string>
@@ -385,7 +392,7 @@
 		<item quantity="other">%1$d panel kendu dira</item>
 	</plurals>
 	<string name="settings_periodic_checks">Aldizkako egiaztapenak</string>
-	<string name="settings_periodic_checks_detail">%1$s desaktibatuta dagoen bitartean, egiaztatu tenperatura-alertak gutxi gorabehera 15 minuturo – retain aktibatuta behar da Zigbee2MQTT-n</string>
+	<string name="settings_periodic_checks_detail">%1$s desaktibatuta dagoen bitartean, egiaztatu tenperatura– eta bateria–alertak gutxi gorabehera 15 minuturo – retain aktibatuta behar da Zigbee2MQTT-n</string>
 	<string name="settings_tile_width">Lauzen eta klusterren zabalera</string>
 	<string name="settings_tile_width_detail">Zenbat hazi daitezkeen lauzak (eta, beraz, kluster txartelak, 3 lauzako zabalerakoak), pantaila osoa bete arte – une honetan %1$ddp</string>
 	<string name="settings_lock_layout">Blokeatu diseinua</string>

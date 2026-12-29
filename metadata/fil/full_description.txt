@@ -6,7 +6,7 @@ Dashboard
 • Ipinapakita ng mga switch ang totoong estado ng device, hindi lang ang huling command na ipinadala.
 • Ipinapakita ang mga presence at occupancy sensor bilang "May natukoy" o "Walang tao".
 • I-drag at i-drop para ayusin muli ang mga grupo, cluster at tile, na may undo. Pinipigilan ng "I-lock ang Layout" (naka-on bilang default) ang mga hindi sinasadyang paglipat.
-• Nilalagyan ng outline ang cluster kapag ang device ay hindi nag-ulat nang mahigit isang oras (pula), mahina ang baterya (asul) o mahina ang Zigbee signal (dilaw). Ang mga cluster na gumagamit ng rechargeable na NiMH na baterya ay itinuturing lang na mahina sa 5%.
+• Nilalagyan ng outline ang cluster kapag ang device ay hindi nag-ulat nang mahigit isang oras (pula), mahina ang baterya (asul) o mahina ang Zigbee signal (dilaw). Ang mga cluster na gumagamit ng rechargeable na NiMH na baterya ay itinuturing lang na mahina sa 5%. May kritikal na alerto rin sa 10% ang mga rechargeable na alkaline, dahil maaari silang masira kapag tuluyang naubos.
 • Ang filter menu ay nagpapakita lang ng mga device na mahina ang baterya o signal, o mga moisture sensor na mas mababa o mas mataas sa kanilang ideal range.
 • Gumagana sa mga phone at Android TV.
 

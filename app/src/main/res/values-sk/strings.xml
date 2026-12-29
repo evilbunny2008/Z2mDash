@@ -3,6 +3,7 @@
 	<string name="add_group_create">Vytvoriť</string>
 	<string name="add_group_name">Názov skupiny</string>
 	<string name="add_group_title">Pridať skupinu</string>
+	<string name="alerts_alkaline">Upozornenia na nabíjacie alkalické batérie</string>
 	<string name="alerts_allow">Povoliť</string>
 	<string name="alerts_battery">Upozornenia na slabú batériu</string>
 	<string name="alerts_battery_detail" formatted="false">Upozorniť, keď ktorékoľvek zariadenie nahlási stav batérie 20% alebo menej</string>
@@ -11,7 +12,7 @@
 	<string name="alerts_notifications_off_detail">Upozornenia sa nedajú zobraziť, kým aplikácia %1$s nebude mať povolené posielať upozornenia</string>
 	<string name="alerts_open_settings">Nastavenia</string>
 	<string name="alerts_retain_off">Niektoré snímače sa neuchovávajú</string>
-	<string name="alerts_retain_off_detail">Zigbee2MQTT neuchováva %1$s, takže ich teplotné upozornenia nemožno kontrolovať, keď je aplikácia zatvorená – zapnite pre ne retain v Zigbee2MQTT</string>
+	<string name="alerts_retain_off_detail">Zigbee2MQTT neuchováva %1$s, takže ich upozornenia na teplotu a batériu nemožno kontrolovať, keď je aplikácia zatvorená – zapnite pre ne retain v Zigbee2MQTT</string>
 	<string name="alerts_smoke">Upozornenia na dym</string>
 	<string name="alerts_smoke_detail">Upozorniť, ak ktorékoľvek zariadenie zistí dym</string>
 	<string name="alerts_smoke_test_detail">Odošle skutočné upozornenie (so zvukom, ak je vyššie zapnutý) s presne rovnakou logikou ako skutočný poplach dymu – dobrý spôsob, ako si overiť, že vás naozaj upozorní skôr, než to budete potrebovať</string>
@@ -54,6 +55,9 @@
 	<string name="backup_wrong_password">Nesprávne heslo alebo je súbor poškodený</string>
 	<string name="battery_channel">Upozornenia na slabú batériu</string>
 	<string name="battery_channel_desc">Upozorní, keď stav batérie zariadenia klesne nízko</string>
+	<string name="battery_critical_channel">Kritické upozornenia na batériu</string>
+	<string name="battery_critical_text">Nabite batérie hneď – úplné vybitie môže nabíjacie alkalické batérie natrvalo zničiť</string>
+	<string name="battery_critical_title">%1$s: kriticky slabá batéria (%2$d%%)</string>
 	<string name="battery_notif_test_text">Takto vyzerá upozornenie na slabú batériu</string>
 	<string name="battery_notif_text">Batéria je takmer vybitá – klepnutím otvoríte %1$s</string>
 	<string name="battery_notif_text_percent">Batéria na %1$d%% – klepnutím otvoríte %2$s</string>
@@ -185,9 +189,12 @@
 	<string name="home_add_panel_to">Pridať panel do %1$s</string>
 	<string name="home_add_tile_to">Pridať dlaždicu do %1$s</string>
 	<string name="home_another_group">inej skupiny</string>
+	<string name="home_battery_type_alkaline">Nabíjacie alkalické batérie</string>
+	<string name="home_battery_type_alkaline_detail" formatted="false">Po úplnom vybití sa už nemusia nikdy nabiť. Upozorní pri 20% alebo menej, potom pri 10% alebo menej odošle kritické upozornenie a zobrazí vyskakovacie okno</string>
 	<string name="home_battery_type_cluster">Typ batérie pre %1$s</string>
 	<string name="home_battery_type_nimh">Nabíjacie batérie NiMH</string>
 	<string name="home_battery_type_nimh_detail" formatted="false">NiMH pracujú s nižším napätím ako alkalické alebo lítiové, takže ich senzory hlásia ako takmer vybité aj po nabití. Upozorní až pri 5% alebo menej namiesto 20%</string>
+	<string name="home_battery_type_standard">Štandardné batérie</string>
 	<string name="home_battery_type_title">Typ batérie pre ‘%1$s’</string>
 	<string name="home_change_topic_broad_warning">Panely tohto klastra nemajú všetky jednu spoločnú čistú tému zariadenia, iba ten holý menný priestor – pravdepodobne ide o niekoľko nezhodných panelov, a nie o jedno skutočné zariadenie. Presunutie nahradí iba túto spoločnú časť, takže sa nemusí uplatniť tak, ako očakávate. Oplatí sa najprv skontrolovať panely tohto klastra jednotlivo</string>
 	<string name="home_change_topic_cluster">Zmeniť tému pre %1$s</string>
@@ -362,7 +369,7 @@
 	<string name="protocol_ws">WS – Web Sockets</string>
 	<string name="protocol_wss">WSS – Web Sockets Secure</string>
 	<string name="retain_warning_dont_show">Znova nezobrazovať</string>
-	<string name="retain_warning_text">Zigbee2MQTT neuchováva tieto snímače, takže ich teplotné upozornenia nemožno kontrolovať, keď je aplikácia zatvorená:\n\n%1$s\n\nZapnite pre ne retain v Zigbee2MQTT alebo zapnite „%2$s“ v Nastaveniach.</string>
+	<string name="retain_warning_text">Zigbee2MQTT neuchováva tieto snímače, takže ich upozornenia na teplotu a batériu nemožno kontrolovať, keď je aplikácia zatvorená:\n\n%1$s\n\nZapnite pre ne retain v Zigbee2MQTT alebo zapnite „%2$s“ v Nastaveniach.</string>
 	<string name="retain_warning_title">Retain je vypnutý</string>
 	<string name="settings_about">O aplikácii</string>
 	<string name="settings_about_tagline">%1$s – žiadny cloud, žiadny účet, žiadne uzamknutie</string>
@@ -411,7 +418,7 @@
 		<item quantity="other">Odstránených %1$d panelov</item>
 	</plurals>
 	<string name="settings_periodic_checks">Pravidelné kontroly</string>
-	<string name="settings_periodic_checks_detail">Keď je „%1$s“ vypnuté, kontrolovať teplotné upozornenia približne každých 15 minút – vyžaduje zapnutý retain v Zigbee2MQTT</string>
+	<string name="settings_periodic_checks_detail">Keď je „%1$s“ vypnuté, kontrolovať upozornenia na teplotu a batériu približne každých 15 minút – vyžaduje zapnutý retain v Zigbee2MQTT</string>
 	<string name="settings_tile_width">Šírka dlaždíc a klastrov</string>
 	<string name="settings_tile_width_detail">Ako široké môžu dlaždice (a teda karty klastrov, široké 3 dlaždice) narásť, až po vyplnenie obrazovky – momentálne %1$ddp</string>
 	<string name="settings_lock_layout">Uzamknúť rozloženie</string>

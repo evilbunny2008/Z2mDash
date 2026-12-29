@@ -116,7 +116,7 @@ class TemperatureAlertManager(
         // showing, rather than leaving a "too warm" notification up for a limit that's gone.
         val activePanels = panels.filter { config.temperatureAlertLimits[it.id] != null }
         val activeIds = activePanels.map { it.id }.toSet()
-        connectionManager.watchRetain(activePanels.map { "${it.brokerId}|${it.topic}" }.toSet())
+        connectionManager.watchRetain("temperature", activePanels.map { "${it.brokerId}|${it.topic}" }.toSet())
         (lastLimits.keys - activeIds).forEach { panelId ->
             lastLimits.remove(panelId)
             panelsAboveHigh.remove(panelId)
@@ -268,20 +268,5 @@ class TemperatureAlertManager(
          */
         fun isTemperatureAlertPanel(panel: Panel.Sensor): Boolean =
             panel.icon == TileIcon.TEMPERATURE && !panel.editable && panel.topic.isNotBlank()
-
-        /**
-         * Temperature tiles with limits set whose sensor isn't retained on its broker (see
-         * MqttConnectionManager.watchRetain), so their alerts can't be checked while the app is
-         * closed unless Background Work keeps a live connection. Empty while it does.
-         */
-        fun unretainedAlertPanels(config: AppConfig, unretainedKeys: Set<String>): List<Panel.Sensor> {
-            if (config.backgroundWorkEnabled || !config.temperatureAlertsEnabled) return emptyList()
-            return config.groups.asSequence()
-                .flatMap { it.panels }
-                .filterIsInstance<Panel.Sensor>()
-                .filter { isTemperatureAlertPanel(it) && config.temperatureAlertLimits[it.id] != null }
-                .filter { "${it.brokerId}|${it.topic}" in unretainedKeys }
-                .toList()
-        }
     }
 }

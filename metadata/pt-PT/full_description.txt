@@ -6,7 +6,7 @@ Painel
 • Os interruptores mostram o estado real do dispositivo, não apenas o último comando enviado.
 • Os sensores de presença e ocupação aparecem como "Detetado" ou "Livre".
 • Arraste e largue para reordenar grupos, clusters e mosaicos, com a opção de anular. "Bloquear disposição" (ativado por predefinição) evita movimentos acidentais.
-• Os clusters ficam contornados quando um dispositivo não comunica há mais de uma hora (vermelho), tem a bateria fraca (azul) ou um sinal Zigbee fraco (amarelo). Os clusters com pilhas recarregáveis NiMH só contam como fracos aos 5%.
+• Os clusters ficam contornados quando um dispositivo não comunica há mais de uma hora (vermelho), tem a bateria fraca (azul) ou um sinal Zigbee fraco (amarelo). Os clusters com pilhas recarregáveis NiMH só contam como fracos aos 5%. As pilhas alcalinas recarregáveis têm também um alerta crítico aos 10%, pois descarregá-las totalmente pode estragá-las.
 • Um menu de filtros mostra apenas os dispositivos com bateria fraca ou sinal fraco, ou os sensores de humidade abaixo ou acima do intervalo ideal.
 • Funciona em telemóveis e Android TV.
 

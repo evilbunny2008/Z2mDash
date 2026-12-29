@@ -6,7 +6,7 @@ Panel
 • Przełączniki pokazują rzeczywisty stan urządzenia, a nie tylko ostatnio wysłane polecenie.
 • Czujniki obecności i zajętości pokazują "Wykryto" lub "Brak obecności".
 • Przeciągaj i upuszczaj, aby zmieniać kolejność grup, klastrów i kafelków, z możliwością cofnięcia. "Zablokuj układ" (domyślnie włączone) zapobiega przypadkowym przesunięciom.
-• Klaster otrzymuje obramowanie, gdy urządzenie nie zgłaszało się od ponad godziny (czerwone), ma słabą baterię (niebieskie) lub słaby sygnał Zigbee (żółte). Klastry z akumulatorami NiMH uznawane są za rozładowane dopiero przy 5%.
+• Klaster otrzymuje obramowanie, gdy urządzenie nie zgłaszało się od ponad godziny (czerwone), ma słabą baterię (niebieskie) lub słaby sygnał Zigbee (żółte). Klastry z akumulatorami NiMH uznawane są za rozładowane dopiero przy 5%. Akumulatory alkaliczne mają też alert krytyczny przy 10%, ponieważ całkowite rozładowanie może je zniszczyć.
 • Menu filtrów pokazuje tylko urządzenia ze słabą baterią lub słabym sygnałem albo czujniki wilgotności poniżej lub powyżej ich zakresu idealnego.
 • Działa na telefonach i Android TV.
 

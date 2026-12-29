@@ -158,10 +158,12 @@ data class PanelCluster(
  * What a cluster's device runs on, deciding where LowBatteryAlertManager.isLowBattery draws the
  * line. Zigbee firmware maps battery voltage to a percentage assuming alkaline cells; NiMH sits
  * flat around 1.2V for most of its life, which that mapping reads as ~20% even when nearly full,
- * then falls off sharply right at the end - so it only gets flagged much lower down.
+ * then falls off sharply right at the end - so it only gets flagged much lower down. Rechargeable
+ * alkaline cells do match that mapping, but can be ruined for good by running flat, so they get a
+ * second, critical warning on top of the standard low one.
  */
 @Serializable
-enum class BatteryType { STANDARD, NIMH }
+enum class BatteryType { STANDARD, NIMH, RECHARGEABLE_ALKALINE }
 
 /**
  * A temperature sensor's own alert limits (see TemperatureAlertManager), in the sensor's own
@@ -322,9 +324,10 @@ data class AppConfig(
     // regardless of background running, so a persistent foreground connection is opt-in, not
     // required for correct data.
     val backgroundWorkEnabled: Boolean = false,
-    // While backgroundWorkEnabled is off, checks temperature limits roughly every 15 minutes
-    // against each sensor's retained reading (see TemperatureCheckWorker). On by default, since
-    // it's only ever scheduled while a tile actually has limits set.
+    // While backgroundWorkEnabled is off, checks temperature limits and batteries roughly every
+    // 15 minutes against each sensor's retained reading (see TemperatureCheckWorker). On by
+    // default, since it's only ever scheduled while a tile actually has limits set or a cluster is
+    // set to rechargeable alkaline.
     val periodicChecksEnabled: Boolean = true,
     val autoConfiguredDevices: List<AutoConfiguredDevice> = emptyList(),
     val pendingAutoConfigDevices: List<PendingAutoConfigDevice> = emptyList(),
@@ -348,6 +351,11 @@ data class AppConfig(
     // LowBatteryAlertManager) - same "watches every payload, unscoped to a configured panel"
     // approach as smokeAlertsEnabled. On by default.
     val lowBatteryAlertsEnabled: Boolean = true,
+    // Every battery alert for clusters set to rechargeable alkaline (see BatteryType) - the usual
+    // low warning, then the critical notification and in-app popup. Takes the place of
+    // lowBatteryAlertsEnabled for those clusters, which covers all the others. On by default; does
+    // nothing until a cluster is set to that type.
+    val alkalineBatteryAlertsEnabled: Boolean = true,
     // Notifies when a temperature sensor rises to its own high limit or drops to its own low
     // limit (see TemperatureAlertManager) - e.g. a sensor sitting in a window, so it can be shut
     // before the room heats up, or overnight once it gets too cold. On by default; does nothing

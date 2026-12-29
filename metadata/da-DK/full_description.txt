@@ -6,7 +6,7 @@ Dashboard
 • Kontakter viser enhedens faktiske tilstand, ikke kun den sidst sendte kommando.
 • Tilstedeværelses- og belægningssensorer vises som "Registreret" eller "Fri".
 • Træk og slip for at ændre rækkefølgen af grupper, klynger og felter, med fortryd. "Lås layout" (slået til som standard) forhindrer utilsigtede flytninger.
-• Klynger får en kant, når en enhed ikke har rapporteret i over en time (rød), har lavt batteri (blå) eller har et svagt Zigbee-signal (gul). Klynger på genopladelige NiMH-batterier tæller først som lave ved 5 %.
+• Klynger får en kant, når en enhed ikke har rapporteret i over en time (rød), har lavt batteri (blå) eller har et svagt Zigbee-signal (gul). Klynger på genopladelige NiMH-batterier tæller først som lave ved 5 %. Genopladelige alkaliske batterier får også en kritisk advarsel ved 10 %, da fuld afladning kan ødelægge dem.
 • En filtermenu viser kun enheder med lavt batteri eller svagt signal eller fugtsensorer under eller over deres ideelle interval.
 • Virker på telefoner og Android TV.
 

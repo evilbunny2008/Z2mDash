@@ -3,6 +3,7 @@
 	<string name="add_group_create">Yarat</string>
 	<string name="add_group_name">Qrupun adı</string>
 	<string name="add_group_title">Qrup əlavə et</string>
+	<string name="alerts_alkaline">Təkrar doldurulan qələvi batareya xəbərdarlıqları</string>
 	<string name="alerts_allow">İcazə ver</string>
 	<string name="alerts_battery">Aşağı batareya xəbərdarlıqları</string>
 	<string name="alerts_battery_detail" formatted="false">Hər hansı cihaz batareya səviyyəsinin 20% və ya daha az olduğunu bildirdikdə xəbər ver</string>
@@ -11,7 +12,7 @@
 	<string name="alerts_notifications_off_detail">%1$s tətbiqinə bildiriş göndərməyə icazə verilməyənə qədər xəbərdarlıqlar göstərilə bilməz</string>
 	<string name="alerts_open_settings">Ayarlar</string>
 	<string name="alerts_retain_off">Bəzi sensorlar saxlanılmır</string>
-	<string name="alerts_retain_off_detail">Zigbee2MQTT %1$s saxlamır, ona görə də tətbiq bağlı olanda onların temperatur xəbərdarlıqları yoxlanıla bilməz – Zigbee2MQTT-də onlar üçün retain-i aktiv edin</string>
+	<string name="alerts_retain_off_detail">Zigbee2MQTT %1$s saxlamır, ona görə də tətbiq bağlı olanda onların temperatur və batareya xəbərdarlıqları yoxlanıla bilməz – Zigbee2MQTT-də onlar üçün retain-i aktiv edin</string>
 	<string name="alerts_smoke">Tüstü xəbərdarlıqları</string>
 	<string name="alerts_smoke_detail">Hər hansı cihaz tüstü aşkar etsə, xəbər ver</string>
 	<string name="alerts_smoke_test_detail">Həqiqi tüstü xəbərdarlığı ilə eyni məntiqdən istifadə edərək real bildiriş göndərir (yuxarıda aktivdirsə, səslə) – ehtiyac yaranmazdan əvvəl onun diqqətinizi həqiqətən cəlb edəcəyini yoxlamağın yaxşı yolu</string>
@@ -54,6 +55,9 @@
 	<string name="backup_wrong_password">Parol yanlışdır və ya fayl zədələnib</string>
 	<string name="battery_channel">Aşağı batareya xəbərdarlıqları</string>
 	<string name="battery_channel_desc">Cihazın batareya göstəricisi aşağı düşdükdə xəbərdarlıq edir</string>
+	<string name="battery_critical_channel">Kritik batareya xəbərdarlıqları</string>
+	<string name="battery_critical_text">Batareyaları indi doldurun – tam boşalma təkrar doldurulan qələvi batareyaları həmişəlik korlaya bilər</string>
+	<string name="battery_critical_title">%1$s: batareya kritik səviyyədədir (%2$d%%)</string>
 	<string name="battery_notif_test_text">Aşağı batareya bildirişi belə görünür</string>
 	<string name="battery_notif_text">Batareya bitir – %1$s açmaq üçün toxunun</string>
 	<string name="battery_notif_text_percent">Batareya %1$d%% – %2$s açmaq üçün toxunun</string>
@@ -175,9 +179,12 @@
 	<string name="home_add_panel_to">%1$s qrupuna panel əlavə et</string>
 	<string name="home_add_tile_to">%1$s qrupuna plitka əlavə et</string>
 	<string name="home_another_group">başqa qrup</string>
+	<string name="home_battery_type_alkaline">Təkrar doldurulan qələvi batareyalar</string>
+	<string name="home_battery_type_alkaline_detail" formatted="false">Tam boşalsalar, bir daha dolmaya bilərlər. 20% və ya az olanda xəbərdar edir, 10% və ya az olanda isə kritik xəbərdarlıq göndərir və açılan pəncərə göstərir</string>
 	<string name="home_battery_type_cluster">%1$s üçün batareya növü</string>
 	<string name="home_battery_type_nimh">Təkrar doldurulan NiMH batareyalar</string>
 	<string name="home_battery_type_nimh_detail" formatted="false">NiMH qələvi və ya litiumdan aşağı gərginlikdə işləyir, ona görə sensorlar onu dolu olanda belə demək olar boş göstərir. 20% əvəzinə 5% və ya az olanda xəbərdar edir</string>
+	<string name="home_battery_type_standard">Standart batareyalar</string>
 	<string name="home_battery_type_title">‘%1$s’ üçün batareya növü</string>
 	<string name="home_change_topic_broad_warning">Bu klasterin panellərinin hamısı bir təmiz cihaz mövzusunu paylaşmır, yalnız həmin çılpaq ad sahəsi ortaqdır – bu, bir real cihaz deyil, bir neçə uyğun gəlməyən panel ola bilər. Köçürmə yalnız həmin ortaq hissəni əvəz edir, buna görə də gözlədiyiniz kimi tətbiq olunmaya bilər. Əvvəlcə bu klasterin panellərini bir–bir yoxlamağa dəyər</string>
 	<string name="home_change_topic_cluster">%1$s mövzusunu dəyiş</string>
@@ -346,7 +353,7 @@
 	<string name="protocol_ws">WS – Web Sockets</string>
 	<string name="protocol_wss">WSS – Web Sockets Secure</string>
 	<string name="retain_warning_dont_show">Bir daha göstərmə</string>
-	<string name="retain_warning_text">Zigbee2MQTT bu sensorları saxlamır, ona görə də tətbiq bağlı olanda onların temperatur xəbərdarlıqları yoxlanıla bilməz:\n\n%1$s\n\nZigbee2MQTT-də onlar üçün retain-i aktiv edin və ya Ayarlarda %2$s funksiyasını aktiv edin.</string>
+	<string name="retain_warning_text">Zigbee2MQTT bu sensorları saxlamır, ona görə də tətbiq bağlı olanda onların temperatur və batareya xəbərdarlıqları yoxlanıla bilməz:\n\n%1$s\n\nZigbee2MQTT-də onlar üçün retain-i aktiv edin və ya Ayarlarda %2$s funksiyasını aktiv edin.</string>
 	<string name="retain_warning_title">Retain söndürülüb</string>
 	<string name="settings_about">Haqqında</string>
 	<string name="settings_about_tagline">%1$s – buludsuz, hesabsız, asılılıqsız</string>
@@ -385,7 +392,7 @@
 		<item quantity="other">%1$d panel silindi</item>
 	</plurals>
 	<string name="settings_periodic_checks">Dövri Yoxlamalar</string>
-	<string name="settings_periodic_checks_detail">%1$s söndürülü olduqda, temperatur xəbərdarlıqlarını təxminən hər 15 dəqiqədən bir yoxla – Zigbee2MQTT-də retain aktiv olmalıdır</string>
+	<string name="settings_periodic_checks_detail">%1$s söndürülü olduqda, temperatur və batareya xəbərdarlıqlarını təxminən hər 15 dəqiqədən bir yoxla – Zigbee2MQTT-də retain aktiv olmalıdır</string>
 	<string name="settings_tile_width">Plitka və klaster eni</string>
 	<string name="settings_tile_width_detail">Plitkaların (və beləliklə 3 plitka enində olan klaster kartlarının) ekranı doldurana qədər nə qədər genişlənə biləcəyi – hazırda %1$ddp</string>
 	<string name="settings_lock_layout">Düzeni kilidlə</string>

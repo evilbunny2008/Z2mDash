@@ -3,6 +3,7 @@
 	<string name="add_group_create">Tạo nên</string>
 	<string name="add_group_name">Tên nhóm</string>
 	<string name="add_group_title">Thêm nhóm</string>
+	<string name="alerts_alkaline">Cảnh báo pin kiềm sạc lại được</string>
 	<string name="alerts_allow">Cho phép</string>
 	<string name="alerts_battery">Cảnh báo pin yếu</string>
 	<string name="alerts_battery_detail">Thông báo khi có thiết bị báo mức pin từ 20% trở xuống</string>
@@ -11,7 +12,7 @@
 	<string name="alerts_notifications_off_detail">Không thể hiển thị cảnh báo cho đến khi %1$s được phép đăng thông báo</string>
 	<string name="alerts_open_settings">Cài đặt</string>
 	<string name="alerts_retain_off">Một số cảm biến không được giữ lại</string>
-	<string name="alerts_retain_off_detail">Zigbee2MQTT không giữ lại %1$s, nên không thể kiểm tra cảnh báo nhiệt độ của chúng khi ứng dụng đóng – hãy bật retain cho chúng trong Zigbee2MQTT</string>
+	<string name="alerts_retain_off_detail">Zigbee2MQTT không giữ lại %1$s, nên không thể kiểm tra cảnh báo nhiệt độ và pin của chúng khi ứng dụng đóng – hãy bật retain cho chúng trong Zigbee2MQTT</string>
 	<string name="alerts_smoke">Cảnh báo khói</string>
 	<string name="alerts_smoke_detail">Thông báo nếu có thiết bị báo cáo phát hiện khói</string>
 	<string name="alerts_smoke_test_detail">Kích hoạt thông báo thực (có âm thanh, nếu được bật ở trên) bằng cách sử dụng logic chính xác giống như cảnh báo khói thực sự – một cách hay để xác nhận rằng thông báo đó sẽ thực sự thu hút sự chú ý của bạn trước khi bạn cần</string>
@@ -54,6 +55,9 @@
 	<string name="backup_wrong_password">Sai mật khẩu hoặc file bị hỏng</string>
 	<string name="battery_channel">Cảnh báo pin yếu</string>
 	<string name="battery_channel_desc">Cảnh báo khi mức pin của thiết bị xuống thấp</string>
+	<string name="battery_critical_channel">Cảnh báo pin nghiêm trọng</string>
+	<string name="battery_critical_text">Hãy sạc pin ngay – để cạn hoàn toàn có thể làm hỏng vĩnh viễn pin kiềm sạc lại được</string>
+	<string name="battery_critical_title">Pin %1$s ở mức nguy cấp (%2$d%%)</string>
 	<string name="battery_notif_test_text">Thông báo pin yếu trông như thế này</string>
 	<string name="battery_notif_text">Pin sắp hết – nhấn để mở %1$s</string>
 	<string name="battery_notif_text_percent">Pin ở mức %1$d%% – nhấn để mở %2$s</string>
@@ -170,9 +174,12 @@
 	<string name="home_add_panel_to">Thêm bảng điều khiển vào %1$s</string>
 	<string name="home_add_tile_to">Thêm ô vào %1$s</string>
 	<string name="home_another_group">một nhóm khác</string>
+	<string name="home_battery_type_alkaline">Pin kiềm sạc lại được</string>
+	<string name="home_battery_type_alkaline_detail" formatted="false">Nếu cạn hoàn toàn, pin có thể không bao giờ sạc lại được nữa. Cảnh báo ở mức 20% hoặc thấp hơn, sau đó gửi cảnh báo nghiêm trọng và hiện cửa sổ bật lên ở mức 10% hoặc thấp hơn</string>
 	<string name="home_battery_type_cluster">Loại pin cho %1$s</string>
 	<string name="home_battery_type_nimh">Pin sạc NiMH</string>
 	<string name="home_battery_type_nimh_detail" formatted="false">Pin NiMH chạy ở điện áp thấp hơn pin kiềm hoặc lithium, nên cảm biến hiển thị gần cạn ngay cả khi đã sạc đầy. Chỉ cảnh báo ở mức 5% hoặc thấp hơn thay vì 20%</string>
+	<string name="home_battery_type_standard">Pin thông thường</string>
 	<string name="home_battery_type_title">Loại pin cho ‘%1$s’</string>
 	<string name="home_change_topic_broad_warning">Không phải tất cả các bảng của cụm này đều chia sẻ một chủ đề về thiết bị rõ ràng, chỉ có không gian tên trống đó – có thể là một vài bảng không khớp chứ không phải một thiết bị thực. Việc di chuyển nó chỉ thay thế phần được chia sẻ đó, vì vậy nó có thể không áp dụng theo cách bạn mong đợi. Trước tiên, đáng để kiểm tra từng bảng của cụm này</string>
 	<string name="home_change_topic_cluster">Thay đổi chủ đề cho %1$s</string>
@@ -338,7 +345,7 @@
 	<string name="protocol_ws">WS – Ổ cắm web</string>
 	<string name="protocol_wss">WSS – Ổ cắm web an toàn</string>
 	<string name="retain_warning_dont_show">Không hiển thị lại</string>
-	<string name="retain_warning_text">Zigbee2MQTT không giữ lại các cảm biến này, nên không thể kiểm tra cảnh báo nhiệt độ của chúng khi ứng dụng đóng:\n\n%1$s\n\nHãy bật retain cho chúng trong Zigbee2MQTT, hoặc bật %2$s trong Cài đặt.</string>
+	<string name="retain_warning_text">Zigbee2MQTT không giữ lại các cảm biến này, nên không thể kiểm tra cảnh báo nhiệt độ và pin của chúng khi ứng dụng đóng:\n\n%1$s\n\nHãy bật retain cho chúng trong Zigbee2MQTT, hoặc bật %2$s trong Cài đặt.</string>
 	<string name="retain_warning_title">Retain đang tắt</string>
 	<string name="settings_about">Về</string>
 	<string name="settings_about_tagline">%1$s – không có đám mây, không có tài khoản, không bị khóa</string>
@@ -372,7 +379,7 @@
 		<item quantity="other">Đã xóa bảng %1$d</item>
 	</plurals>
 	<string name="settings_periodic_checks">Kiểm tra định kỳ</string>
-	<string name="settings_periodic_checks_detail">Khi %1$s tắt, kiểm tra cảnh báo nhiệt độ khoảng mỗi 15 phút – cần bật retain trong Zigbee2MQTT</string>
+	<string name="settings_periodic_checks_detail">Khi %1$s tắt, kiểm tra cảnh báo nhiệt độ và pin khoảng mỗi 15 phút – cần bật retain trong Zigbee2MQTT</string>
 	<string name="settings_tile_width">Chiều rộng ô &amp; cụm</string>
 	<string name="settings_tile_width_detail">Chiều rộng của các ô (và cả thẻ cụm, chiều rộng 3 ô) có thể phát triển đến mức lấp đầy màn hình – hiện tại là %1$ddp</string>
 	<string name="settings_lock_layout">Khóa bố cục</string>

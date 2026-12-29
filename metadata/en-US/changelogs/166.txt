@@ -1,0 +1,1 @@
+No user-facing changes - the README and store description now cover rechargeable alkaline batteries.

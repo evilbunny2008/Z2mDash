@@ -3,6 +3,7 @@
 	<string name="add_group_create">Sukurti</string>
 	<string name="add_group_name">Grupės pavadinimas</string>
 	<string name="add_group_title">Pridėti grupę</string>
+	<string name="alerts_alkaline">Įkraunamų šarminių baterijų įspėjimai</string>
 	<string name="alerts_allow">Leisti</string>
 	<string name="alerts_battery">Įspėjimai apie senkančią bateriją</string>
 	<string name="alerts_battery_detail" formatted="false">Pranešti, kai kuris nors įrenginys praneša 20% ar mažesnį baterijos lygį</string>
@@ -11,7 +12,7 @@
 	<string name="alerts_notifications_off_detail">Įspėjimų negalima rodyti, kol %1$s neleidžiama siųsti pranešimų</string>
 	<string name="alerts_open_settings">Nustatymai</string>
 	<string name="alerts_retain_off">Kai kurie jutikliai nėra išsaugomi</string>
-	<string name="alerts_retain_off_detail">Zigbee2MQTT neišsaugo %1$s, todėl jų temperatūros įspėjimų negalima patikrinti, kol programa uždaryta – įjunkite jiems retain Zigbee2MQTT nustatymuose</string>
+	<string name="alerts_retain_off_detail">Zigbee2MQTT neišsaugo %1$s, todėl jų temperatūros ir baterijos įspėjimų negalima patikrinti, kol programa uždaryta – įjunkite jiems retain Zigbee2MQTT nustatymuose</string>
 	<string name="alerts_smoke">Įspėjimai apie dūmus</string>
 	<string name="alerts_smoke_detail">Pranešti, jei kuris nors įrenginys aptinka dūmus</string>
 	<string name="alerts_smoke_test_detail">Išsiunčia tikrą pranešimą (su garsu, jei jis įjungtas aukščiau) naudodamas lygiai tą pačią logiką kaip tikras įspėjimas apie dūmus – geras būdas įsitikinti, kad jis tikrai patrauks jūsų dėmesį, kol jo dar neprireikė</string>
@@ -54,6 +55,9 @@
 	<string name="backup_wrong_password">Neteisingas slaptažodis arba failas sugadintas</string>
 	<string name="battery_channel">Įspėjimai apie senkančią bateriją</string>
 	<string name="battery_channel_desc">Įspėja, kai įrenginio baterijos lygis tampa žemas</string>
+	<string name="battery_critical_channel">Kritiniai baterijos įspėjimai</string>
+	<string name="battery_critical_text">Įkraukite baterijas dabar – visiškas išsikrovimas gali negrįžtamai sugadinti įkraunamas šarmines baterijas</string>
+	<string name="battery_critical_title">%1$s: kritiškai senka baterija (%2$d%%)</string>
 	<string name="battery_notif_test_text">Taip atrodo pranešimas apie senkančią bateriją</string>
 	<string name="battery_notif_text">Baterija senka – palieskite, kad atidarytumėte %1$s</string>
 	<string name="battery_notif_text_percent">Baterija %1$d%% – palieskite, kad atidarytumėte %2$s</string>
@@ -185,9 +189,12 @@
 	<string name="home_add_panel_to">Pridėti skydelį į %1$s</string>
 	<string name="home_add_tile_to">Pridėti plytelę į %1$s</string>
 	<string name="home_another_group">kitą grupę</string>
+	<string name="home_battery_type_alkaline">Įkraunamos šarminės baterijos</string>
+	<string name="home_battery_type_alkaline_detail" formatted="false">Visiškai išsikrovusios jos gali daugiau niekada neįsikrauti. Įspėja ties 20% ar mažiau, o ties 10% ar mažiau siunčia kritinį įspėjimą ir rodo iššokantįjį langą</string>
 	<string name="home_battery_type_cluster">%1$s baterijos tipas</string>
 	<string name="home_battery_type_nimh">Įkraunamos NiMH baterijos</string>
 	<string name="home_battery_type_nimh_detail" formatted="false">NiMH veikia žemesne įtampa nei šarminės ar ličio baterijos, todėl jutikliai jas rodo beveik išsikrovusias net įkrautas. Įspėja ties 5% ar mažiau, o ne ties 20%</string>
+	<string name="home_battery_type_standard">Įprastos baterijos</string>
 	<string name="home_battery_type_title">‘%1$s’ baterijos tipas</string>
 	<string name="home_change_topic_broad_warning">Šio klasterio skydeliai neturi vienos bendros aiškios įrenginio temos, tik pliką vardų sritį – tikriausiai tai keli nesuderinti skydeliai, o ne vienas tikras įrenginys. Perkėlimas pakeičia tik tą bendrą dalį, todėl gali būti pritaikytas ne taip, kaip tikitės. Verta pirmiausia patikrinti šio klasterio skydelius po vieną</string>
 	<string name="home_change_topic_cluster">Keisti %1$s temą</string>
@@ -362,7 +369,7 @@
 	<string name="protocol_ws">WS – Web Sockets</string>
 	<string name="protocol_wss">WSS – Web Sockets Secure</string>
 	<string name="retain_warning_dont_show">Daugiau nerodyti</string>
-	<string name="retain_warning_text">Zigbee2MQTT neišsaugo šių jutiklių, todėl jų temperatūros įspėjimų negalima patikrinti, kol programa uždaryta:\n\n%1$s\n\nĮjunkite jiems retain Zigbee2MQTT nustatymuose arba įjunkite „%2$s“ Nustatymuose.</string>
+	<string name="retain_warning_text">Zigbee2MQTT neišsaugo šių jutiklių, todėl jų temperatūros ir baterijos įspėjimų negalima patikrinti, kol programa uždaryta:\n\n%1$s\n\nĮjunkite jiems retain Zigbee2MQTT nustatymuose arba įjunkite „%2$s“ Nustatymuose.</string>
 	<string name="retain_warning_title">Retain išjungtas</string>
 	<string name="settings_about">Apie</string>
 	<string name="settings_about_tagline">%1$s – jokio debesies, jokios paskyros, jokio susaistymo</string>
@@ -411,7 +418,7 @@
 		<item quantity="other">Pašalinta %1$d skydelių</item>
 	</plurals>
 	<string name="settings_periodic_checks">Periodiniai patikrinimai</string>
-	<string name="settings_periodic_checks_detail">Kol „%1$s“ išjungta, tikrinti temperatūros įspėjimus maždaug kas 15 minučių – reikia įjungto retain Zigbee2MQTT</string>
+	<string name="settings_periodic_checks_detail">Kol „%1$s“ išjungta, tikrinti temperatūros ir baterijos įspėjimus maždaug kas 15 minučių – reikia įjungto retain Zigbee2MQTT</string>
 	<string name="settings_tile_width">Plytelių ir klasterių plotis</string>
 	<string name="settings_tile_width_detail">Kiek gali išplatėti plytelės (taigi ir klasterių kortelės, 3 plytelių pločio), iki viso ekrano – šiuo metu %1$ddp</string>
 	<string name="settings_lock_layout">Užrakinti išdėstymą</string>

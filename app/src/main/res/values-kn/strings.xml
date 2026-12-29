@@ -3,6 +3,7 @@
 	<string name="add_group_create">ರಚಿಸಿ</string>
 	<string name="add_group_name">ಗುಂಪಿನ ಹೆಸರು</string>
 	<string name="add_group_title">ಗುಂಪು ಸೇರಿಸಿ</string>
+	<string name="alerts_alkaline">ರೀಚಾರ್ಜ್ ಮಾಡಬಹುದಾದ ಆಲ್ಕಲೈನ್ ಎಚ್ಚರಿಕೆಗಳು</string>
 	<string name="alerts_allow">ಅನುಮತಿಸಿ</string>
 	<string name="alerts_battery">ಕಡಿಮೆ ಬ್ಯಾಟರಿ ಎಚ್ಚರಿಕೆಗಳು</string>
 	<string name="alerts_battery_detail" formatted="false">ಯಾವುದೇ ಸಾಧನವು 20% ಅಥವಾ ಅದಕ್ಕಿಂತ ಕಡಿಮೆ ಬ್ಯಾಟರಿ ಮಟ್ಟವನ್ನು ವರದಿ ಮಾಡಿದಾಗ ತಿಳಿಸಿ</string>
@@ -11,7 +12,7 @@
 	<string name="alerts_notifications_off_detail">%1$s ಗೆ ಅಧಿಸೂಚನೆಗಳನ್ನು ಕಳುಹಿಸಲು ಅನುಮತಿ ನೀಡುವವರೆಗೆ ಎಚ್ಚರಿಕೆಗಳನ್ನು ತೋರಿಸಲು ಸಾಧ್ಯವಿಲ್ಲ</string>
 	<string name="alerts_open_settings">ಸೆಟ್ಟಿಂಗ್‌ಗಳು</string>
 	<string name="alerts_retain_off">ಕೆಲವು ಸೆನ್ಸರ್‌ಗಳನ್ನು ಉಳಿಸಿಕೊಳ್ಳಲಾಗುತ್ತಿಲ್ಲ</string>
-	<string name="alerts_retain_off_detail">Zigbee2MQTT %1$s ಅನ್ನು ಉಳಿಸಿಕೊಳ್ಳುತ್ತಿಲ್ಲ, ಆದ್ದರಿಂದ ಆ್ಯಪ್ ಮುಚ್ಚಿರುವಾಗ ಅವುಗಳ ತಾಪಮಾನ ಎಚ್ಚರಿಕೆಗಳನ್ನು ಪರಿಶೀಲಿಸಲಾಗುವುದಿಲ್ಲ – Zigbee2MQTT ನಲ್ಲಿ ಅವುಗಳಿಗೆ retain ಆನ್ ಮಾಡಿ</string>
+	<string name="alerts_retain_off_detail">Zigbee2MQTT %1$s ಅನ್ನು ಉಳಿಸಿಕೊಳ್ಳುತ್ತಿಲ್ಲ, ಆದ್ದರಿಂದ ಆ್ಯಪ್ ಮುಚ್ಚಿರುವಾಗ ಅವುಗಳ ತಾಪಮಾನ ಮತ್ತು ಬ್ಯಾಟರಿ ಎಚ್ಚರಿಕೆಗಳನ್ನು ಪರಿಶೀಲಿಸಲಾಗುವುದಿಲ್ಲ – Zigbee2MQTT ನಲ್ಲಿ ಅವುಗಳಿಗೆ retain ಆನ್ ಮಾಡಿ</string>
 	<string name="alerts_smoke">ಹೊಗೆ ಎಚ್ಚರಿಕೆಗಳು</string>
 	<string name="alerts_smoke_detail">ಯಾವುದೇ ಸಾಧನವು ಹೊಗೆ ಪತ್ತೆಯಾಗಿದೆ ಎಂದು ವರದಿ ಮಾಡಿದರೆ ತಿಳಿಸಿ</string>
 	<string name="alerts_smoke_test_detail">ನಿಜವಾದ ಹೊಗೆ ಎಚ್ಚರಿಕೆಯ ಅದೇ ತರ್ಕವನ್ನು ಬಳಸಿ ನಿಜವಾದ ಅಧಿಸೂಚನೆಯನ್ನು (ಮೇಲೆ ಸಕ್ರಿಯಗೊಳಿಸಿದ್ದರೆ ಧ್ವನಿಯೊಂದಿಗೆ) ಕಳುಹಿಸುತ್ತದೆ – ನಿಮಗೆ ಅಗತ್ಯವಾಗುವ ಮೊದಲೇ ಅದು ನಿಜವಾಗಿಯೂ ನಿಮ್ಮ ಗಮನ ಸೆಳೆಯುತ್ತದೆ ಎಂದು ಖಚಿತಪಡಿಸಿಕೊಳ್ಳಲು ಉತ್ತಮ ಮಾರ್ಗ</string>
@@ -54,6 +55,9 @@
 	<string name="backup_wrong_password">ತಪ್ಪು ಪಾಸ್‌ವರ್ಡ್, ಅಥವಾ ಫೈಲ್ ಹಾಳಾಗಿದೆ</string>
 	<string name="battery_channel">ಕಡಿಮೆ ಬ್ಯಾಟರಿ ಎಚ್ಚರಿಕೆಗಳು</string>
 	<string name="battery_channel_desc">ಸಾಧನದ ಬ್ಯಾಟರಿ ಮಟ್ಟ ಕಡಿಮೆಯಾದಾಗ ಎಚ್ಚರಿಸುತ್ತದೆ</string>
+	<string name="battery_critical_channel">ಗಂಭೀರ ಬ್ಯಾಟರಿ ಎಚ್ಚರಿಕೆಗಳು</string>
+	<string name="battery_critical_text">ಈಗಲೇ ಬ್ಯಾಟರಿಗಳನ್ನು ರೀಚಾರ್ಜ್ ಮಾಡಿ – ಸಂಪೂರ್ಣ ಖಾಲಿಯಾದರೆ ರೀಚಾರ್ಜ್ ಮಾಡಬಹುದಾದ ಆಲ್ಕಲೈನ್ ಬ್ಯಾಟರಿಗಳು ಶಾಶ್ವತವಾಗಿ ಹಾಳಾಗಬಹುದು</string>
+	<string name="battery_critical_title">%1$s ಬ್ಯಾಟರಿ ತೀರಾ ಕಡಿಮೆ (%2$d%%)</string>
 	<string name="battery_notif_test_text">ಕಡಿಮೆ ಬ್ಯಾಟರಿ ಅಧಿಸೂಚನೆ ಹೀಗೆ ಕಾಣುತ್ತದೆ</string>
 	<string name="battery_notif_text">ಬ್ಯಾಟರಿ ಕಡಿಮೆಯಾಗುತ್ತಿದೆ – %1$s ತೆರೆಯಲು ಟ್ಯಾಪ್ ಮಾಡಿ</string>
 	<string name="battery_notif_text_percent">ಬ್ಯಾಟರಿ %1$d%% – %2$s ತೆರೆಯಲು ಟ್ಯಾಪ್ ಮಾಡಿ</string>
@@ -175,9 +179,12 @@
 	<string name="home_add_panel_to">%1$s ಗೆ ಪ್ಯಾನೆಲ್ ಸೇರಿಸಿ</string>
 	<string name="home_add_tile_to">%1$s ಗೆ ಟೈಲ್ ಸೇರಿಸಿ</string>
 	<string name="home_another_group">ಇನ್ನೊಂದು ಗುಂಪು</string>
+	<string name="home_battery_type_alkaline">ರೀಚಾರ್ಜ್ ಮಾಡಬಹುದಾದ ಆಲ್ಕಲೈನ್ ಬ್ಯಾಟರಿಗಳು</string>
+	<string name="home_battery_type_alkaline_detail" formatted="false">ಸಂಪೂರ್ಣವಾಗಿ ಖಾಲಿಯಾದರೆ ಇವು ಮತ್ತೆಂದೂ ಚಾರ್ಜ್ ಆಗದಿರಬಹುದು. 20% ಅಥವಾ ಕಡಿಮೆಯಾದಾಗ ಎಚ್ಚರಿಸುತ್ತದೆ, ನಂತರ 10% ಅಥವಾ ಕಡಿಮೆಯಾದಾಗ ಗಂಭೀರ ಎಚ್ಚರಿಕೆ ಕಳುಹಿಸಿ ಪಾಪ್‌ಅಪ್ ತೋರಿಸುತ್ತದೆ</string>
 	<string name="home_battery_type_cluster">%1$s ಗಾಗಿ ಬ್ಯಾಟರಿ ಪ್ರಕಾರ</string>
 	<string name="home_battery_type_nimh">ರೀಚಾರ್ಜ್ ಮಾಡಬಹುದಾದ NiMH ಬ್ಯಾಟರಿಗಳು</string>
 	<string name="home_battery_type_nimh_detail" formatted="false">NiMH ಆಲ್ಕಲೈನ್ ಅಥವಾ ಲಿಥಿಯಂಗಿಂತ ಕಡಿಮೆ ವೋಲ್ಟೇಜ್‌ನಲ್ಲಿ ಚಲಿಸುತ್ತದೆ, ಆದ್ದರಿಂದ ಚಾರ್ಜ್ ಆಗಿದ್ದರೂ ಸೆನ್ಸರ್‌ಗಳು ಅದನ್ನು ಬಹುತೇಕ ಖಾಲಿ ಎಂದು ತೋರಿಸುತ್ತವೆ. 20% ಬದಲಿಗೆ 5% ಅಥವಾ ಕಡಿಮೆಯಾದಾಗ ಎಚ್ಚರಿಸುತ್ತದೆ</string>
+	<string name="home_battery_type_standard">ಸಾಮಾನ್ಯ ಬ್ಯಾಟರಿಗಳು</string>
 	<string name="home_battery_type_title">‘%1$s’ ಗಾಗಿ ಬ್ಯಾಟರಿ ಪ್ರಕಾರ</string>
 	<string name="home_change_topic_broad_warning">ಈ ಕ್ಲಸ್ಟರ್‌ನ ಎಲ್ಲಾ ಪ್ಯಾನೆಲ್‌ಗಳು ಒಂದೇ ಸ್ಪಷ್ಟ ಸಾಧನ ಟಾಪಿಕ್ ಅನ್ನು ಹಂಚಿಕೊಂಡಿಲ್ಲ, ಕೇವಲ ಆ ನೇಮ್‌ಸ್ಪೇಸ್ ಅನ್ನು ಮಾತ್ರ – ಇದು ಒಂದು ನಿಜವಾದ ಸಾಧನಕ್ಕಿಂತ ಹೆಚ್ಚಾಗಿ ಹೊಂದಿಕೆಯಾಗದ ಕೆಲವು ಪ್ಯಾನೆಲ್‌ಗಳಾಗಿರಬಹುದು. ಇದನ್ನು ಸರಿಸುವುದು ಹಂಚಿಕೊಂಡ ಭಾಗವನ್ನು ಮಾತ್ರ ಬದಲಾಯಿಸುತ್ತದೆ, ಆದ್ದರಿಂದ ನೀವು ನಿರೀಕ್ಷಿಸಿದಂತೆ ಅನ್ವಯವಾಗದಿರಬಹುದು. ಮೊದಲು ಈ ಕ್ಲಸ್ಟರ್‌ನ ಪ್ಯಾನೆಲ್‌ಗಳನ್ನು ಒಂದೊಂದಾಗಿ ಪರಿಶೀಲಿಸುವುದು ಉತ್ತಮ</string>
 	<string name="home_change_topic_cluster">%1$s ಗಾಗಿ ಟಾಪಿಕ್ ಬದಲಾಯಿಸಿ</string>
@@ -346,7 +353,7 @@
 	<string name="protocol_ws">WS – Web Sockets</string>
 	<string name="protocol_wss">WSS – Web Sockets Secure</string>
 	<string name="retain_warning_dont_show">ಮತ್ತೆ ತೋರಿಸಬೇಡಿ</string>
-	<string name="retain_warning_text">Zigbee2MQTT ಈ ಸೆನ್ಸರ್‌ಗಳನ್ನು ಉಳಿಸಿಕೊಳ್ಳುತ್ತಿಲ್ಲ, ಆದ್ದರಿಂದ ಆ್ಯಪ್ ಮುಚ್ಚಿರುವಾಗ ಅವುಗಳ ತಾಪಮಾನ ಎಚ್ಚರಿಕೆಗಳನ್ನು ಪರಿಶೀಲಿಸಲಾಗುವುದಿಲ್ಲ:\n\n%1$s\n\nZigbee2MQTT ನಲ್ಲಿ ಅವುಗಳಿಗೆ retain ಆನ್ ಮಾಡಿ, ಅಥವಾ ಸೆಟ್ಟಿಂಗ್‌ಗಳಲ್ಲಿ %2$s ಆನ್ ಮಾಡಿ.</string>
+	<string name="retain_warning_text">Zigbee2MQTT ಈ ಸೆನ್ಸರ್‌ಗಳನ್ನು ಉಳಿಸಿಕೊಳ್ಳುತ್ತಿಲ್ಲ, ಆದ್ದರಿಂದ ಆ್ಯಪ್ ಮುಚ್ಚಿರುವಾಗ ಅವುಗಳ ತಾಪಮಾನ ಮತ್ತು ಬ್ಯಾಟರಿ ಎಚ್ಚರಿಕೆಗಳನ್ನು ಪರಿಶೀಲಿಸಲಾಗುವುದಿಲ್ಲ:\n\n%1$s\n\nZigbee2MQTT ನಲ್ಲಿ ಅವುಗಳಿಗೆ retain ಆನ್ ಮಾಡಿ, ಅಥವಾ ಸೆಟ್ಟಿಂಗ್‌ಗಳಲ್ಲಿ %2$s ಆನ್ ಮಾಡಿ.</string>
 	<string name="retain_warning_title">Retain ಆಫ್ ಆಗಿದೆ</string>
 	<string name="settings_about">ಕುರಿತು</string>
 	<string name="settings_about_tagline">%1$s – ಕ್ಲೌಡ್ ಇಲ್ಲ, ಖಾತೆ ಇಲ್ಲ, ಲಾಕ್–ಇನ್ ಇಲ್ಲ</string>
@@ -385,7 +392,7 @@
 		<item quantity="other">%1$d ಪ್ಯಾನೆಲ್‌ಗಳನ್ನು ತೆಗೆದುಹಾಕಲಾಗಿದೆ</item>
 	</plurals>
 	<string name="settings_periodic_checks">ನಿಯತಕಾಲಿಕ ಪರಿಶೀಲನೆಗಳು</string>
-	<string name="settings_periodic_checks_detail">%1$s ಆಫ್ ಆಗಿರುವಾಗ, ಸುಮಾರು ಪ್ರತಿ 15 ನಿಮಿಷಕ್ಕೊಮ್ಮೆ ತಾಪಮಾನ ಎಚ್ಚರಿಕೆಗಳನ್ನು ಪರಿಶೀಲಿಸಿ – Zigbee2MQTT ನಲ್ಲಿ retain ಆನ್ ಆಗಿರಬೇಕು</string>
+	<string name="settings_periodic_checks_detail">%1$s ಆಫ್ ಆಗಿರುವಾಗ, ಸುಮಾರು ಪ್ರತಿ 15 ನಿಮಿಷಕ್ಕೊಮ್ಮೆ ತಾಪಮಾನ ಮತ್ತು ಬ್ಯಾಟರಿ ಎಚ್ಚರಿಕೆಗಳನ್ನು ಪರಿಶೀಲಿಸಿ – Zigbee2MQTT ನಲ್ಲಿ retain ಆನ್ ಆಗಿರಬೇಕು</string>
 	<string name="settings_tile_width">ಟೈಲ್ ಮತ್ತು ಕ್ಲಸ್ಟರ್ ಅಗಲ</string>
 	<string name="settings_tile_width_detail">ಟೈಲ್‌ಗಳು (ಮತ್ತು ಆದ್ದರಿಂದ 3 ಟೈಲ್ ಅಗಲದ ಕ್ಲಸ್ಟರ್ ಕಾರ್ಡ್‌ಗಳು) ಪರದೆ ತುಂಬುವವರೆಗೆ ಎಷ್ಟು ಅಗಲವಾಗಬಹುದು – ಪ್ರಸ್ತುತ %1$ddp</string>
 	<string name="settings_lock_layout">ಲೇಔಟ್ ಲಾಕ್ ಮಾಡಿ</string>

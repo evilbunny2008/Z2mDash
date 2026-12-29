@@ -6,7 +6,7 @@ Dasbor
 • Sakelar menampilkan status perangkat yang sebenarnya, bukan hanya perintah terakhir yang dikirim.
 • Sensor kehadiran dan okupansi ditampilkan sebagai "Terdeteksi" atau "Kosong".
 • Seret dan lepas untuk menyusun ulang grup, kluster, dan ubin, dengan fitur urungkan. "Kunci Tata Letak" (aktif secara default) mencegah pemindahan yang tidak disengaja.
-• Kluster diberi garis tepi saat perangkat tidak melapor lebih dari satu jam (merah), baterainya lemah (biru), atau sinyal Zigbee-nya lemah (kuning). Kluster dengan baterai isi ulang NiMH baru dianggap lemah pada 5%.
+• Kluster diberi garis tepi saat perangkat tidak melapor lebih dari satu jam (merah), baterainya lemah (biru), atau sinyal Zigbee-nya lemah (kuning). Kluster dengan baterai isi ulang NiMH baru dianggap lemah pada 5%. Baterai alkaline isi ulang juga mendapat peringatan kritis pada 10%, karena kehabisan daya sepenuhnya dapat merusaknya.
 • Menu filter hanya menampilkan perangkat dengan baterai lemah atau sinyal lemah, atau sensor kelembapan di bawah atau di atas rentang idealnya.
 • Berfungsi di ponsel dan Android TV.
 

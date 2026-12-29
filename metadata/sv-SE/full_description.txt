@@ -6,7 +6,7 @@ Panel
 • Brytare visar enhetens faktiska läge, inte bara det senast skickade kommandot.
 • Närvaro- och beläggningssensorer visas som "Upptäckt" eller "Fritt".
 • Dra och släpp för att ändra ordning på grupper, kluster och rutor, med ångra. "Lås layout" (på som standard) förhindrar oavsiktliga flyttar.
-• Kluster får en ram när en enhet inte har rapporterat på över en timme (röd), har lågt batteri (blå) eller svag Zigbee-signal (gul). Kluster med laddningsbara NiMH-batterier räknas som låga först vid 5 %.
+• Kluster får en ram när en enhet inte har rapporterat på över en timme (röd), har lågt batteri (blå) eller svag Zigbee-signal (gul). Kluster med laddningsbara NiMH-batterier räknas som låga först vid 5 %. Laddningsbara alkaliska batterier får även en kritisk varning vid 10 %, eftersom full urladdning kan förstöra dem.
 • En filtermeny visar bara enheter med lågt batteri eller svag signal, eller fuktsensorer under eller över sitt idealintervall.
 • Fungerar på telefoner och Android TV.
 

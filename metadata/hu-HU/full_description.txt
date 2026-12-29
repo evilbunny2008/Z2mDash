@@ -6,7 +6,7 @@ Irányítópult
 • A kapcsolók az eszköz valódi állapotát mutatják, nem csak az utoljára elküldött parancsot.
 • A jelenlét- és foglaltságérzékelők "Észlelve" vagy "Üres" állapotban jelennek meg.
 • Húzással átrendezheted a csoportokat, klasztereket és csempéket, visszavonási lehetőséggel. Az "Elrendezés zárolása" (alapból bekapcsolva) megakadályozza a véletlen áthelyezést.
-• A klaszter keretet kap, ha egy eszköz több mint egy órája nem jelentkezett (piros), lemerülőben van az akkuja (kék) vagy gyenge a Zigbee-jele (sárga). A tölthető NiMH akkus klaszterek csak 5%-nál számítanak lemerülőnek.
+• A klaszter keretet kap, ha egy eszköz több mint egy órája nem jelentkezett (piros), lemerülőben van az akkuja (kék) vagy gyenge a Zigbee-jele (sárga). A tölthető NiMH akkus klaszterek csak 5%-nál számítanak lemerülőnek. A tölthető alkáli elemeknél 10%-nál kritikus riasztás is érkezik, mert a teljes lemerülés tönkreteheti őket.
 • Egy szűrőmenü csak a gyenge akkumulátorú vagy gyenge jelű eszközöket, illetve az ideális tartományuk alatt vagy felett lévő nedvességérzékelőket mutatja.
 • Telefonon és Android TV-n is működik.
 

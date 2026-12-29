@@ -3,6 +3,7 @@
 	<string name="add_group_create">Opret</string>
 	<string name="add_group_name">Gruppenavn</string>
 	<string name="add_group_title">Tilføj gruppe</string>
+	<string name="alerts_alkaline">Advarsler om genopladelige alkaliske batterier</string>
 	<string name="alerts_allow">Tillad</string>
 	<string name="alerts_battery">Advarsler om lavt batteri</string>
 	<string name="alerts_battery_detail" formatted="false">Giv besked, når en enhed melder et batteriniveau på 20% eller derunder</string>
@@ -11,7 +12,7 @@
 	<string name="alerts_notifications_off_detail">Advarsler kan ikke vises, før %1$s får lov til at sende notifikationer</string>
 	<string name="alerts_open_settings">Indstillinger</string>
 	<string name="alerts_retain_off">Nogle sensorer bevares ikke</string>
-	<string name="alerts_retain_off_detail">Zigbee2MQTT bevarer ikke %1$s, så deres temperaturadvarsler kan ikke tjekkes, mens appen er lukket – slå retain til for dem i Zigbee2MQTT</string>
+	<string name="alerts_retain_off_detail">Zigbee2MQTT bevarer ikke %1$s, så deres temperatur– og batteriadvarsler kan ikke tjekkes, mens appen er lukket – slå retain til for dem i Zigbee2MQTT</string>
 	<string name="alerts_smoke">Røgalarmer</string>
 	<string name="alerts_smoke_detail">Giv besked, hvis en enhed registrerer røg</string>
 	<string name="alerts_smoke_test_detail">Sender en rigtig notifikation (med lyd, hvis det er slået til ovenfor) med præcis samme logik som en ægte røgalarm – en god måde at sikre sig, at den faktisk fanger din opmærksomhed, før du får brug for den</string>
@@ -54,6 +55,9 @@
 	<string name="backup_wrong_password">Forkert adgangskode, eller filen er beskadiget</string>
 	<string name="battery_channel">Advarsler om lavt batteri</string>
 	<string name="battery_channel_desc">Advarer, når en enheds batteriniveau bliver lavt</string>
+	<string name="battery_critical_channel">Kritiske batteriadvarsler</string>
+	<string name="battery_critical_text">Genoplad batterierne nu – fuld afladning kan ødelægge genopladelige alkaliske batterier permanent</string>
+	<string name="battery_critical_title">%1$s: kritisk lavt batteri (%2$d%%)</string>
 	<string name="battery_notif_test_text">Sådan ser en notifikation om lavt batteri ud</string>
 	<string name="battery_notif_text">Batteriet er ved at være fladt – tryk for at åbne %1$s</string>
 	<string name="battery_notif_text_percent">Batteri på %1$d%% – tryk for at åbne %2$s</string>
@@ -175,9 +179,12 @@
 	<string name="home_add_panel_to">Tilføj panel til %1$s</string>
 	<string name="home_add_tile_to">Tilføj flise til %1$s</string>
 	<string name="home_another_group">en anden gruppe</string>
+	<string name="home_battery_type_alkaline">Genopladelige alkaliske batterier</string>
+	<string name="home_battery_type_alkaline_detail" formatted="false">Hvis de aflades helt, kan de måske aldrig oplades igen. Advarer ved 20% eller mindre og sender derefter en kritisk advarsel og viser en pop op–besked ved 10% eller mindre</string>
 	<string name="home_battery_type_cluster">Batteritype for %1$s</string>
 	<string name="home_battery_type_nimh">Genopladelige NiMH–batterier</string>
 	<string name="home_battery_type_nimh_detail" formatted="false">NiMH kører med lavere spænding end alkaline eller lithium, så sensorer viser dem som næsten flade, selv når de er opladet. Advarer ved 5% eller mindre i stedet for 20%</string>
+	<string name="home_battery_type_standard">Standardbatterier</string>
 	<string name="home_battery_type_title">Batteritype for ‘%1$s’</string>
 	<string name="home_change_topic_broad_warning">Denne klynges paneler deler ikke alle ét rent enhedsemne, kun det bare navnerum – sandsynligvis et par paneler, der ikke passer sammen, snarere end én rigtig enhed. Flytning erstatter kun den fælles del, så det virker måske ikke, som du forventer. Det er værd at tjekke denne klynges paneler enkeltvis først</string>
 	<string name="home_change_topic_cluster">Skift emne for %1$s</string>
@@ -346,7 +353,7 @@
 	<string name="protocol_ws">WS – Web Sockets</string>
 	<string name="protocol_wss">WSS – Web Sockets Secure</string>
 	<string name="retain_warning_dont_show">Vis ikke igen</string>
-	<string name="retain_warning_text">Zigbee2MQTT bevarer ikke disse sensorer, så deres temperaturadvarsler kan ikke tjekkes, mens appen er lukket:\n\n%1$s\n\nSlå retain til for dem i Zigbee2MQTT, eller slå %2$s til i Indstillinger.</string>
+	<string name="retain_warning_text">Zigbee2MQTT bevarer ikke disse sensorer, så deres temperatur– og batteriadvarsler kan ikke tjekkes, mens appen er lukket:\n\n%1$s\n\nSlå retain til for dem i Zigbee2MQTT, eller slå %2$s til i Indstillinger.</string>
 	<string name="retain_warning_title">Retain er slået fra</string>
 	<string name="settings_about">Om</string>
 	<string name="settings_about_tagline">%1$s – ingen sky, ingen konto, ingen indlåsning</string>
@@ -385,7 +392,7 @@
 		<item quantity="other">Fjernede %1$d paneler</item>
 	</plurals>
 	<string name="settings_periodic_checks">Periodiske tjek</string>
-	<string name="settings_periodic_checks_detail">Mens %1$s er slået fra, tjek temperaturadvarsler cirka hvert 15. minut – kræver at retain er slået til i Zigbee2MQTT</string>
+	<string name="settings_periodic_checks_detail">Mens %1$s er slået fra, tjek temperatur– og batteriadvarsler cirka hvert 15. minut – kræver at retain er slået til i Zigbee2MQTT</string>
 	<string name="settings_tile_width">Bredde på fliser og klynger</string>
 	<string name="settings_tile_width_detail">Hvor brede fliser (og dermed klyngekort, 3 fliser brede) må blive, op til hele skærmen – i øjeblikket %1$ddp</string>
 	<string name="settings_lock_layout">Lås layout</string>

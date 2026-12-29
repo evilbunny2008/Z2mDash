@@ -3,6 +3,7 @@
 	<string name="add_group_create">Unda</string>
 	<string name="add_group_name">Jina la kikundi</string>
 	<string name="add_group_title">Ongeza Kikundi</string>
+	<string name="alerts_alkaline">Tahadhari za alkaline zinazochajiwa</string>
 	<string name="alerts_allow">Ruhusu</string>
 	<string name="alerts_battery">Tahadhari za Betri Iliyopungua</string>
 	<string name="alerts_battery_detail" formatted="false">Arifu kifaa chochote kinaporipoti kiwango cha betri cha 20% au chini zaidi</string>
@@ -11,7 +12,7 @@
 	<string name="alerts_notifications_off_detail">Tahadhari haziwezi kuonyeshwa hadi %1$s iruhusiwe kutuma arifa</string>
 	<string name="alerts_open_settings">Mipangilio</string>
 	<string name="alerts_retain_off">Baadhi ya vihisi havihifadhiwi</string>
-	<string name="alerts_retain_off_detail">Zigbee2MQTT haihifadhi %1$s, kwa hivyo arifa zao za halijoto haziwezi kukaguliwa programu ikiwa imefungwa – washa retain kwa ajili yao katika Zigbee2MQTT</string>
+	<string name="alerts_retain_off_detail">Zigbee2MQTT haihifadhi %1$s, kwa hivyo arifa zao za halijoto na betri haziwezi kukaguliwa programu ikiwa imefungwa – washa retain kwa ajili yao katika Zigbee2MQTT</string>
 	<string name="alerts_smoke">Tahadhari za Moshi</string>
 	<string name="alerts_smoke_detail">Arifu kifaa chochote kikiripoti kuwa kimegundua moshi</string>
 	<string name="alerts_smoke_test_detail">Hutuma arifa halisi (pamoja na sauti, ikiwa imewashwa hapo juu) kwa kutumia mantiki ile ile ya tahadhari halisi ya moshi – njia nzuri ya kuhakikisha kuwa itavuta umakini wako kabla hujaihitaji</string>
@@ -54,6 +55,9 @@
 	<string name="backup_wrong_password">Nenosiri si sahihi, au faili imeharibika</string>
 	<string name="battery_channel">Tahadhari za betri iliyopungua</string>
 	<string name="battery_channel_desc">Hutoa tahadhari betri ya kifaa inapopungua</string>
+	<string name="battery_critical_channel">Tahadhari muhimu za betri</string>
+	<string name="battery_critical_text">Chaji betri sasa – kuisha kabisa kunaweza kuharibu kabisa betri za alkaline zinazochajiwa</string>
+	<string name="battery_critical_title">Betri ya %1$s iko chini sana (%2$d%%)</string>
 	<string name="battery_notif_test_text">Hivi ndivyo arifa ya betri iliyopungua inavyoonekana</string>
 	<string name="battery_notif_text">Betri inaisha – gusa ili kufungua %1$s</string>
 	<string name="battery_notif_text_percent">Betri iko %1$d%% – gusa ili kufungua %2$s</string>
@@ -175,9 +179,12 @@
 	<string name="home_add_panel_to">Ongeza panel kwenye %1$s</string>
 	<string name="home_add_tile_to">Ongeza tile kwenye %1$s</string>
 	<string name="home_another_group">kikundi kingine</string>
+	<string name="home_battery_type_alkaline">Betri za alkaline zinazochajiwa</string>
+	<string name="home_battery_type_alkaline_detail" formatted="false">Zikiisha kabisa huenda zisichajike tena kamwe. Huonya kwa 20% au chini, kisha hutuma tahadhari muhimu na kuonyesha dirisha ibukizi kwa 10% au chini</string>
 	<string name="home_battery_type_cluster">Aina ya betri ya %1$s</string>
 	<string name="home_battery_type_nimh">Betri za NiMH zinazochajiwa</string>
 	<string name="home_battery_type_nimh_detail" formatted="false">NiMH hufanya kazi kwa volti ya chini kuliko alkaline au lithiamu, kwa hivyo vitambuzi huzionyesha kama zinakaribia kuisha hata zikiwa zimejaa. Huonya kwa 5% au chini badala ya 20%</string>
+	<string name="home_battery_type_standard">Betri za kawaida</string>
 	<string name="home_battery_type_title">Aina ya betri ya ‘%1$s’</string>
 	<string name="home_change_topic_broad_warning">Panels zote za cluster hii hazishiriki topic moja safi ya kifaa, ni namespace hiyo tu – huenda ni panels chache zisizolingana badala ya kifaa kimoja halisi. Kuihamisha kunabadilisha sehemu hiyo inayoshirikiwa pekee, kwa hivyo huenda isitumike jinsi unavyotarajia. Inafaa kuangalia panels za cluster hii moja moja kwanza</string>
 	<string name="home_change_topic_cluster">Badilisha topic ya %1$s</string>
@@ -346,7 +353,7 @@
 	<string name="protocol_ws">WS – Web Sockets</string>
 	<string name="protocol_wss">WSS – Web Sockets Secure</string>
 	<string name="retain_warning_dont_show">Usionyeshe tena</string>
-	<string name="retain_warning_text">Zigbee2MQTT haihifadhi vihisi hivi, kwa hivyo arifa zao za halijoto haziwezi kukaguliwa programu ikiwa imefungwa:\n\n%1$s\n\nWasha retain kwa ajili yao katika Zigbee2MQTT, au washa %2$s katika Mipangilio.</string>
+	<string name="retain_warning_text">Zigbee2MQTT haihifadhi vihisi hivi, kwa hivyo arifa zao za halijoto na betri haziwezi kukaguliwa programu ikiwa imefungwa:\n\n%1$s\n\nWasha retain kwa ajili yao katika Zigbee2MQTT, au washa %2$s katika Mipangilio.</string>
 	<string name="retain_warning_title">Retain imezimwa</string>
 	<string name="settings_about">Kuhusu</string>
 	<string name="settings_about_tagline">%1$s – hakuna wingu, hakuna akaunti, hakuna kufungiwa</string>
@@ -385,7 +392,7 @@
 		<item quantity="other">Panels %1$d zimeondolewa</item>
 	</plurals>
 	<string name="settings_periodic_checks">Ukaguzi wa Mara kwa Mara</string>
-	<string name="settings_periodic_checks_detail">Wakati %1$s imezimwa, kagua arifa za halijoto takriban kila dakika 15 – inahitaji retain iwashwe katika Zigbee2MQTT</string>
+	<string name="settings_periodic_checks_detail">Wakati %1$s imezimwa, kagua arifa za halijoto na betri takriban kila dakika 15 – inahitaji retain iwashwe katika Zigbee2MQTT</string>
 	<string name="settings_tile_width">Upana wa Tile na Cluster</string>
 	<string name="settings_tile_width_detail">Jinsi tiles (na hivyo kadi za cluster, zenye upana wa tiles 3) zinavyoweza kupanuka, hadi kujaza skrini – kwa sasa %1$ddp</string>
 	<string name="settings_lock_layout">Funga Mpangilio</string>

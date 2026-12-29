@@ -3,6 +3,7 @@
 	<string name="add_group_create">Создавать</string>
 	<string name="add_group_name">Название группы</string>
 	<string name="add_group_title">Добавить группу</string>
+	<string name="alerts_alkaline">Оповещения о щелочных аккумуляторах</string>
 	<string name="alerts_allow">Позволять</string>
 	<string name="alerts_battery">Оповещения о низком заряде батареи</string>
 	<string name="alerts_battery_detail" formatted="false">Уведомлять, когда какое–либо устройство сообщает об уровне заряда батареи 20% или ниже</string>
@@ -11,7 +12,7 @@
 	<string name="alerts_notifications_off_detail">Оповещения не могут отображаться до тех пор, пока %1$s не разрешит публиковать уведомления</string>
 	<string name="alerts_open_settings">Настройки</string>
 	<string name="alerts_retain_off">Некоторые датчики не сохраняются</string>
-	<string name="alerts_retain_off_detail">Zigbee2MQTT не сохраняет %1$s, поэтому их температурные оповещения нельзя проверить, пока приложение закрыто – включите для них retain в Zigbee2MQTT</string>
+	<string name="alerts_retain_off_detail">Zigbee2MQTT не сохраняет %1$s, поэтому их оповещения о температуре и батарее нельзя проверить, пока приложение закрыто – включите для них retain в Zigbee2MQTT</string>
 	<string name="alerts_smoke">Оповещения о дыме</string>
 	<string name="alerts_smoke_detail">Уведомлять, если какое–либо устройство сообщает об обнаружении дыма</string>
 	<string name="alerts_smoke_test_detail">Выдает настоящее уведомление (со звуком, если оно включено выше), используя ту же логику, что и настоящее оповещение о дыме — хороший способ убедиться, что оно действительно привлечет ваше внимание до того, как оно вам понадобится</string>
@@ -54,6 +55,9 @@
 	<string name="backup_wrong_password">Неправильный пароль или файл поврежден</string>
 	<string name="battery_channel">Оповещения о низком заряде батареи</string>
 	<string name="battery_channel_desc">Оповещения, когда уровень заряда батареи устройства падает до низкого уровня</string>
+	<string name="battery_critical_channel">Критические оповещения о батарее</string>
+	<string name="battery_critical_text">Зарядите батареи сейчас – полная разрядка может навсегда испортить щелочные аккумуляторы</string>
+	<string name="battery_critical_title">Критический заряд батареи %1$s (%2$d%%)</string>
 	<string name="battery_notif_test_text">Так выглядит уведомление о низком заряде батареи</string>
 	<string name="battery_notif_text">Батарея разряжается. Нажмите, чтобы открыть %1$s</string>
 	<string name="battery_notif_text_percent">Батарея заряжена %1$d%% – коснитесь, чтобы открыть %2$s</string>
@@ -185,9 +189,12 @@
 	<string name="home_add_panel_to">Добавить панель в %1$s</string>
 	<string name="home_add_tile_to">Добавить плитку в %1$s</string>
 	<string name="home_another_group">другая группа</string>
+	<string name="home_battery_type_alkaline">Щелочные аккумуляторы</string>
+	<string name="home_battery_type_alkaline_detail" formatted="false">После полной разрядки они могут больше никогда не зарядиться. Предупреждает при 20% или меньше, а при 10% или меньше отправляет критическое оповещение и показывает всплывающее окно</string>
 	<string name="home_battery_type_cluster">Тип батареи для %1$s</string>
 	<string name="home_battery_type_nimh">Аккумуляторы NiMH</string>
 	<string name="home_battery_type_nimh_detail" formatted="false">NiMH работают при более низком напряжении, чем щелочные или литиевые батареи, поэтому датчики показывают их почти разряженными даже после зарядки. Предупреждает при 5% или меньше вместо 20%</string>
+	<string name="home_battery_type_standard">Обычные батареи</string>
 	<string name="home_battery_type_title">Тип батареи для ‘%1$s’</string>
 	<string name="home_change_topic_broad_warning">Не все панели этого кластера имеют одну чистую тему устройства, а только одно пустое пространство имен — скорее всего, это несколько несовпадающих панелей, а не одно реальное устройство. При его перемещении заменяется только эта общая часть, поэтому оно может применяться не так, как вы ожидаете. Стоит сначала проверить панели этого кластера по отдельности</string>
 	<string name="home_change_topic_cluster">Изменить тему для %1$s</string>
@@ -362,7 +369,7 @@
 	<string name="protocol_ws">WS — веб–сокеты</string>
 	<string name="protocol_wss">WSS — безопасность веб–сокетов</string>
 	<string name="retain_warning_dont_show">Больше не показывать</string>
-	<string name="retain_warning_text">Zigbee2MQTT не сохраняет эти датчики, поэтому их температурные оповещения нельзя проверить, пока приложение закрыто:\n\n%1$s\n\nВключите для них retain в Zigbee2MQTT или включите «%2$s» в Настройках.</string>
+	<string name="retain_warning_text">Zigbee2MQTT не сохраняет эти датчики, поэтому их оповещения о температуре и батарее нельзя проверить, пока приложение закрыто:\n\n%1$s\n\nВключите для них retain в Zigbee2MQTT или включите «%2$s» в Настройках.</string>
 	<string name="retain_warning_title">Retain выключен</string>
 	<string name="settings_about">О</string>
 	<string name="settings_about_tagline">%1$s – без облака, без учетной записи, без блокировки</string>
@@ -411,7 +418,7 @@
 		<item quantity="other">Удалены панели %1$d</item>
 	</plurals>
 	<string name="settings_periodic_checks">Периодические проверки</string>
-	<string name="settings_periodic_checks_detail">Пока «%1$s» выключена, проверять температурные оповещения примерно каждые 15 минут – требуется включённый retain в Zigbee2MQTT</string>
+	<string name="settings_periodic_checks_detail">Пока «%1$s» выключена, проверять оповещения о температуре и батарее примерно каждые 15 минут – требуется включённый retain в Zigbee2MQTT</string>
 	<string name="settings_tile_width">Ширина плитки и кластера</string>
 	<string name="settings_tile_width_detail">Насколько широкие тайлы (и, следовательно, кластерные карты шириной в 3 тайла) могут увеличиваться до заполнения экрана — в настоящее время %1$ddp</string>
 	<string name="settings_lock_layout">Заблокировать макет</string>

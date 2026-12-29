@@ -33,6 +33,8 @@ to add the described panels, no manual per-device setup required. Supports:
   treated as a single-press button rather than an on/off switch)
 - Per-field decimal places, custom ordering within and across clusters, and
   splitting one physical device's fields across multiple clusters
+- An optional `"battery_type"` of `"nimh"` or `"rechargeable_alkaline"` (see
+  Battery alerts below), so every phone on the broker uses the same levels
 - A manual reorder of auto-configured panels/clusters republishes an updated,
   retained `/app` message reflecting the new arrangement, so the device's own
   config stays in sync rather than being silently reverted on its next update
@@ -47,6 +49,27 @@ their own Alarm/Alert screen (Settings), which also has a test button that
 fires a real notification (and sound, if enabled) so you can confirm it'll
 actually get your attention before you need it to.
 
+### Battery alerts
+Notifies when any device's `"battery"` reading gets low. Tap a cluster's battery
+icon on the dashboard to set what it runs on, which decides when that is:
+
+| Battery type          | Low warning  | Critical alert |
+|-----------------------|--------------|----------------|
+| Standard              | 20% or less  | -              |
+| Rechargeable NiMH     | below 5%     | -              |
+| Rechargeable alkaline | 20% or less  | 10% or less    |
+
+- NiMH runs at a lower voltage than alkaline or lithium, so most sensors report
+  it as nearly flat even when it's charged
+- Rechargeable alkaline batteries may never charge again after going flat, so
+  their critical alert is a high-priority notification plus a popup in the app.
+  A dismissed popup comes back after 12 hours, when the battery drops another
+  5%, or when the app restarts, until they're recharged
+- Under Alarm/Alert (Settings), Rechargeable Alkaline Alerts turns both levels
+  on or off for those batteries, and Low Battery Alerts covers all the others
+
+See Alerts while the app is closed below for how these work in the background.
+
 ### Temperature alerts
 Tap a temperature tile's reading to set a high and/or low limit, and get a
 notification when the reading rises or drops to it - e.g. a sensor in a window,
@@ -54,18 +77,23 @@ so it can be shut before the room heats up. Each limit notifies once per
 excursion, then stays quiet until the reading has come back by 1° (and for at
 least 8 hours).
 
-While the app is closed, these alerts keep working one of two ways:
+### Alerts while the app is closed
+Alerts keep working in the background one of two ways:
 - **Background Work** (Settings) keeps a live broker connection open, so alerts
-  are instant - at the cost of a permanent notification and some battery
+  are instant - at the cost of a permanent notification and some battery.
+  Smoke and watering alerts need this one
 - **Periodic Checks** (Settings, on by default) instead connects roughly every
   15 minutes (Android can stretch this to hours overnight while the phone is
-  idle), reads each sensor's last reading, then disconnects again
+  idle), reads each sensor's last reading, then disconnects again. Covers
+  temperature and battery alerts, and only runs once a temperature limit is set
+  or a cluster is set to rechargeable alkaline batteries
 
 #### Periodic Checks need retain turned on in Zigbee2MQTT
 A periodic check only sees a reading the broker kept, which Zigbee2MQTT does
 only for devices with `retain` turned on - otherwise nothing arrives until the
-sensor next reports, long after the check has finished. The app detects sensors
-that aren't retained and warns about them (on the dashboard, and under Alerts
+sensor next reports, long after the check has finished. The app detects
+temperature sensors with limits, and rechargeable alkaline devices, that aren't
+retained and warns about them (on the dashboard, and under Alerts
 in Settings). To turn it on in Zigbee2MQTT, either:
 - per device: Devices > (the sensor) > Settings > Retain, or
 - for every device, in `configuration.yaml`:

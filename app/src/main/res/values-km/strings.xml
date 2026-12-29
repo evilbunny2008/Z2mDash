@@ -3,6 +3,7 @@
 	<string name="add_group_create">បង្កើត</string>
 	<string name="add_group_name">ឈ្មោះក្រុម</string>
 	<string name="add_group_title">បន្ថែមក្រុម</string>
+	<string name="alerts_alkaline">ការជូនដំណឹងថ្មអាល់កាឡាំងដែលអាចសាកបាន</string>
 	<string name="alerts_allow">អនុញ្ញាត</string>
 	<string name="alerts_battery">ការជូនដំណឹងថ្មខ្សោយ</string>
 	<string name="alerts_battery_detail" formatted="false">ជូនដំណឹងនៅពេលឧបករណ៍ណាមួយរាយការណ៍កម្រិតថ្ម 20% ឬទាបជាងនេះ</string>
@@ -11,7 +12,7 @@
 	<string name="alerts_notifications_off_detail">មិនអាចបង្ហាញការជូនដំណឹងបានទេ រហូតដល់ %1$s ត្រូវបានអនុញ្ញាតឱ្យបង្ហោះការជូនដំណឹង</string>
 	<string name="alerts_open_settings">ការកំណត់</string>
 	<string name="alerts_retain_off">ឧបករណ៍ចាប់សញ្ញាមួយចំនួនមិនត្រូវបានរក្សាទុកទេ</string>
-	<string name="alerts_retain_off_detail">Zigbee2MQTT មិនរក្សាទុក %1$s ទេ ដូច្នេះការជូនដំណឹងសីតុណ្ហភាពរបស់វាមិនអាចពិនិត្យបានពេលកម្មវិធីបិទ – បើក retain សម្រាប់វានៅក្នុង Zigbee2MQTT</string>
+	<string name="alerts_retain_off_detail">Zigbee2MQTT មិនរក្សាទុក %1$s ទេ ដូច្នេះការជូនដំណឹងសីតុណ្ហភាព និងថ្មរបស់វាមិនអាចពិនិត្យបានពេលកម្មវិធីបិទ – បើក retain សម្រាប់វានៅក្នុង Zigbee2MQTT</string>
 	<string name="alerts_smoke">ការជូនដំណឹងផ្សែង</string>
 	<string name="alerts_smoke_detail">ជូនដំណឹងប្រសិនបើឧបករណ៍ណាមួយរាយការណ៍ថារកឃើញផ្សែង</string>
 	<string name="alerts_smoke_test_detail">ផ្ញើការជូនដំណឹងពិតប្រាកដ (មានសំឡេង ប្រសិនបើបានបើកខាងលើ) ដោយប្រើតក្កវិជ្ជាដូចគ្នាទាំងស្រុងនឹងការជូនដំណឹងផ្សែងពិត – ជាវិធីល្អដើម្បីបញ្ជាក់ថាវាពិតជានឹងទាក់ទាញការយកចិត្តទុកដាក់របស់អ្នក មុនពេលអ្នកត្រូវការវា</string>
@@ -54,6 +55,9 @@
 	<string name="backup_wrong_password">ពាក្យសម្ងាត់ខុស ឬឯកសារខូច</string>
 	<string name="battery_channel">ការជូនដំណឹងថ្មខ្សោយ</string>
 	<string name="battery_channel_desc">ជូនដំណឹងនៅពេលកម្រិតថ្មរបស់ឧបករណ៍ធ្លាក់ចុះទាប</string>
+	<string name="battery_critical_channel">ការជូនដំណឹងថ្មបន្ទាន់</string>
+	<string name="battery_critical_text">សូមសាកថ្មឥឡូវនេះ – ការអស់ថ្មទាំងស្រុងអាចធ្វើឱ្យថ្មអាល់កាឡាំងដែលអាចសាកបានខូចជារៀងរហូត</string>
+	<string name="battery_critical_title">ថ្ម %1$s ខ្សោយខ្លាំង (%2$d%%)</string>
 	<string name="battery_notif_test_text">នេះជារូបរាងនៃការជូនដំណឹងថ្មខ្សោយ</string>
 	<string name="battery_notif_text">ថ្មជិតអស់ហើយ – ចុចដើម្បីបើក %1$s</string>
 	<string name="battery_notif_text_percent">ថ្មនៅសល់ %1$d%% – ចុចដើម្បីបើក %2$s</string>
@@ -170,9 +174,12 @@
 	<string name="home_add_panel_to">បន្ថែមផ្ទាំងទៅ %1$s</string>
 	<string name="home_add_tile_to">បន្ថែមប្រឡោះទៅ %1$s</string>
 	<string name="home_another_group">ក្រុមផ្សេងទៀត</string>
+	<string name="home_battery_type_alkaline">ថ្មអាល់កាឡាំងដែលអាចសាកបាន</string>
+	<string name="home_battery_type_alkaline_detail" formatted="false">ប្រសិនបើអស់ថ្មទាំងស្រុង វាអាចនឹងសាកមិនចូលទៀតឡើយ។ ជូនដំណឹងនៅ 20% ឬតិចជាងនេះ បន្ទាប់មកផ្ញើការជូនដំណឹងបន្ទាន់ និងបង្ហាញផ្ទាំងលេចឡើងនៅ 10% ឬតិចជាងនេះ</string>
 	<string name="home_battery_type_cluster">ប្រភេទថ្មសម្រាប់ %1$s</string>
 	<string name="home_battery_type_nimh">ថ្ម NiMH ដែលអាចសាកបាន</string>
 	<string name="home_battery_type_nimh_detail" formatted="false">NiMH ដំណើរការនៅវ៉ុលទាបជាងអាល់កាឡាំង ឬលីចូម ដូច្នេះឧបករណ៍ចាប់សញ្ញារាយការណ៍ថាវាស្ទើរតែអស់ ទោះបីជាបានសាកពេញក៏ដោយ។ ជូនដំណឹងនៅក្រោម 5% ជំនួសឱ្យ 20% ឬតិចជាងនេះ</string>
+	<string name="home_battery_type_standard">ថ្មធម្មតា</string>
 	<string name="home_battery_type_title">ប្រភេទថ្មសម្រាប់ ‘%1$s’</string>
 	<string name="home_change_topic_broad_warning">ផ្ទាំងនៃចង្កោមនេះមិនចែករំលែកប្រធានបទឧបករណ៍ស្អាតតែមួយទាំងអស់ទេ មានតែដែនឈ្មោះទទេនោះប៉ុណ្ណោះ – ប្រហែលជាផ្ទាំងមិនត្រូវគ្នាមួយចំនួន ជាជាងឧបករណ៍ពិតតែមួយ។ ការផ្លាស់ទីវាជំនួសតែផ្នែករួមនោះប៉ុណ្ណោះ ដូច្នេះវាប្រហែលជាមិនអនុវត្តតាមរបៀបដែលអ្នករំពឹងទុកទេ។ គួរពិនិត្យផ្ទាំងនៃចង្កោមនេះម្ដងមួយៗជាមុនសិន</string>
 	<string name="home_change_topic_cluster">ផ្លាស់ប្ដូរប្រធានបទសម្រាប់ %1$s</string>
@@ -338,7 +345,7 @@
 	<string name="protocol_ws">WS – Web Sockets</string>
 	<string name="protocol_wss">WSS – Web Sockets Secure</string>
 	<string name="retain_warning_dont_show">កុំបង្ហាញម្ដងទៀត</string>
-	<string name="retain_warning_text">Zigbee2MQTT មិនរក្សាទុកឧបករណ៍ចាប់សញ្ញាទាំងនេះទេ ដូច្នេះការជូនដំណឹងសីតុណ្ហភាពរបស់វាមិនអាចពិនិត្យបានពេលកម្មវិធីបិទ៖\n\n%1$s\n\nបើក retain សម្រាប់វានៅក្នុង Zigbee2MQTT ឬបើក %2$s នៅក្នុងការកំណត់។</string>
+	<string name="retain_warning_text">Zigbee2MQTT មិនរក្សាទុកឧបករណ៍ចាប់សញ្ញាទាំងនេះទេ ដូច្នេះការជូនដំណឹងសីតុណ្ហភាព និងថ្មរបស់វាមិនអាចពិនិត្យបានពេលកម្មវិធីបិទ៖\n\n%1$s\n\nបើក retain សម្រាប់វានៅក្នុង Zigbee2MQTT ឬបើក %2$s នៅក្នុងការកំណត់។</string>
 	<string name="retain_warning_title">Retain ត្រូវបានបិទ</string>
 	<string name="settings_about">អំពី</string>
 	<string name="settings_about_tagline">%1$s – គ្មានពពក គ្មានគណនី គ្មានការចាក់សោ</string>
@@ -372,7 +379,7 @@
 		<item quantity="other">បានលុបផ្ទាំង %1$d</item>
 	</plurals>
 	<string name="settings_periodic_checks">ការពិនិត្យតាមកាលកំណត់</string>
-	<string name="settings_periodic_checks_detail">ពេល %1$s បិទ ពិនិត្យការជូនដំណឹងសីតុណ្ហភាពប្រហែលរៀងរាល់ 15 នាទី – ត្រូវការបើក retain នៅក្នុង Zigbee2MQTT</string>
+	<string name="settings_periodic_checks_detail">ពេល %1$s បិទ ពិនិត្យការជូនដំណឹងសីតុណ្ហភាព និងថ្មប្រហែលរៀងរាល់ 15 នាទី – ត្រូវការបើក retain នៅក្នុង Zigbee2MQTT</string>
 	<string name="settings_tile_width">ទទឹងប្រឡោះ &amp; ចង្កោម</string>
 	<string name="settings_tile_width_detail">ប្រឡោះ (និងកាតចង្កោម ទទឹង 3 ប្រឡោះ) អាចរីកធំបានប៉ុណ្ណា រហូតដល់ពេញអេក្រង់ – បច្ចុប្បន្ន %1$ddp</string>
 	<string name="settings_lock_layout">ចាក់សោប្លង់</string>

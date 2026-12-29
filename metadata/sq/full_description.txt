@@ -6,7 +6,7 @@ Paneli
 • Çelësat tregojnë gjendjen e vërtetë të pajisjes, jo vetëm komandën e fundit të dërguar.
 • Sensorët e pranisë dhe të zënies shfaqen si "U zbulua" ose "E lirë".
 • Tërhiqni dhe lëshoni për të rirenditur grupet, grumbujt dhe pllakat, me mundësi zhbërjeje. "Kyç paraqitjen" (aktiv si parazgjedhje) parandalon lëvizjet aksidentale.
-• Grumbujt marrin një kornizë kur një pajisje nuk ka raportuar për më shumë se një orë (e kuqe), ka bateri të dobët (blu) ose sinjal të dobët Zigbee (e verdhë). Grumbujt me bateri të rimbushshme NiMH konsiderohen të dobët vetëm në 5%.
+• Grumbujt marrin një kornizë kur një pajisje nuk ka raportuar për më shumë se një orë (e kuqe), ka bateri të dobët (blu) ose sinjal të dobët Zigbee (e verdhë). Grumbujt me bateri të rimbushshme NiMH konsiderohen të dobët vetëm në 5%. Bateritë alkaline të rimbushshme marrin edhe një sinjalizim kritik në 10%, sepse shkarkimi i plotë mund t'i dëmtojë.
 • Një menu filtrash shfaq vetëm pajisjet me bateri ose sinjal të dobët, ose sensorët e lagështisë nën ose mbi intervalin e tyre ideal.
 • Funksionon në telefona dhe Android TV.
 

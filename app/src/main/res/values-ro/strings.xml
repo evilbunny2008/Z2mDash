@@ -3,6 +3,7 @@
 	<string name="add_group_create">Creează</string>
 	<string name="add_group_name">Numele grupului</string>
 	<string name="add_group_title">Adaugă grup</string>
+	<string name="alerts_alkaline">Alerte pentru baterii alcaline reîncărcabile</string>
 	<string name="alerts_allow">Permite</string>
 	<string name="alerts_battery">Alerte de baterie descărcată</string>
 	<string name="alerts_battery_detail" formatted="false">Anunță când un dispozitiv raportează un nivel al bateriei de 20% sau mai puțin</string>
@@ -11,7 +12,7 @@
 	<string name="alerts_notifications_off_detail">Alertele nu pot fi afișate până când %1$s nu are permisiunea de a posta notificări</string>
 	<string name="alerts_open_settings">Setări</string>
 	<string name="alerts_retain_off">Unii senzori nu sunt reținuți</string>
-	<string name="alerts_retain_off_detail">Zigbee2MQTT nu reține %1$s, așa că alertele lor de temperatură nu pot fi verificate cât timp aplicația este închisă – activează retain pentru ei în Zigbee2MQTT</string>
+	<string name="alerts_retain_off_detail">Zigbee2MQTT nu reține %1$s, așa că alertele lor de temperatură și baterie nu pot fi verificate cât timp aplicația este închisă – activează retain pentru ei în Zigbee2MQTT</string>
 	<string name="alerts_smoke">Alerte de fum</string>
 	<string name="alerts_smoke_detail">Anunță dacă un dispozitiv raportează fum detectat</string>
 	<string name="alerts_smoke_test_detail">Trimite o notificare reală (cu sunet, dacă este activat mai sus) folosind exact aceeași logică precum o alertă reală de fum – o metodă bună de a confirma că îți va atrage cu adevărat atenția înainte să ai nevoie de ea</string>
@@ -54,6 +55,9 @@
 	<string name="backup_wrong_password">Parolă greșită sau fișierul este deteriorat</string>
 	<string name="battery_channel">Alerte de baterie descărcată</string>
 	<string name="battery_channel_desc">Alerte când nivelul bateriei unui dispozitiv scade</string>
+	<string name="battery_critical_channel">Alerte critice de baterie</string>
+	<string name="battery_critical_text">Reîncarcă bateriile acum – descărcarea completă poate distruge definitiv bateriile alcaline reîncărcabile</string>
+	<string name="battery_critical_title">%1$s: baterie la nivel critic (%2$d%%)</string>
 	<string name="battery_notif_test_text">Așa arată o notificare de baterie descărcată</string>
 	<string name="battery_notif_text">Bateria se descarcă – atinge pentru a deschide %1$s</string>
 	<string name="battery_notif_text_percent">Baterie la %1$d%% – atinge pentru a deschide %2$s</string>
@@ -180,9 +184,12 @@
 	<string name="home_add_panel_to">Adaugă panou în %1$s</string>
 	<string name="home_add_tile_to">Adaugă dală în %1$s</string>
 	<string name="home_another_group">alt grup</string>
+	<string name="home_battery_type_alkaline">Baterii alcaline reîncărcabile</string>
+	<string name="home_battery_type_alkaline_detail" formatted="false">Dacă se descarcă de tot, s–ar putea să nu se mai încarce niciodată. Avertizează la 20% sau mai puțin, apoi trimite o alertă critică și afișează o fereastră pop–up la 10% sau mai puțin</string>
 	<string name="home_battery_type_cluster">Tipul bateriei pentru %1$s</string>
 	<string name="home_battery_type_nimh">Acumulatori NiMH reîncărcabili</string>
 	<string name="home_battery_type_nimh_detail" formatted="false">NiMH funcționează la o tensiune mai mică decât bateriile alcaline sau cu litiu, așa că senzorii le arată aproape descărcate chiar și încărcate. Avertizează la 5% sau mai puțin în loc de 20%</string>
+	<string name="home_battery_type_standard">Baterii standard</string>
 	<string name="home_battery_type_title">Tipul bateriei pentru „%1$s”</string>
 	<string name="home_change_topic_broad_warning">Panourile acestui cluster nu au toate un singur topic de dispozitiv clar, ci doar acel spațiu de nume general – probabil câteva panouri nepotrivite, nu un singur dispozitiv real. Mutarea înlocuiește doar acea parte comună, deci s–ar putea să nu funcționeze cum te aștepți. Merită să verifici mai întâi panourile acestui cluster individual</string>
 	<string name="home_change_topic_cluster">Schimbă topicul pentru %1$s</string>
@@ -354,7 +361,7 @@
 	<string name="protocol_ws">WS – Web Sockets</string>
 	<string name="protocol_wss">WSS – Web Sockets Secure</string>
 	<string name="retain_warning_dont_show">Nu mai afișa</string>
-	<string name="retain_warning_text">Zigbee2MQTT nu reține acești senzori, așa că alertele lor de temperatură nu pot fi verificate cât timp aplicația este închisă:\n\n%1$s\n\nActivează retain pentru ei în Zigbee2MQTT sau activează %2$s în Setări.</string>
+	<string name="retain_warning_text">Zigbee2MQTT nu reține acești senzori, așa că alertele lor de temperatură și baterie nu pot fi verificate cât timp aplicația este închisă:\n\n%1$s\n\nActivează retain pentru ei în Zigbee2MQTT sau activează %2$s în Setări.</string>
 	<string name="retain_warning_title">Retain este dezactivat</string>
 	<string name="settings_about">Despre</string>
 	<string name="settings_about_tagline">%1$s – fără cloud, fără cont, fără dependență</string>
@@ -398,7 +405,7 @@
 		<item quantity="other">%1$d de panouri eliminate</item>
 	</plurals>
 	<string name="settings_periodic_checks">Verificări periodice</string>
-	<string name="settings_periodic_checks_detail">Cât timp %1$s este dezactivat, verifică alertele de temperatură aproximativ la fiecare 15 minute – necesită retain activat în Zigbee2MQTT</string>
+	<string name="settings_periodic_checks_detail">Cât timp %1$s este dezactivat, verifică alertele de temperatură și baterie aproximativ la fiecare 15 minute – necesită retain activat în Zigbee2MQTT</string>
 	<string name="settings_tile_width">Lățimea dalelor și clusterelor</string>
 	<string name="settings_tile_width_detail">Cât de late pot deveni dalele (și deci cardurile de cluster, late de 3 dale), până la umplerea ecranului – acum %1$ddp</string>
 	<string name="settings_lock_layout">Blochează aspectul</string>

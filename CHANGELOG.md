@@ -650,18 +650,35 @@ first appeared in `app/build.gradle.kts` (or when its changelog was added).
 
 - Wind direction compass points are now translated, e.g. "NO" in German or "北東" in Japanese.
 
-## 0.0.159 (versionCode 159)
+## 0.0.159 (versionCode 159) – 2026-12-26
 
 - Topic and JSON field suggestions now list every match instead of only the first 8, so e.g. a weather station's wind topics no longer stay hidden until more is typed.
 
-## 0.0.160 (versionCode 160)
+## 0.0.160 (versionCode 160) – 2026-12-26
 
 - New RAIN tile icon (an umbrella). Rain fields now pick it automatically, with mm (or mm/h for a rain rate) and one decimal place.
 
-## 0.0.161 (versionCode 161)
+## 0.0.161 (versionCode 161) – 2026-12-26
 
 - Saving a new or edited tile now scrolls back to its own cluster, instead of the top of its group.
 
-## 0.0.162 (versionCode 162)
+## 0.0.162 (versionCode 162) – 2026-12-26
 
 - Dragging tiles within a cluster no longer makes the cluster jump between the top and bottom of its group, on this phone or on others sharing the broker.
+
+## 0.0.163 (versionCode 163)
+
+- Clusters can now be marked as running on rechargeable alkaline batteries (tap the cluster's battery icon). As going flat can ruin them, they get a critical alert and an in-app popup at 10%, on top of the usual warning at 20%.
+
+## 0.0.164 (versionCode 164)
+
+- The 15-minute background check now covers batteries too, so rechargeable alkaline batteries running low are caught while the app is closed (needs retain turned on in Zigbee2MQTT).
+- Critical alerts for rechargeable alkaline batteries now have their own switch and test button in the Alarm/Alert settings.
+
+## 0.0.165 (versionCode 165)
+
+- The Rechargeable Alkaline Alerts switch now covers both the usual warning at 20% and the critical alert at 10%, whether or not Low Battery Alerts is on.
+
+## 0.0.166 (versionCode 166)
+
+- No user-facing changes - the README and store description now cover rechargeable alkaline batteries.

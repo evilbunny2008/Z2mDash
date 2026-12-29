@@ -3,6 +3,7 @@
 	<string name="add_group_create">Стварыць</string>
 	<string name="add_group_name">Назва групы</string>
 	<string name="add_group_title">Дадаць групу</string>
+	<string name="alerts_alkaline">Папярэджанні пра шчолачныя акумулятары</string>
 	<string name="alerts_allow">Дазволіць</string>
 	<string name="alerts_battery">Папярэджанні пра нізкі зарад</string>
 	<string name="alerts_battery_detail" formatted="false">Апавяшчаць, калі любая прылада паведамляе пра зарад батарэі 20% або ніжэй</string>
@@ -11,7 +12,7 @@
 	<string name="alerts_notifications_off_detail">Папярэджанні не могуць паказвацца, пакуль %1$s не дазволена публікаваць апавяшчэнні</string>
 	<string name="alerts_open_settings">Налады</string>
 	<string name="alerts_retain_off">Некаторыя датчыкі не захоўваюцца</string>
-	<string name="alerts_retain_off_detail">Zigbee2MQTT не захоўвае %1$s, таму іх тэмпературныя абвесткі нельга праверыць, пакуль праграма закрыта – уключыце для іх retain у Zigbee2MQTT</string>
+	<string name="alerts_retain_off_detail">Zigbee2MQTT не захоўвае %1$s, таму іх абвесткі пра тэмпературу і зарад нельга праверыць, пакуль праграма закрыта – уключыце для іх retain у Zigbee2MQTT</string>
 	<string name="alerts_smoke">Папярэджанні пра дым</string>
 	<string name="alerts_smoke_detail">Апавяшчаць, калі любая прылада выявіла дым</string>
 	<string name="alerts_smoke_test_detail">Адпраўляе сапраўднае апавяшчэнне (з гукам, калі ён уключаны вышэй) з той жа логікай, што і сапраўднае папярэджанне пра дым – добры спосаб пераканацца, што яно сапраўды прыцягне вашу ўвагу, перш чым гэта спатрэбіцца</string>
@@ -54,6 +55,9 @@
 	<string name="backup_wrong_password">Няправільны пароль, або файл пашкоджаны</string>
 	<string name="battery_channel">Папярэджанні пра нізкі зарад</string>
 	<string name="battery_channel_desc">Папярэджвае, калі паказанне зараду батарэі прылады становіцца нізкім</string>
+	<string name="battery_critical_channel">Крытычныя папярэджанні пра зарад</string>
+	<string name="battery_critical_text">Зарадзіце батарэі зараз – поўная разрадка можа назаўсёды сапсаваць шчолачныя акумулятары</string>
+	<string name="battery_critical_title">%1$s: крытычны зарад (%2$d%%)</string>
 	<string name="battery_notif_test_text">Вось як выглядае апавяшчэнне пра нізкі зарад</string>
 	<string name="battery_notif_text">Батарэя разраджаецца – націсніце, каб адкрыць %1$s</string>
 	<string name="battery_notif_text_percent">Зарад батарэі %1$d%% – націсніце, каб адкрыць %2$s</string>
@@ -185,9 +189,12 @@
 	<string name="home_add_panel_to">Дадаць панэль у %1$s</string>
 	<string name="home_add_tile_to">Дадаць плітку ў %1$s</string>
 	<string name="home_another_group">іншая група</string>
+	<string name="home_battery_type_alkaline">Шчолачныя акумулятары</string>
+	<string name="home_battery_type_alkaline_detail" formatted="false">Пасля поўнай разрадкі яны могуць больш ніколі не зарадзіцца. Папярэджвае пры 20% або менш, а пры 10% або менш адпраўляе крытычнае апавяшчэнне і паказвае ўсплывальнае акно</string>
 	<string name="home_battery_type_cluster">Тып батарэі для %1$s</string>
 	<string name="home_battery_type_nimh">Акумулятары NiMH</string>
 	<string name="home_battery_type_nimh_detail" formatted="false">NiMH працуюць пры ніжэйшым напружанні, чым шчолачныя або літыевыя, таму датчыкі паказваюць іх амаль разраджанымі нават пры зарадзе. Папярэджвае ніжэй за 5% замест 20% або менш</string>
+	<string name="home_battery_type_standard">Звычайныя батарэі</string>
 	<string name="home_battery_type_title">Тып батарэі для ‘%1$s’</string>
 	<string name="home_change_topic_broad_warning">Панэлі гэтага кластара не маюць адной агульнай чыстай тэмы прылады, толькі голую прастору імёнаў – хутчэй за ўсё, гэта некалькі неадпаведных панэляў, а не адна сапраўдная прылада. Перамяшчэнне замяняе толькі гэтую агульную частку, таму можа спрацаваць не так, як вы чакаеце. Варта спачатку праверыць панэлі гэтага кластара паасобку</string>
 	<string name="home_change_topic_cluster">Змяніць тэму для %1$s</string>
@@ -362,7 +369,7 @@
 	<string name="protocol_ws">WS – Web Sockets</string>
 	<string name="protocol_wss">WSS – Web Sockets Secure</string>
 	<string name="retain_warning_dont_show">Больш не паказваць</string>
-	<string name="retain_warning_text">Zigbee2MQTT не захоўвае гэтыя датчыкі, таму іх тэмпературныя абвесткі нельга праверыць, пакуль праграма закрыта:\n\n%1$s\n\nУключыце для іх retain у Zigbee2MQTT або ўключыце «%2$s» у Наладах.</string>
+	<string name="retain_warning_text">Zigbee2MQTT не захоўвае гэтыя датчыкі, таму іх абвесткі пра тэмпературу і зарад нельга праверыць, пакуль праграма закрыта:\n\n%1$s\n\nУключыце для іх retain у Zigbee2MQTT або ўключыце «%2$s» у Наладах.</string>
 	<string name="retain_warning_title">Retain выключаны</string>
 	<string name="settings_about">Пра праграму</string>
 	<string name="settings_about_tagline">%1$s – без воблака, без уліковага запісу, без прывязкі</string>
@@ -411,7 +418,7 @@
 		<item quantity="other">Выдалена %1$d панэлі</item>
 	</plurals>
 	<string name="settings_periodic_checks">Перыядычныя праверкі</string>
-	<string name="settings_periodic_checks_detail">Калі «%1$s» выключана, правяраць тэмпературныя абвесткі прыкладна кожныя 15 хвілін – патрабуецца ўключаны retain у Zigbee2MQTT</string>
+	<string name="settings_periodic_checks_detail">Калі «%1$s» выключана, правяраць абвесткі пра тэмпературу і зарад прыкладна кожныя 15 хвілін – патрабуецца ўключаны retain у Zigbee2MQTT</string>
 	<string name="settings_tile_width">Шырыня плітак &amp; кластараў</string>
 	<string name="settings_tile_width_detail">Наколькі шырокімі могуць быць пліткі (а значыць, і карткі кластараў шырынёй 3 пліткі), аж да запаўнення экрана – зараз %1$ddp</string>
 	<string name="settings_lock_layout">Заблакіраваць размяшчэнне</string>

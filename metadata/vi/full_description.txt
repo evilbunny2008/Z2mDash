@@ -6,7 +6,7 @@ Bảng điều khiển
 • Công tắc hiển thị trạng thái thực của thiết bị, không chỉ lệnh cuối cùng đã gửi.
 • Cảm biến hiện diện và chiếm chỗ hiển thị là "Đã phát hiện" hoặc "Không có người".
 • Kéo và thả để sắp xếp lại nhóm, cụm và ô, có thể hoàn tác. "Khóa bố cục" (bật theo mặc định) ngăn di chuyển nhầm.
-• Cụm được viền khi thiết bị không báo cáo hơn một giờ (đỏ), pin yếu (xanh dương) hoặc tín hiệu Zigbee yếu (vàng). Cụm dùng pin sạc NiMH chỉ bị tính là yếu khi còn 5%.
+• Cụm được viền khi thiết bị không báo cáo hơn một giờ (đỏ), pin yếu (xanh dương) hoặc tín hiệu Zigbee yếu (vàng). Cụm dùng pin sạc NiMH chỉ bị tính là yếu khi còn 5%. Pin kiềm sạc lại được còn có cảnh báo nghiêm trọng ở mức 10%, vì để cạn hoàn toàn có thể làm hỏng pin.
 • Menu bộ lọc chỉ hiển thị thiết bị pin yếu hoặc tín hiệu yếu, hoặc cảm biến độ ẩm dưới hay trên khoảng lý tưởng.
 • Hoạt động trên điện thoại và Android TV.
 

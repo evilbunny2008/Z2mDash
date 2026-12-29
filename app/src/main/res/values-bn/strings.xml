@@ -3,6 +3,7 @@
 	<string name="add_group_create">তৈরি করুন</string>
 	<string name="add_group_name">গ্রুপের নাম</string>
 	<string name="add_group_title">গ্রুপ যোগ করুন</string>
+	<string name="alerts_alkaline">রিচার্জেবল অ্যালকালাইন সতর্কতা</string>
 	<string name="alerts_allow">অনুমতি দিন</string>
 	<string name="alerts_battery">কম ব্যাটারি সতর্কতা</string>
 	<string name="alerts_battery_detail" formatted="false">যখন যেকোন ডিভাইসে 20% বা তার নিচে ব্যাটারি লেভেলের রিপোর্ট করা হয় তখন অবহিত করুন</string>
@@ -11,7 +12,7 @@
 	<string name="alerts_notifications_off_detail">%1$s কে বিজ্ঞপ্তি পোস্ট করার অনুমতি না দেওয়া পর্যন্ত সতর্কতা দেখানো যাবে না</string>
 	<string name="alerts_open_settings">সেটিংস</string>
 	<string name="alerts_retain_off">কিছু সেন্সর ধরে রাখা হচ্ছে না</string>
-	<string name="alerts_retain_off_detail">Zigbee2MQTT %1$s ধরে রাখছে না, তাই অ্যাপ বন্ধ থাকাকালীন এদের তাপমাত্রা সতর্কতা পরীক্ষা করা যাবে না – Zigbee2MQTT-এ এদের জন্য retain চালু করুন</string>
+	<string name="alerts_retain_off_detail">Zigbee2MQTT %1$s ধরে রাখছে না, তাই অ্যাপ বন্ধ থাকাকালীন এদের তাপমাত্রা ও ব্যাটারি সতর্কতা পরীক্ষা করা যাবে না – Zigbee2MQTT-এ এদের জন্য retain চালু করুন</string>
 	<string name="alerts_smoke">ধোঁয়া সতর্কতা</string>
 	<string name="alerts_smoke_detail">কোনো ডিভাইসে ধোঁয়া ধরা পড়লে তা জানান</string>
 	<string name="alerts_smoke_test_detail">প্রকৃত ধোঁয়া সতর্কতার মতো একই যুক্তি ব্যবহার করে একটি বাস্তব বিজ্ঞপ্তি (শব্দ সহ, যদি উপরে সক্ষম করা থাকে) ফায়ার করে – এটি নিশ্চিত করার একটি ভাল উপায় যে এটি আপনার প্রয়োজনের আগে আপনার মনোযোগ আকর্ষণ করবে।</string>
@@ -54,6 +55,9 @@
 	<string name="backup_wrong_password">ভুল পাসওয়ার্ড, বা ফাইল দূষিত হয়</string>
 	<string name="battery_channel">কম ব্যাটারি সতর্কতা</string>
 	<string name="battery_channel_desc">কোনো ডিভাইসের ব্যাটারি রিডিং কম হলে সতর্কতা</string>
+	<string name="battery_critical_channel">জরুরি ব্যাটারি সতর্কতা</string>
+	<string name="battery_critical_text">এখনই ব্যাটারি রিচার্জ করুন – পুরোপুরি শেষ হলে রিচার্জেবল অ্যালকালাইন ব্যাটারি চিরতরে নষ্ট হতে পারে</string>
+	<string name="battery_critical_title">%1$s ব্যাটারি অত্যন্ত কম (%2$d%%)</string>
 	<string name="battery_notif_test_text">এটি একটি কম ব্যাটারি বিজ্ঞপ্তি মত দেখায় কি</string>
 	<string name="battery_notif_text">ব্যাটারি কম চলছে – %1$s খুলতে আলতো চাপুন</string>
 	<string name="battery_notif_text_percent">ব্যাটারি %1$d%% – %2$s খুলতে আলতো চাপুন</string>
@@ -175,9 +179,12 @@
 	<string name="home_add_panel_to">%1$s এ প্যানেল যোগ করুন</string>
 	<string name="home_add_tile_to">%1$s এ টাইল যোগ করুন</string>
 	<string name="home_another_group">অন্য গ্রুপ</string>
+	<string name="home_battery_type_alkaline">রিচার্জেবল অ্যালকালাইন ব্যাটারি</string>
+	<string name="home_battery_type_alkaline_detail" formatted="false">পুরোপুরি শেষ হয়ে গেলে এগুলো আর কখনও চার্জ নাও হতে পারে। 20% বা তার কম হলে সতর্ক করে, তারপর 10% বা তার কম হলে জরুরি সতর্কতা পাঠায় ও পপআপ দেখায়</string>
 	<string name="home_battery_type_cluster">%1$s এর ব্যাটারির ধরন</string>
 	<string name="home_battery_type_nimh">রিচার্জেবল NiMH ব্যাটারি</string>
 	<string name="home_battery_type_nimh_detail" formatted="false">NiMH অ্যালকালাইন বা লিথিয়ামের চেয়ে কম ভোল্টেজে চলে, তাই চার্জ থাকলেও সেন্সর প্রায় খালি দেখায়। 20% এর বদলে 5% বা তার কম হলে সতর্ক করে</string>
+	<string name="home_battery_type_standard">সাধারণ ব্যাটারি</string>
 	<string name="home_battery_type_title">‘%1$s’ এর ব্যাটারির ধরন</string>
 	<string name="home_change_topic_broad_warning">এই ক্লাস্টারের প্যানেলগুলি সমস্ত একটি পরিষ্কার ডিভাইসের বিষয় ভাগ করে না, শুধুমাত্র সেই খালি নামস্থান – সম্ভবত একটি বাস্তব ডিভাইসের পরিবর্তে কয়েকটি অমিল প্যানেল। এটি সরানো শুধুমাত্র সেই ভাগ করা অংশটিকে প্রতিস্থাপন করে, তাই এটি আপনার প্রত্যাশা অনুযায়ী প্রয়োগ নাও হতে পারে। প্রথমে পৃথকভাবে এই ক্লাস্টারের প্যানেলগুলি পরীক্ষা করা মূল্যবান৷</string>
 	<string name="home_change_topic_cluster">%1$s এর জন্য বিষয় পরিবর্তন করুন</string>
@@ -346,7 +353,7 @@
 	<string name="protocol_ws">WS – ওয়েব সকেট</string>
 	<string name="protocol_wss">WSS – ওয়েব সকেট নিরাপদ</string>
 	<string name="retain_warning_dont_show">আর দেখাবেন না</string>
-	<string name="retain_warning_text">Zigbee2MQTT এই সেন্সরগুলো ধরে রাখছে না, তাই অ্যাপ বন্ধ থাকাকালীন এদের তাপমাত্রা সতর্কতা পরীক্ষা করা যাবে না:\n\n%1$s\n\nZigbee2MQTT-এ এদের জন্য retain চালু করুন, অথবা সেটিংসে %2$s চালু করুন।</string>
+	<string name="retain_warning_text">Zigbee2MQTT এই সেন্সরগুলো ধরে রাখছে না, তাই অ্যাপ বন্ধ থাকাকালীন এদের তাপমাত্রা ও ব্যাটারি সতর্কতা পরীক্ষা করা যাবে না:\n\n%1$s\n\nZigbee2MQTT-এ এদের জন্য retain চালু করুন, অথবা সেটিংসে %2$s চালু করুন।</string>
 	<string name="retain_warning_title">Retain বন্ধ আছে</string>
 	<string name="settings_about">সম্পর্কে</string>
 	<string name="settings_about_tagline">%1$s – কোনো ক্লাউড নেই, কোনো অ্যাকাউন্ট নেই, কোনো লক–ইন নেই৷</string>
@@ -385,7 +392,7 @@
 		<item quantity="other">%1$dটি প্যানেল সরানো হয়েছে৷</item>
 	</plurals>
 	<string name="settings_periodic_checks">পর্যায়ক্রমিক পরীক্ষা</string>
-	<string name="settings_periodic_checks_detail">%1$s বন্ধ থাকাকালীন, প্রায় প্রতি ১৫ মিনিটে তাপমাত্রা সতর্কতা পরীক্ষা করুন – Zigbee2MQTT-এ retain চালু থাকা প্রয়োজন</string>
+	<string name="settings_periodic_checks_detail">%1$s বন্ধ থাকাকালীন, প্রায় প্রতি ১৫ মিনিটে তাপমাত্রা ও ব্যাটারি সতর্কতা পরীক্ষা করুন – Zigbee2MQTT-এ retain চালু থাকা প্রয়োজন</string>
 	<string name="settings_tile_width">টাইল ও ক্লাস্টারের প্রস্থ</string>
 	<string name="settings_tile_width_detail">কতটা চওড়া টাইলস (এবং ক্লাস্টার কার্ড, ৩টি টাইল চওড়া) স্ক্রীন ফিলিং পর্যন্ত বাড়তে পারে – বর্তমানে %1$ddp</string>
 	<string name="settings_lock_layout">লেআউট লক করুন</string>

@@ -6,7 +6,7 @@ Panelis
 • Slēdži rāda ierīces patieso stāvokli, nevis tikai pēdējo nosūtīto komandu.
 • Klātbūtnes un aizņemtības sensori tiek rādīti kā "Konstatēts" vai "Brīvs".
 • Velciet un nometiet, lai pārkārtotu grupas, klasterus un flīzes, ar atsaukšanas iespēju. "Bloķēt izkārtojumu" (pēc noklusējuma ieslēgts) novērš nejaušu pārvietošanu.
-• Klasteris iegūst apmali, kad ierīce nav ziņojusi ilgāk par stundu (sarkana), tai ir zems akumulators (zila) vai vājš Zigbee signāls (dzeltena). Klasteri ar uzlādējamiem NiMH akumulatoriem tiek uzskatīti par izlādētiem tikai pie 5%.
+• Klasteris iegūst apmali, kad ierīce nav ziņojusi ilgāk par stundu (sarkana), tai ir zems akumulators (zila) vai vājš Zigbee signāls (dzeltena). Klasteri ar uzlādējamiem NiMH akumulatoriem tiek uzskatīti par izlādētiem tikai pie 5%. Uzlādējamām sārma baterijām pie 10% ir arī kritisks brīdinājums, jo pilnīga izlāde var tās sabojāt.
 • Filtru izvēlne rāda tikai ierīces ar zemu akumulatoru vai vāju signālu, vai mitruma sensorus zem vai virs to ideālā diapazona.
 • Darbojas tālruņos un Android TV.
 

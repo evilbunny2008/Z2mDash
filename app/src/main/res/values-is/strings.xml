@@ -3,6 +3,7 @@
 	<string name="add_group_create">Búa til</string>
 	<string name="add_group_name">Heiti hóps</string>
 	<string name="add_group_title">Bæta við hópi</string>
+	<string name="alerts_alkaline">Viðvaranir um endurhlaðanlegar alkalín–rafhlöður</string>
 	<string name="alerts_allow">Leyfa</string>
 	<string name="alerts_battery">Viðvaranir um lága rafhlöðu</string>
 	<string name="alerts_battery_detail" formatted="false">Láta vita þegar eitthvert tæki tilkynnir rafhlöðustöðu 20% eða lægri</string>
@@ -11,7 +12,7 @@
 	<string name="alerts_notifications_off_detail">Ekki er hægt að birta viðvaranir fyrr en %1$s fær leyfi til að birta tilkynningar</string>
 	<string name="alerts_open_settings">Stillingar</string>
 	<string name="alerts_retain_off">Sumir skynjarar eru ekki geymdir</string>
-	<string name="alerts_retain_off_detail">Zigbee2MQTT geymir ekki %1$s, svo ekki er hægt að athuga hitaviðvaranir þeirra meðan appið er lokað – kveiktu á retain fyrir þá í Zigbee2MQTT</string>
+	<string name="alerts_retain_off_detail">Zigbee2MQTT geymir ekki %1$s, svo ekki er hægt að athuga hita– og rafhlöðuviðvaranir þeirra meðan appið er lokað – kveiktu á retain fyrir þá í Zigbee2MQTT</string>
 	<string name="alerts_smoke">Reykviðvaranir</string>
 	<string name="alerts_smoke_detail">Láta vita ef eitthvert tæki greinir reyk</string>
 	<string name="alerts_smoke_test_detail">Sendir raunverulega tilkynningu (með hljóði, ef kveikt er á því hér að ofan) sem notar nákvæmlega sömu rökfræði og ósvikin reykviðvörun – góð leið til að staðfesta að hún nái í raun athygli þinni áður en þú þarft á henni að halda</string>
@@ -54,6 +55,9 @@
 	<string name="backup_wrong_password">Rangt lykilorð, eða skráin er skemmd</string>
 	<string name="battery_channel">Viðvaranir um lága rafhlöðu</string>
 	<string name="battery_channel_desc">Varar við þegar rafhlöðustaða tækis lækkar</string>
+	<string name="battery_critical_channel">Alvarlegar rafhlöðuviðvaranir</string>
+	<string name="battery_critical_text">Hladdu rafhlöðurnar núna – full tæming getur eyðilagt endurhlaðanlegar alkalín–rafhlöður varanlega</string>
+	<string name="battery_critical_title">%1$s: rafhlaða hættulega lág (%2$d%%)</string>
 	<string name="battery_notif_test_text">Svona lítur tilkynning um lága rafhlöðu út</string>
 	<string name="battery_notif_text">Rafhlaðan er að tæmast – ýttu til að opna %1$s</string>
 	<string name="battery_notif_text_percent">Rafhlaða í %1$d%% – ýttu til að opna %2$s</string>
@@ -175,9 +179,12 @@
 	<string name="home_add_panel_to">Bæta spjaldi við %1$s</string>
 	<string name="home_add_tile_to">Bæta flís við %1$s</string>
 	<string name="home_another_group">annar hópur</string>
+	<string name="home_battery_type_alkaline">Endurhlaðanlegar alkalín–rafhlöður</string>
+	<string name="home_battery_type_alkaline_detail" formatted="false">Ef þær tæmast alveg gætu þær aldrei hlaðist aftur. Varar við í 20% eða minna, sendir síðan alvarlega viðvörun og sýnir sprettiglugga í 10% eða minna</string>
 	<string name="home_battery_type_cluster">Rafhlöðugerð fyrir %1$s</string>
 	<string name="home_battery_type_nimh">Endurhlaðanlegar NiMH–rafhlöður</string>
 	<string name="home_battery_type_nimh_detail" formatted="false">NiMH vinnur á lægri spennu en alkalín eða litíum, svo skynjarar tilkynna hana nánast tóma jafnvel þegar hún er hlaðin. Varar við undir 5% í stað 20% eða minna</string>
+	<string name="home_battery_type_standard">Venjulegar rafhlöður</string>
 	<string name="home_battery_type_title">Rafhlöðugerð fyrir ‘%1$s’</string>
 	<string name="home_change_topic_broad_warning">Spjöld þessa klasa deila ekki öll einu hreinu tækjaefni, aðeins þessu bera nafnrými – líklega nokkur ósamræmd spjöld frekar en eitt raunverulegt tæki. Að færa hann skiptir aðeins út þessum sameiginlega hluta, svo það gæti ekki virkað eins og þú býst við. Það borgar sig að athuga spjöld þessa klasa hvert fyrir sig fyrst</string>
 	<string name="home_change_topic_cluster">Breyta efni fyrir %1$s</string>
@@ -346,7 +353,7 @@
 	<string name="protocol_ws">WS – Web Sockets</string>
 	<string name="protocol_wss">WSS – Web Sockets Secure</string>
 	<string name="retain_warning_dont_show">Ekki sýna aftur</string>
-	<string name="retain_warning_text">Zigbee2MQTT geymir ekki þessa skynjara, svo ekki er hægt að athuga hitaviðvaranir þeirra meðan appið er lokað:\n\n%1$s\n\nKveiktu á retain fyrir þá í Zigbee2MQTT, eða kveiktu á %2$s í Stillingum.</string>
+	<string name="retain_warning_text">Zigbee2MQTT geymir ekki þessa skynjara, svo ekki er hægt að athuga hita– og rafhlöðuviðvaranir þeirra meðan appið er lokað:\n\n%1$s\n\nKveiktu á retain fyrir þá í Zigbee2MQTT, eða kveiktu á %2$s í Stillingum.</string>
 	<string name="retain_warning_title">Slökkt er á retain</string>
 	<string name="settings_about">Um forritið</string>
 	<string name="settings_about_tagline">%1$s – ekkert ský, enginn reikningur, engin binding</string>
@@ -385,7 +392,7 @@
 		<item quantity="other">%1$d spjöld fjarlægð</item>
 	</plurals>
 	<string name="settings_periodic_checks">Reglulegar athuganir</string>
-	<string name="settings_periodic_checks_detail">Meðan slökkt er á %1$s, athuga hitaviðvaranir um það bil á 15 mínútna fresti – krefst þess að kveikt sé á retain í Zigbee2MQTT</string>
+	<string name="settings_periodic_checks_detail">Meðan slökkt er á %1$s, athuga hita– og rafhlöðuviðvaranir um það bil á 15 mínútna fresti – krefst þess að kveikt sé á retain í Zigbee2MQTT</string>
 	<string name="settings_tile_width">Breidd flísa &amp; klasa</string>
 	<string name="settings_tile_width_detail">Hversu breiðar flísar (og þar með klasaspjöld, 3 flísar á breidd) geta orðið, allt að því að fylla skjáinn – nú %1$ddp</string>
 	<string name="settings_lock_layout">Læsa útliti</string>

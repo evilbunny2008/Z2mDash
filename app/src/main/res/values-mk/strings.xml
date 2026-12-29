@@ -3,6 +3,7 @@
 	<string name="add_group_create">Создај</string>
 	<string name="add_group_name">Име на групата</string>
 	<string name="add_group_title">Додај група</string>
+	<string name="alerts_alkaline">Предупредувања за полнливи алкални батерии</string>
 	<string name="alerts_allow">Дозволи</string>
 	<string name="alerts_battery">Предупредувања за слаба батерија</string>
 	<string name="alerts_battery_detail" formatted="false">Извести кога некој уред ќе пријави ниво на батерија од 20% или пониско</string>
@@ -11,7 +12,7 @@
 	<string name="alerts_notifications_off_detail">Предупредувањата не можат да се прикажат додека на %1$s не му се дозволи да објавува известувања</string>
 	<string name="alerts_open_settings">Поставки</string>
 	<string name="alerts_retain_off">Некои сензори не се задржуваат</string>
-	<string name="alerts_retain_off_detail">Zigbee2MQTT не ги задржува %1$s, па нивните температурни предупредувања не може да се проверуваат додека апликацијата е затворена – вклучете retain за нив во Zigbee2MQTT</string>
+	<string name="alerts_retain_off_detail">Zigbee2MQTT не ги задржува %1$s, па нивните предупредувања за температура и батерија не може да се проверуваат додека апликацијата е затворена – вклучете retain за нив во Zigbee2MQTT</string>
 	<string name="alerts_smoke">Предупредувања за чад</string>
 	<string name="alerts_smoke_detail">Извести ако некој уред открие чад</string>
 	<string name="alerts_smoke_test_detail">Испраќа вистинско известување (со звук, ако е овозможен погоре) со истата логика како вистинско предупредување за чад – добар начин да потврдите дека навистина ќе ви го привлече вниманието пред да ви затреба</string>
@@ -54,6 +55,9 @@
 	<string name="backup_wrong_password">Погрешна лозинка или датотеката е оштетена</string>
 	<string name="battery_channel">Предупредувања за слаба батерија</string>
 	<string name="battery_channel_desc">Предупредува кога батеријата на уредот ќе ослабне</string>
+	<string name="battery_critical_channel">Критични предупредувања за батерија</string>
+	<string name="battery_critical_text">Наполнете ги батериите сега – целосното празнење може трајно да ги уништи полнливите алкални батерии</string>
+	<string name="battery_critical_title">%1$s: критично слаба батерија (%2$d%%)</string>
 	<string name="battery_notif_test_text">Вака изгледа известување за слаба батерија</string>
 	<string name="battery_notif_text">Батеријата слабее – допрете за да го отворите %1$s</string>
 	<string name="battery_notif_text_percent">Батерија на %1$d%% – допрете за да го отворите %2$s</string>
@@ -175,9 +179,12 @@
 	<string name="home_add_panel_to">Додај панел во %1$s</string>
 	<string name="home_add_tile_to">Додај плочка во %1$s</string>
 	<string name="home_another_group">друга група</string>
+	<string name="home_battery_type_alkaline">Полнливи алкални батерии</string>
+	<string name="home_battery_type_alkaline_detail" formatted="false">Ако целосно се испразнат, можеби никогаш повеќе нема да се наполнат. Предупредува на 20% или помалку, а потоа на 10% или помалку испраќа критично предупредување и прикажува скокачки прозорец</string>
 	<string name="home_battery_type_cluster">Тип на батерија за %1$s</string>
 	<string name="home_battery_type_nimh">Полнливи NiMH батерии</string>
 	<string name="home_battery_type_nimh_detail" formatted="false">NiMH работат на понизок напон од алкалните или литиумските, па сензорите ги прикажуваат речиси празни дури и кога се полни. Предупредува на 5% или помалку наместо на 20%</string>
+	<string name="home_battery_type_standard">Стандардни батерии</string>
 	<string name="home_battery_type_title">Тип на батерија за ‘%1$s’</string>
 	<string name="home_change_topic_broad_warning">Панелите на овој кластер не делат сите една чиста тема на уред, туку само тој гол именски простор – веројатно се неколку неусогласени панели, а не еден вистински уред. Преместувањето го заменува само тој заеднички дел, па можеби нема да се примени како што очекувате. Вреди прво да ги проверите панелите на овој кластер еден по еден</string>
 	<string name="home_change_topic_cluster">Промени тема за %1$s</string>
@@ -346,7 +353,7 @@
 	<string name="protocol_ws">WS – Web Sockets</string>
 	<string name="protocol_wss">WSS – Web Sockets Secure</string>
 	<string name="retain_warning_dont_show">Не прикажувај повторно</string>
-	<string name="retain_warning_text">Zigbee2MQTT не ги задржува овие сензори, па нивните температурни предупредувања не може да се проверуваат додека апликацијата е затворена:\n\n%1$s\n\nВклучете retain за нив во Zigbee2MQTT или вклучете „%2$s“ во Поставки.</string>
+	<string name="retain_warning_text">Zigbee2MQTT не ги задржува овие сензори, па нивните предупредувања за температура и батерија не може да се проверуваат додека апликацијата е затворена:\n\n%1$s\n\nВклучете retain за нив во Zigbee2MQTT или вклучете „%2$s“ во Поставки.</string>
 	<string name="retain_warning_title">Retain е исклучен</string>
 	<string name="settings_about">За апликацијата</string>
 	<string name="settings_about_tagline">%1$s – без облак, без сметка, без заклучување</string>
@@ -385,7 +392,7 @@
 		<item quantity="other">Отстранети %1$d панели</item>
 	</plurals>
 	<string name="settings_periodic_checks">Периодични проверки</string>
-	<string name="settings_periodic_checks_detail">Додека „%1$s“ е исклучено, проверувај ги температурните предупредувања приближно на секои 15 минути – потребен е вклучен retain во Zigbee2MQTT</string>
+	<string name="settings_periodic_checks_detail">Додека „%1$s“ е исклучено, проверувај ги предупредувањата за температура и батерија приближно на секои 15 минути – потребен е вклучен retain во Zigbee2MQTT</string>
 	<string name="settings_tile_width">Ширина на плочки и кластери</string>
 	<string name="settings_tile_width_detail">Колку широки можат да станат плочките (а со тоа и картичките на кластерите, широки 3 плочки), сè до пополнување на екранот – моментално %1$ddp</string>
 	<string name="settings_lock_layout">Заклучи распоред</string>

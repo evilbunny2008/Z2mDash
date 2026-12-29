@@ -3,6 +3,7 @@
 	<string name="add_group_create">Vytvořit</string>
 	<string name="add_group_name">Název skupiny</string>
 	<string name="add_group_title">Přidat skupinu</string>
+	<string name="alerts_alkaline">Upozornění na nabíjecí alkalické baterie</string>
 	<string name="alerts_allow">Povolit</string>
 	<string name="alerts_battery">Upozornění na vybitou baterii</string>
 	<string name="alerts_battery_detail" formatted="false">Upozornit, když kterékoli zařízení nahlásí stav baterie 20% nebo nižší</string>
@@ -11,7 +12,7 @@
 	<string name="alerts_notifications_off_detail">Upozornění nelze zobrazit, dokud aplikace %1$s nebude mít povoleno zobrazovat oznámení</string>
 	<string name="alerts_open_settings">Nastavení</string>
 	<string name="alerts_retain_off">Některá čidla nejsou uchovávána</string>
-	<string name="alerts_retain_off_detail">Zigbee2MQTT neuchovává %1$s, takže jejich teplotní upozornění nelze kontrolovat, když je aplikace zavřená – zapněte pro ně retain v Zigbee2MQTT</string>
+	<string name="alerts_retain_off_detail">Zigbee2MQTT neuchovává %1$s, takže jejich upozornění na teplotu a baterii nelze kontrolovat, když je aplikace zavřená – zapněte pro ně retain v Zigbee2MQTT</string>
 	<string name="alerts_smoke">Upozornění na kouř</string>
 	<string name="alerts_smoke_detail">Upozornit, pokud kterékoli zařízení nahlásí detekci kouře</string>
 	<string name="alerts_smoke_test_detail">Odešle skutečné oznámení (se zvukem, pokud je výše zapnutý) pomocí přesně stejné logiky jako skutečné upozornění na kouř – dobrý způsob, jak si ověřit, že opravdu upoutá vaši pozornost, dřív než ho budete potřebovat</string>
@@ -54,6 +55,9 @@
 	<string name="backup_wrong_password">Špatné heslo nebo je soubor poškozený</string>
 	<string name="battery_channel">Upozornění na vybitou baterii</string>
 	<string name="battery_channel_desc">Upozornění, když stav baterie zařízení klesne nízko</string>
+	<string name="battery_critical_channel">Kritická upozornění na baterii</string>
+	<string name="battery_critical_text">Nabijte baterie hned – úplné vybití může nabíjecí alkalické baterie trvale zničit</string>
+	<string name="battery_critical_title">%1$s: kriticky slabá baterie (%2$d%%)</string>
 	<string name="battery_notif_test_text">Takto vypadá oznámení o vybité baterii</string>
 	<string name="battery_notif_text">Baterie se vybíjí – klepnutím otevřete %1$s</string>
 	<string name="battery_notif_text_percent">Baterie na %1$d%% – klepnutím otevřete %2$s</string>
@@ -185,9 +189,12 @@
 	<string name="home_add_panel_to">Přidat panel do %1$s</string>
 	<string name="home_add_tile_to">Přidat dlaždici do %1$s</string>
 	<string name="home_another_group">jiná skupina</string>
+	<string name="home_battery_type_alkaline">Nabíjecí alkalické baterie</string>
+	<string name="home_battery_type_alkaline_detail" formatted="false">Po úplném vybití se už nemusí nikdy nabít. Upozorní při 20% nebo méně, při 10% nebo méně pak odešle kritické upozornění a zobrazí vyskakovací okno</string>
 	<string name="home_battery_type_cluster">Typ baterie pro %1$s</string>
 	<string name="home_battery_type_nimh">Nabíjecí baterie NiMH</string>
 	<string name="home_battery_type_nimh_detail" formatted="false">NiMH pracují s nižším napětím než alkalické nebo lithiové, takže je senzory hlásí jako téměř vybité i po nabití. Upozorní až při 5% nebo méně místo 20%</string>
+	<string name="home_battery_type_standard">Standardní baterie</string>
 	<string name="home_battery_type_title">Typ baterie pro „%1$s“</string>
 	<string name="home_change_topic_broad_warning">Panely tohoto clusteru nesdílejí jedno jasné téma zařízení, pouze tento holý jmenný prostor – pravděpodobně jde o několik nesouvisejících panelů, ne o jedno skutečné zařízení. Přesunutí nahradí jen tuto společnou část, takže se nemusí projevit podle očekávání. Vyplatí se nejdřív zkontrolovat panely tohoto clusteru jednotlivě</string>
 	<string name="home_change_topic_cluster">Změnit téma pro %1$s</string>
@@ -362,7 +369,7 @@
 	<string name="protocol_ws">WS – Web Sockets</string>
 	<string name="protocol_wss">WSS – Web Sockets Secure</string>
 	<string name="retain_warning_dont_show">Znovu nezobrazovat</string>
-	<string name="retain_warning_text">Zigbee2MQTT neuchovává tato čidla, takže jejich teplotní upozornění nelze kontrolovat, když je aplikace zavřená:\n\n%1$s\n\nZapněte pro ně retain v Zigbee2MQTT, nebo zapněte „%2$s“ v Nastavení.</string>
+	<string name="retain_warning_text">Zigbee2MQTT neuchovává tato čidla, takže jejich upozornění na teplotu a baterii nelze kontrolovat, když je aplikace zavřená:\n\n%1$s\n\nZapněte pro ně retain v Zigbee2MQTT, nebo zapněte „%2$s“ v Nastavení.</string>
 	<string name="retain_warning_title">Retain je vypnutý</string>
 	<string name="settings_about">O aplikaci</string>
 	<string name="settings_about_tagline">%1$s – žádný cloud, žádný účet, žádné uzamčení</string>
@@ -411,7 +418,7 @@
 		<item quantity="other">Odstraněno %1$d panelů</item>
 	</plurals>
 	<string name="settings_periodic_checks">Pravidelné kontroly</string>
-	<string name="settings_periodic_checks_detail">Když je „%1$s“ vypnuto, kontrolovat teplotní upozornění přibližně každých 15 minut – vyžaduje zapnutý retain v Zigbee2MQTT</string>
+	<string name="settings_periodic_checks_detail">Když je „%1$s“ vypnuto, kontrolovat upozornění na teplotu a baterii přibližně každých 15 minut – vyžaduje zapnutý retain v Zigbee2MQTT</string>
 	<string name="settings_tile_width">Šířka dlaždic a clusterů</string>
 	<string name="settings_tile_width_detail">Jak široké mohou dlaždice (a tedy i karty clusterů, široké 3 dlaždice) být, až po vyplnění obrazovky – nyní %1$ddp</string>
 	<string name="settings_lock_layout">Zamknout rozložení</string>

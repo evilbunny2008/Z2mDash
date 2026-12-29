@@ -3,6 +3,7 @@
 	<string name="add_group_create">创造</string>
 	<string name="add_group_name">团体名称</string>
 	<string name="add_group_title">添加群组</string>
+	<string name="alerts_alkaline">可充电碱性电池警报</string>
 	<string name="alerts_allow">允许</string>
 	<string name="alerts_battery">低电量警报</string>
 	<string name="alerts_battery_detail" formatted="false">当任何设备报告电池电量为 20% 或以下时发出通知</string>
@@ -11,7 +12,7 @@
 	<string name="alerts_notifications_off_detail">在允许 %1$s 发布通知之前，无法显示警报</string>
 	<string name="alerts_open_settings">设置</string>
 	<string name="alerts_retain_off">部分传感器未被保留</string>
-	<string name="alerts_retain_off_detail">Zigbee2MQTT 没有保留 %1$s，因此应用关闭时无法检查其温度提醒 – 请在 Zigbee2MQTT 中为它们开启 retain</string>
+	<string name="alerts_retain_off_detail">Zigbee2MQTT 没有保留 %1$s，因此应用关闭时无法检查其温度和电池提醒 – 请在 Zigbee2MQTT 中为它们开启 retain</string>
 	<string name="alerts_smoke">烟雾警报</string>
 	<string name="alerts_smoke_detail">如果有任何设备报告侦测到烟雾，则通知</string>
 	<string name="alerts_smoke_test_detail">使用与真正的烟雾警报完全相同的逻辑触发真正的通知（带有声音，如果上面激活）——这是确认它确实会在您需要之前引起您注意的好方法。</string>
@@ -54,6 +55,9 @@
 	<string name="backup_wrong_password">密码错误或文件已损坏</string>
 	<string name="battery_channel">低电量警报</string>
 	<string name="battery_channel_desc">当设备的电池读数下降时发出警报</string>
+	<string name="battery_critical_channel">电池严重警报</string>
+	<string name="battery_critical_text">请立即为电池充电 – 完全耗尽可能会永久损坏可充电碱性电池</string>
+	<string name="battery_critical_title">%1$s 电池电量严重不足 (%2$d%%)</string>
 	<string name="battery_notif_test_text">这就是低电量通知的样子</string>
 	<string name="battery_notif_text">电池电量低 – 点击打开 %1$s</string>
 	<string name="battery_notif_text_percent">电池电量为 %1$d%% – 点击即可打开 %2$s</string>
@@ -170,9 +174,12 @@
 	<string name="home_add_panel_to">将面板加到%1$s</string>
 	<string name="home_add_tile_to">将图块加到%1$s</string>
 	<string name="home_another_group">另一组</string>
+	<string name="home_battery_type_alkaline">可充电碱性电池</string>
+	<string name="home_battery_type_alkaline_detail" formatted="false">完全耗尽后可能再也无法充电。电量为 20% 或更低时发出警告，为 10% 或更低时发送严重警报并显示弹出窗口</string>
 	<string name="home_battery_type_cluster">%1$s 的电池类型</string>
 	<string name="home_battery_type_nimh">可充电 NiMH 电池</string>
 	<string name="home_battery_type_nimh_detail" formatted="false">NiMH 电池的电压低于碱性或锂电池，因此即使充满电，传感器也会显示电量几乎耗尽。电量为 5% 或更低时才发出警告，而非 20%</string>
+	<string name="home_battery_type_standard">标准电池</string>
 	<string name="home_battery_type_title">「%1$s」的电池类型</string>
 	<string name="home_change_topic_broad_warning">该集群的面板并不都共享一个干净的设备主题，仅共享一个裸命名空间 – 可能是一些不匹配的面板而不是一个真实的设备。移动它只会替换共享部分，因此它可能不会以您期望的方式应用。值得先单独检查该群集的面板。</string>
 	<string name="home_change_topic_cluster">改变 %1$s 的主题</string>
@@ -338,7 +345,7 @@
 	<string name="protocol_ws">WS – Web 套接字</string>
 	<string name="protocol_wss">WSS – Web 套接字安全</string>
 	<string name="retain_warning_dont_show">不再显示</string>
-	<string name="retain_warning_text">Zigbee2MQTT 没有保留这些传感器，因此应用关闭时无法检查其温度提醒：\n\n%1$s\n\n请在 Zigbee2MQTT 中为它们开启 retain，或在设置中开启“%2$s”。</string>
+	<string name="retain_warning_text">Zigbee2MQTT 没有保留这些传感器，因此应用关闭时无法检查其温度和电池提醒：\n\n%1$s\n\n请在 Zigbee2MQTT 中为它们开启 retain，或在设置中开启“%2$s”。</string>
 	<string name="retain_warning_title">retain 已关闭</string>
 	<string name="settings_about">关于</string>
 	<string name="settings_about_tagline">%1$s – 无云端、无帐号、无锁定</string>
@@ -372,7 +379,7 @@
 		<item quantity="other">已删除 %1$d 个面板​​。</item>
 	</plurals>
 	<string name="settings_periodic_checks">定期检查</string>
-	<string name="settings_periodic_checks_detail">当“%1$s”关闭时，大约每 15 分钟检查一次温度提醒 – 需要在 Zigbee2MQTT 中开启 retain</string>
+	<string name="settings_periodic_checks_detail">当“%1$s”关闭时，大约每 15 分钟检查一次温度和电池提醒 – 需要在 Zigbee2MQTT 中开启 retain</string>
 	<string name="settings_tile_width">图块与集群宽度</string>
 	<string name="settings_tile_width_detail">图块（以及簇卡，3 个图块宽）可以增长多宽，直至填满屏幕 – 目前为 %1$ddp</string>
 	<string name="settings_lock_layout">锁定布局</string>

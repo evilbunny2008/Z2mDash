@@ -27,8 +27,12 @@ import androidx.compose.foundation.lazy.layout.LazyLayoutCacheWindow
 import androidx.compose.foundation.lazy.rememberLazyListState
 import androidx.compose.foundation.relocation.BringIntoViewRequester
 import androidx.compose.foundation.relocation.bringIntoViewRequester
+import androidx.compose.foundation.rememberScrollState
+import androidx.compose.foundation.selection.selectable
+import androidx.compose.foundation.selection.selectableGroup
 import androidx.compose.foundation.shape.RoundedCornerShape
 import androidx.compose.foundation.text.KeyboardOptions
+import androidx.compose.foundation.verticalScroll
 import androidx.compose.material.icons.Icons
 import androidx.compose.material.icons.filled.Add
 import androidx.compose.material.icons.filled.BatteryAlert
@@ -66,6 +70,7 @@ import androidx.compose.material3.ListItem
 import androidx.compose.material3.MaterialTheme
 import androidx.compose.material3.OutlinedButton
 import androidx.compose.material3.OutlinedTextField
+import androidx.compose.material3.RadioButton
 import androidx.compose.material3.Scaffold
 import androidx.compose.material3.Snackbar
 import androidx.compose.material3.SnackbarDuration
@@ -110,6 +115,7 @@ import androidx.compose.ui.platform.LocalContext
 import androidx.compose.ui.platform.LocalDensity
 import androidx.compose.ui.res.pluralStringResource
 import androidx.compose.ui.res.stringResource
+import androidx.compose.ui.semantics.Role
 import androidx.compose.ui.text.font.FontWeight
 import androidx.compose.ui.text.input.KeyboardType
 import androidx.compose.ui.text.style.TextOverflow
@@ -150,6 +156,7 @@ import com.odiousapps.z2mdash.data.retopicClusterAndPublish
 import com.odiousapps.z2mdash.data.retopicGroupTopicPrefix
 import com.odiousapps.z2mdash.mqtt.LowBatteryAlertManager
 import com.odiousapps.z2mdash.mqtt.TemperatureAlertManager
+import com.odiousapps.z2mdash.mqtt.unretainedAlertSensors
 import com.odiousapps.z2mdash.ui.components.AlertBlue
 import com.odiousapps.z2mdash.ui.components.AlertYellow
 import com.odiousapps.z2mdash.ui.components.ButtonTile
@@ -1891,16 +1898,16 @@ fun HomeScreen(navController: NavController, backStackEntry: NavBackStackEntry) 
         )
     }
 
-    // Raised by TemperatureAlertManager's retain probing - "OK" only hides it for this screen visit.
+    // Raised by MqttConnectionManager.watchRetain's probing - "OK" only hides it for this screen visit.
     val unretainedKeys by app.connectionManager.unretainedKeys.collectAsState()
     var hiddenRetainWarnings by remember { mutableStateOf(emptySet<String>()) }
-    val retainWarningPanels = remember(config, unretainedKeys, hiddenRetainWarnings) {
-        TemperatureAlertManager.unretainedAlertPanels(config, unretainedKeys)
-            .filter { "${it.brokerId}|${it.topic}" !in config.dismissedRetainWarnings + hiddenRetainWarnings }
+    val retainWarningSensors = remember(config, unretainedKeys, hiddenRetainWarnings) {
+        unretainedAlertSensors(config, unretainedKeys)
+            .filter { it.key !in config.dismissedRetainWarnings + hiddenRetainWarnings }
     }
-    if (retainWarningPanels.isNotEmpty()) {
-        val keys = retainWarningPanels.map { "${it.brokerId}|${it.topic}" }.toSet()
-        val names = retainWarningPanels.map { config.clusterNameOf(it).ifBlank { it.label } }.distinct()
+    if (retainWarningSensors.isNotEmpty()) {
+        val keys = retainWarningSensors.map { it.key }.toSet()
+        val names = retainWarningSensors.map { it.name }.distinct()
         AlertDialog(
             onDismissRequest = { hiddenRetainWarnings = hiddenRetainWarnings + keys },
             title = { Text(stringResource(R.string.retain_warning_title)) },
@@ -2219,27 +2226,37 @@ fun HomeScreen(navController: NavController, backStackEntry: NavBackStackEntry) 
     }
 
     pendingClusterBatteryType?.let { pending ->
-        // Read live from config rather than captured in pending, so the switch reflects each
-        // toggle immediately - it applies as it's flipped, there's nothing to confirm.
+        // Read live from config rather than captured in pending, so the selection reflects each
+        // tap immediately - it applies as it's picked, there's nothing to confirm.
         val batteryType = config.groups.find { it.id == pending.groupId }
             ?.batteryTypeOf(pending.clusterId) ?: BatteryType.STANDARD
-        val isNimh = batteryType == BatteryType.NIMH
         AlertDialog(
             onDismissRequest = { pendingClusterBatteryType = null },
             title = { Text(stringResource(R.string.home_battery_type_title, pending.clusterName)) },
             text = {
-                ListItem(
-                    headlineContent = { Text(stringResource(R.string.home_battery_type_nimh)) },
-                    supportingContent = { Text(stringResource(R.string.home_battery_type_nimh_detail)) },
-                    trailingContent = { Switch(checked = isNimh, onCheckedChange = null) },
-                    modifier = Modifier.toggleableRow(isNimh) { nimh ->
-                        val newType = if (nimh) BatteryType.NIMH else BatteryType.STANDARD
-                        app.configRepository.setClusterBatteryType(pending.groupId, pending.clusterId, newType)
-                        val clusterPanelIds = config.groups.find { it.id == pending.groupId }
-                            ?.panels?.filter { it.clusterId == pending.clusterId }?.map { it.id }.orEmpty()
-                        pushClusterBatteryTypeForAutoConfiguredDevices(app, clusterPanelIds, newType)
+                Column(Modifier.selectableGroup().verticalScroll(rememberScrollState())) {
+                    BatteryType.entries.forEach { type ->
+                        val [label, detail] = when (type) {
+                            BatteryType.STANDARD -> R.string.home_battery_type_standard to null
+                            BatteryType.NIMH -> R.string.home_battery_type_nimh to R.string.home_battery_type_nimh_detail
+                            BatteryType.RECHARGEABLE_ALKALINE ->
+                                R.string.home_battery_type_alkaline to R.string.home_battery_type_alkaline_detail
+                        }
+                        ListItem(
+                            headlineContent = { Text(stringResource(label)) },
+                            supportingContent = detail?.let { { Text(stringResource(it)) } },
+                            leadingContent = { RadioButton(selected = type == batteryType, onClick = null) },
+                            modifier = Modifier.selectable(selected = type == batteryType, role = Role.RadioButton) {
+                                if (type != batteryType) {
+                                    app.configRepository.setClusterBatteryType(pending.groupId, pending.clusterId, type)
+                                    val clusterPanelIds = config.groups.find { it.id == pending.groupId }
+                                        ?.panels?.filter { it.clusterId == pending.clusterId }?.map { it.id }.orEmpty()
+                                    pushClusterBatteryTypeForAutoConfiguredDevices(app, clusterPanelIds, type)
+                                }
+                            }
+                        )
                     }
-                )
+                }
             },
             confirmButton = {
                 TextButton(onClick = { pendingClusterBatteryType = null }) { Text(stringResource(R.string.common_done)) }
@@ -3025,9 +3042,9 @@ private fun ClusterCard(
                         }
                     }
                     // Doubles as the way into the battery type setting, on every battery-powered
-                    // cluster - NiMH needs setting before a reading ever looks low. Kept for a cluster
-                    // set to NiMH even with no reading yet, so it can always be switched back.
-                    if (batteryPoweredState.value || batteryType == BatteryType.NIMH) {
+                    // cluster - it needs setting before a reading ever looks low. Kept for a cluster
+                    // set to a rechargeable type even with no reading yet, so it can always be switched back.
+                    if (batteryPoweredState.value || batteryType != BatteryType.STANDARD) {
                         Spacer(Modifier.width(4.dp))
                         IconButton(onClick = onBatteryType, modifier = Modifier.size(28.dp)) {
                             if (showLowBattery) {
@@ -3042,7 +3059,7 @@ private fun ClusterCard(
                                 )
                             } else {
                                 Icon(
-                                    if (batteryType == BatteryType.NIMH) Icons.Default.BatteryChargingFull
+                                    if (batteryType != BatteryType.STANDARD) Icons.Default.BatteryChargingFull
                                     else Icons.Default.BatteryFull,
                                     contentDescription = stringResource(R.string.home_battery_type_cluster, name),
                                     modifier = Modifier.size(16.dp)

@@ -6,7 +6,7 @@ Panel
 • Vypínače ukazujú skutočný stav zariadenia, nielen posledný odoslaný príkaz.
 • Snímače prítomnosti a obsadenosti sa zobrazujú ako "Zistené" alebo "Voľné".
 • Presúvaním meníte poradie skupín, klastrov a dlaždíc, s možnosťou vrátenia. "Uzamknúť rozloženie" (predvolene zapnuté) bráni náhodnému presunutiu.
-• Klaster dostane obrys, keď sa zariadenie neozvalo viac ako hodinu (červený), má slabú batériu (modrý) alebo slabý signál Zigbee (žltý). Klastre na nabíjateľných batériách NiMH sa považujú za vybité až pri 5 %.
+• Klaster dostane obrys, keď sa zariadenie neozvalo viac ako hodinu (červený), má slabú batériu (modrý) alebo slabý signál Zigbee (žltý). Klastre na nabíjateľných batériách NiMH sa považujú za vybité až pri 5 %. Nabíjateľné alkalické batérie majú pri 10 % aj kritické upozornenie, pretože úplné vybitie ich môže zničiť.
 • Ponuka filtrov zobrazí iba zariadenia so slabou batériou alebo slabým signálom, prípadne snímače vlhkosti pod alebo nad ideálnym rozsahom.
 • Funguje na telefónoch a Android TV.
 

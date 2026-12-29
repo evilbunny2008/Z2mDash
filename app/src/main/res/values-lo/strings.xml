@@ -3,6 +3,7 @@
 	<string name="add_group_create">ສ້າງ</string>
 	<string name="add_group_name">ຊື່ກຸ່ມ</string>
 	<string name="add_group_title">ເພີ່ມກຸ່ມ</string>
+	<string name="alerts_alkaline">ການແຈ້ງເຕືອນແບັດເຕີຣີອັລຄາໄລນ໌ທີ່ສາກໄດ້</string>
 	<string name="alerts_allow">ອະນຸຍາດ</string>
 	<string name="alerts_battery">ການແຈ້ງເຕືອນແບັດເຕີຣີຕ່ຳ</string>
 	<string name="alerts_battery_detail" formatted="false">ແຈ້ງເຕືອນເມື່ອອຸປະກອນໃດໜຶ່ງລາຍງານລະດັບແບັດເຕີຣີ 20% ຫຼືຕ່ຳກວ່າ</string>
@@ -11,7 +12,7 @@
 	<string name="alerts_notifications_off_detail">ບໍ່ສາມາດສະແດງການແຈ້ງເຕືອນໄດ້ ຈົນກວ່າ %1$s ຈະໄດ້ຮັບອະນຸຍາດໃຫ້ໂພສການແຈ້ງເຕືອນ</string>
 	<string name="alerts_open_settings">ການຕັ້ງຄ່າ</string>
 	<string name="alerts_retain_off">ບາງເຊັນເຊີບໍ່ໄດ້ຖືກເກັບຮັກສາໄວ້</string>
-	<string name="alerts_retain_off_detail">Zigbee2MQTT ບໍ່ໄດ້ເກັບຮັກສາ %1$s ໄວ້, ດັ່ງນັ້ນຈຶ່ງບໍ່ສາມາດກວດສອບການແຈ້ງເຕືອນອຸນຫະພູມຂອງພວກມັນໄດ້ໃນຂະນະທີ່ແອັບປິດຢູ່ – ເປີດ retain ສຳລັບພວກມັນໃນ Zigbee2MQTT</string>
+	<string name="alerts_retain_off_detail">Zigbee2MQTT ບໍ່ໄດ້ເກັບຮັກສາ %1$s ໄວ້, ດັ່ງນັ້ນຈຶ່ງບໍ່ສາມາດກວດສອບການແຈ້ງເຕືອນອຸນຫະພູມ ແລະ ແບັດເຕີຣີຂອງພວກມັນໄດ້ໃນຂະນະທີ່ແອັບປິດຢູ່ – ເປີດ retain ສຳລັບພວກມັນໃນ Zigbee2MQTT</string>
 	<string name="alerts_smoke">ການແຈ້ງເຕືອນຄວັນ</string>
 	<string name="alerts_smoke_detail">ແຈ້ງເຕືອນຖ້າອຸປະກອນໃດໜຶ່ງລາຍງານວ່າກວດພົບຄວັນ</string>
 	<string name="alerts_smoke_test_detail">ສົ່ງການແຈ້ງເຕືອນແທ້ (ມີສຽງ ຖ້າເປີດໄວ້ດ້ານເທິງ) ໂດຍໃຊ້ຕັກກະດຽວກັນທຸກຢ່າງກັບການແຈ້ງເຕືອນຄວັນແທ້ – ເປັນວິທີທີ່ດີໃນການຢືນຢັນວ່າມັນຈະດຶງດູດຄວາມສົນໃຈຂອງທ່ານແທ້ ກ່ອນທີ່ທ່ານຈະຕ້ອງການມັນ</string>
@@ -54,6 +55,9 @@
 	<string name="backup_wrong_password">ລະຫັດຜ່ານຜິດ ຫຼື ໄຟລ໌ເສຍຫາຍ</string>
 	<string name="battery_channel">ການແຈ້ງເຕືອນແບັດເຕີຣີຕ່ຳ</string>
 	<string name="battery_channel_desc">ແຈ້ງເຕືອນເມື່ອຄ່າແບັດເຕີຣີຂອງອຸປະກອນຫຼຸດລົງຕ່ຳ</string>
+	<string name="battery_critical_channel">ການແຈ້ງເຕືອນແບັດເຕີຣີຮ້າຍແຮງ</string>
+	<string name="battery_critical_text">ສາກແບັດເຕີຣີດຽວນີ້ – ການປ່ອຍໃຫ້ໝົດກ້ຽງອາດເຮັດໃຫ້ແບັດເຕີຣີອັລຄາໄລນ໌ທີ່ສາກໄດ້ເສຍຖາວອນ</string>
+	<string name="battery_critical_title">ແບັດເຕີຣີ %1$s ຕ່ຳຫຼາຍ (%2$d%%)</string>
 	<string name="battery_notif_test_text">ນີ້ຄືລັກສະນະຂອງການແຈ້ງເຕືອນແບັດເຕີຣີຕ່ຳ</string>
 	<string name="battery_notif_text">ແບັດເຕີຣີໃກ້ໝົດແລ້ວ – ແຕະເພື່ອເປີດ %1$s</string>
 	<string name="battery_notif_text_percent">ແບັດເຕີຣີຢູ່ທີ່ %1$d%% – ແຕະເພື່ອເປີດ %2$s</string>
@@ -170,9 +174,12 @@
 	<string name="home_add_panel_to">ເພີ່ມແຜງໃສ່ %1$s</string>
 	<string name="home_add_tile_to">ເພີ່ມແຜ່ນໃສ່ %1$s</string>
 	<string name="home_another_group">ກຸ່ມອື່ນ</string>
+	<string name="home_battery_type_alkaline">ແບັດເຕີຣີອັລຄາໄລນ໌ທີ່ສາກໄດ້</string>
+	<string name="home_battery_type_alkaline_detail" formatted="false">ຖ້າໝົດກ້ຽງ ມັນອາດຈະສາກບໍ່ເຂົ້າອີກເລີຍ. ແຈ້ງເຕືອນທີ່ 20% ຫຼືໜ້ອຍກວ່າ ແລ້ວສົ່ງການແຈ້ງເຕືອນຮ້າຍແຮງ ແລະ ສະແດງປັອບອັບທີ່ 10% ຫຼືໜ້ອຍກວ່າ</string>
 	<string name="home_battery_type_cluster">ປະເພດແບັດເຕີຣີສຳລັບ %1$s</string>
 	<string name="home_battery_type_nimh">ແບັດເຕີຣີ NiMH ທີ່ສາກໄດ້</string>
 	<string name="home_battery_type_nimh_detail" formatted="false">NiMH ເຮັດວຽກທີ່ແຮງດັນຕ່ຳກວ່າອັລຄາໄລນ໌ ຫຼື ລິທຽມ ດັ່ງນັ້ນເຊັນເຊີຈຶ່ງລາຍງານວ່າມັນເກືອບໝົດ ເຖິງແມ່ນວ່າຈະສາກເຕັມແລ້ວ. ແຈ້ງເຕືອນເມື່ອຕ່ຳກວ່າ 5% ແທນທີ່ຈະເປັນ 20% ຫຼືໜ້ອຍກວ່າ</string>
+	<string name="home_battery_type_standard">ແບັດເຕີຣີທົ່ວໄປ</string>
 	<string name="home_battery_type_title">ປະເພດແບັດເຕີຣີສຳລັບ ‘%1$s’</string>
 	<string name="home_change_topic_broad_warning">ແຜງຂອງກຸ່ມຍ່ອຍນີ້ບໍ່ໄດ້ໃຊ້ຫົວຂໍ້ອຸປະກອນທີ່ສະອາດອັນດຽວຮ່ວມກັນທັງໝົດ ມີແຕ່ເນມສະເປດເປົ່ານັ້ນ – ອາດເປັນແຜງທີ່ບໍ່ກົງກັນຈຳນວນໜຶ່ງ ຫຼາຍກວ່າອຸປະກອນແທ້ອັນດຽວ. ການຍ້າຍມັນຈະແທນທີ່ສະເພາະສ່ວນທີ່ໃຊ້ຮ່ວມກັນນັ້ນ ດັ່ງນັ້ນມັນອາດບໍ່ນຳໃຊ້ຕາມທີ່ທ່ານຄາດໄວ້. ຄວນກວດສອບແຜງຂອງກຸ່ມຍ່ອຍນີ້ເທື່ອລະອັນກ່ອນ</string>
 	<string name="home_change_topic_cluster">ປ່ຽນຫົວຂໍ້ສຳລັບ %1$s</string>
@@ -338,7 +345,7 @@
 	<string name="protocol_ws">WS – Web Sockets</string>
 	<string name="protocol_wss">WSS – Web Sockets Secure</string>
 	<string name="retain_warning_dont_show">ບໍ່ຕ້ອງສະແດງອີກ</string>
-	<string name="retain_warning_text">Zigbee2MQTT ບໍ່ໄດ້ເກັບຮັກສາເຊັນເຊີເຫຼົ່ານີ້ໄວ້, ດັ່ງນັ້ນຈຶ່ງບໍ່ສາມາດກວດສອບການແຈ້ງເຕືອນອຸນຫະພູມຂອງພວກມັນໄດ້ໃນຂະນະທີ່ແອັບປິດຢູ່:\n\n%1$s\n\nເປີດ retain ສຳລັບພວກມັນໃນ Zigbee2MQTT, ຫຼື ເປີດ %2$s ໃນການຕັ້ງຄ່າ.</string>
+	<string name="retain_warning_text">Zigbee2MQTT ບໍ່ໄດ້ເກັບຮັກສາເຊັນເຊີເຫຼົ່ານີ້ໄວ້, ດັ່ງນັ້ນຈຶ່ງບໍ່ສາມາດກວດສອບການແຈ້ງເຕືອນອຸນຫະພູມ ແລະ ແບັດເຕີຣີຂອງພວກມັນໄດ້ໃນຂະນະທີ່ແອັບປິດຢູ່:\n\n%1$s\n\nເປີດ retain ສຳລັບພວກມັນໃນ Zigbee2MQTT, ຫຼື ເປີດ %2$s ໃນການຕັ້ງຄ່າ.</string>
 	<string name="retain_warning_title">Retain ປິດຢູ່</string>
 	<string name="settings_about">ກ່ຽວກັບ</string>
 	<string name="settings_about_tagline">%1$s – ບໍ່ມີຄລາວ, ບໍ່ມີບັນຊີ, ບໍ່ມີການຜູກມັດ</string>
@@ -372,7 +379,7 @@
 		<item quantity="other">ລຶບ %1$d ແຜງແລ້ວ</item>
 	</plurals>
 	<string name="settings_periodic_checks">ການກວດສອບເປັນໄລຍະ</string>
-	<string name="settings_periodic_checks_detail">ໃນຂະນະທີ່ %1$s ປິດຢູ່, ກວດສອບການແຈ້ງເຕືອນອຸນຫະພູມປະມານທຸກໆ 15 ນາທີ – ຕ້ອງເປີດ retain ໃນ Zigbee2MQTT</string>
+	<string name="settings_periodic_checks_detail">ໃນຂະນະທີ່ %1$s ປິດຢູ່, ກວດສອບການແຈ້ງເຕືອນອຸນຫະພູມ ແລະ ແບັດເຕີຣີປະມານທຸກໆ 15 ນາທີ – ຕ້ອງເປີດ retain ໃນ Zigbee2MQTT</string>
 	<string name="settings_tile_width">ຄວາມກວ້າງແຜ່ນ &amp; ກຸ່ມຍ່ອຍ</string>
 	<string name="settings_tile_width_detail">ແຜ່ນ (ແລະ ບັດກຸ່ມຍ່ອຍ ກວ້າງ 3 ແຜ່ນ) ສາມາດຂະຫຍາຍໄດ້ກວ້າງເທົ່າໃດ ຈົນເຕັມໜ້າຈໍ – ປັດຈຸບັນ %1$ddp</string>
 	<string name="settings_lock_layout">ລັອກໂຄງຮ່າງ</string>

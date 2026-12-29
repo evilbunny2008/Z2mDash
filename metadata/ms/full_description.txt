@@ -6,7 +6,7 @@ Papan pemuka
 • Suis menunjukkan keadaan sebenar peranti, bukan sekadar arahan terakhir yang dihantar.
 • Penderia kehadiran dan penghunian dipaparkan sebagai "Detected" atau "Clear".
 • Seret dan lepas untuk menyusun semula kumpulan, kluster dan jubin, dengan buat asal. "Lock Layout" (dihidupkan secara lalai) menghalang alihan tidak sengaja.
-• Kluster diberi garis luar apabila peranti tidak melapor lebih sejam (merah), baterinya lemah (biru) atau isyarat Zigbee-nya lemah (kuning). Kluster yang menggunakan bateri boleh cas semula NiMH hanya dikira lemah pada 5%.
+• Kluster diberi garis luar apabila peranti tidak melapor lebih sejam (merah), baterinya lemah (biru) atau isyarat Zigbee-nya lemah (kuning). Kluster yang menggunakan bateri boleh cas semula NiMH hanya dikira lemah pada 5%. Bateri alkali boleh cas semula turut mendapat amaran kritikal pada 10%, kerana kehabisan kuasa sepenuhnya boleh merosakkannya.
 • Menu penapis hanya menunjukkan peranti yang baterinya lemah atau isyaratnya lemah, atau penderia kelembapan di bawah atau di atas julat idealnya.
 • Berfungsi pada telefon dan Android TV.
 

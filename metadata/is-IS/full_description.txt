@@ -6,7 +6,7 @@ Stjórnborð
 • Rofar sýna raunverulega stöðu tækisins, ekki bara síðustu skipun sem var send.
 • Viðveru- og nýtingarskynjarar birtast sem "Detected" eða "Clear".
 • Dragðu og slepptu til að endurraða hópum, klösum og reitum, með afturköllun. "Lock Layout" (sjálfgefið á) kemur í veg fyrir óviljandi tilfærslur.
-• Klasar fá útlínu þegar tæki hefur ekki sent frá sér í meira en klukkustund (rauð), er með lága rafhlöðu (blá) eða veikt Zigbee-merki (gul). Klasar á endurhlaðanlegum NiMH-rafhlöðum teljast aðeins lágir við 5%.
+• Klasar fá útlínu þegar tæki hefur ekki sent frá sér í meira en klukkustund (rauð), er með lága rafhlöðu (blá) eða veikt Zigbee-merki (gul). Klasar á endurhlaðanlegum NiMH-rafhlöðum teljast aðeins lágir við 5%. Endurhlaðanlegar alkalín-rafhlöður fá líka alvarlega viðvörun við 10%, því full tæming getur eyðilagt þær.
 • Síuvalmynd sýnir aðeins tæki með lága rafhlöðu eða veikt merki, eða rakaskynjara undir eða yfir kjörsviði sínu.
 • Virkar í símum og Android TV.
 

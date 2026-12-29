@@ -3,6 +3,7 @@
 	<string name="add_group_create">Crea</string>
 	<string name="add_group_name">Nome del gruppo</string>
 	<string name="add_group_title">Aggiungi gruppo</string>
+	<string name="alerts_alkaline">Avvisi batterie alcaline ricaricabili</string>
 	<string name="alerts_allow">Consenti</string>
 	<string name="alerts_battery">Avvisi batteria scarica</string>
 	<string name="alerts_battery_detail" formatted="false">Notifica quando un dispositivo segnala un livello di batteria pari o inferiore al 20%</string>
@@ -11,7 +12,7 @@
 	<string name="alerts_notifications_off_detail">Gli avvisi non possono essere mostrati finché %1$s non è autorizzata a inviare notifiche</string>
 	<string name="alerts_open_settings">Impostazioni</string>
 	<string name="alerts_retain_off">Alcuni sensori non vengono conservati</string>
-	<string name="alerts_retain_off_detail">Zigbee2MQTT non conserva %1$s, quindi i loro avvisi di temperatura non possono essere controllati ad app chiusa – attiva retain per loro in Zigbee2MQTT</string>
+	<string name="alerts_retain_off_detail">Zigbee2MQTT non conserva %1$s, quindi i loro avvisi di temperatura e batteria non possono essere controllati ad app chiusa – attiva retain per loro in Zigbee2MQTT</string>
 	<string name="alerts_smoke">Avvisi fumo</string>
 	<string name="alerts_smoke_detail">Notifica se un dispositivo segnala la rilevazione di fumo</string>
 	<string name="alerts_smoke_test_detail">Invia una notifica reale (con suono, se attivato sopra) usando esattamente la stessa logica di un vero avviso fumo – un buon modo per verificare che attiri davvero la tua attenzione prima che ti serva</string>
@@ -54,6 +55,9 @@
 	<string name="backup_wrong_password">Password errata o file danneggiato</string>
 	<string name="battery_channel">Avvisi batteria scarica</string>
 	<string name="battery_channel_desc">Avvisa quando la batteria di un dispositivo si sta scaricando</string>
+	<string name="battery_critical_channel">Avvisi critici batteria</string>
+	<string name="battery_critical_text">Ricarica subito le batterie – scaricarle del tutto può rovinare per sempre le batterie alcaline ricaricabili</string>
+	<string name="battery_critical_title">%1$s: batteria a livello critico (%2$d%%)</string>
 	<string name="battery_notif_test_text">Ecco come appare una notifica di batteria scarica</string>
 	<string name="battery_notif_text">Batteria quasi scarica – tocca per aprire %1$s</string>
 	<string name="battery_notif_text_percent">Batteria al %1$d%% – tocca per aprire %2$s</string>
@@ -180,9 +184,12 @@
 	<string name="home_add_panel_to">Aggiungi pannello a %1$s</string>
 	<string name="home_add_tile_to">Aggiungi riquadro a %1$s</string>
 	<string name="home_another_group">un altro gruppo</string>
+	<string name="home_battery_type_alkaline">Batterie alcaline ricaricabili</string>
+	<string name="home_battery_type_alkaline_detail" formatted="false">Se si scaricano del tutto potrebbero non ricaricarsi mai più. Avvisa al 20% o meno, poi al 10% o meno invia un avviso critico e mostra un popup</string>
 	<string name="home_battery_type_cluster">Tipo di batteria per %1$s</string>
 	<string name="home_battery_type_nimh">Batterie ricaricabili NiMH</string>
 	<string name="home_battery_type_nimh_detail" formatted="false">Le NiMH funzionano a una tensione più bassa delle alcaline o al litio, quindi i sensori le mostrano quasi scariche anche da cariche. Avvisa al 5% o meno invece che al 20%</string>
+	<string name="home_battery_type_standard">Batterie standard</string>
 	<string name="home_battery_type_title">Tipo di batteria per ‘%1$s’</string>
 	<string name="home_change_topic_broad_warning">I pannelli di questo cluster non condividono tutti un unico topic di dispositivo, solo quel namespace generico – probabilmente si tratta di alcuni pannelli non coerenti anziché di un unico dispositivo reale. Spostarlo sostituisce solo quella parte comune, quindi potrebbe non funzionare come ti aspetti. Conviene prima controllare i pannelli di questo cluster uno per uno</string>
 	<string name="home_change_topic_cluster">Cambia topic di %1$s</string>
@@ -354,7 +361,7 @@
 	<string name="protocol_ws">WS – Web Sockets</string>
 	<string name="protocol_wss">WSS – Web Sockets Secure</string>
 	<string name="retain_warning_dont_show">Non mostrare più</string>
-	<string name="retain_warning_text">Zigbee2MQTT non conserva questi sensori, quindi i loro avvisi di temperatura non possono essere controllati ad app chiusa:\n\n%1$s\n\nAttiva retain per loro in Zigbee2MQTT, oppure attiva %2$s nelle Impostazioni.</string>
+	<string name="retain_warning_text">Zigbee2MQTT non conserva questi sensori, quindi i loro avvisi di temperatura e batteria non possono essere controllati ad app chiusa:\n\n%1$s\n\nAttiva retain per loro in Zigbee2MQTT, oppure attiva %2$s nelle Impostazioni.</string>
 	<string name="retain_warning_title">Retain è disattivato</string>
 	<string name="settings_about">Informazioni</string>
 	<string name="settings_about_tagline">%1$s – niente cloud, niente account, nessun vincolo</string>
@@ -398,7 +405,7 @@
 		<item quantity="other">%1$d pannelli rimossi</item>
 	</plurals>
 	<string name="settings_periodic_checks">Controlli periodici</string>
-	<string name="settings_periodic_checks_detail">Mentre %1$s è disattivato, controlla gli avvisi di temperatura circa ogni 15 minuti – richiede retain attivo in Zigbee2MQTT</string>
+	<string name="settings_periodic_checks_detail">Mentre %1$s è disattivato, controlla gli avvisi di temperatura e batteria circa ogni 15 minuti – richiede retain attivo in Zigbee2MQTT</string>
 	<string name="settings_tile_width">Larghezza riquadri e cluster</string>
 	<string name="settings_tile_width_detail">Quanto possono allargarsi i riquadri (e quindi le schede dei cluster, larghe 3 riquadri), fino a riempire lo schermo – attualmente %1$ddp</string>
 	<string name="settings_lock_layout">Blocca layout</string>

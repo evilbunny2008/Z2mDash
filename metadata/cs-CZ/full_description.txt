@@ -6,7 +6,7 @@ Panel
 • Vypínače ukazují skutečný stav zařízení, ne jen poslední odeslaný příkaz.
 • Senzory přítomnosti a obsazenosti se zobrazují jako "Detekováno" nebo "Volno".
 • Přetahováním měníte pořadí skupin, clusterů a dlaždic, s možností vrácení. "Zamknout rozložení" (ve výchozím stavu zapnuto) brání náhodnému přesunutí.
-• Cluster dostane obrys, když zařízení nehlásilo déle než hodinu (červený), má slabou baterii (modrý) nebo slabý signál Zigbee (žlutý). Clustery na nabíjecích bateriích NiMH se považují za vybité až při 5 %.
+• Cluster dostane obrys, když zařízení nehlásilo déle než hodinu (červený), má slabou baterii (modrý) nebo slabý signál Zigbee (žlutý). Clustery na nabíjecích bateriích NiMH se považují za vybité až při 5 %. U nabíjecích alkalických baterií přijde při 10 % i kritické upozornění, protože úplné vybití je může zničit.
 • Nabídka filtrů zobrazí jen zařízení se slabou baterií nebo slabým signálem, případně senzory vlhkosti pod nebo nad ideálním rozsahem.
 • Funguje na telefonech a Android TV.
 

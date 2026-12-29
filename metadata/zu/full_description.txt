@@ -6,7 +6,7 @@ Ideshibhodi
 • Amaswishi abonisa isimo sangempela sedivayisi, hhayi nje umyalo wokugcina othunyelwe.
 • Izinzwa zokuba khona nezokuhlala zivela njengo-"Kutholakele" noma "Akukho muntu".
 • Hudula bese wehlisa ukuze uhlele kabusha amaqembu, amaqoqo namathayela, ngokuhlehlisa. "Khiya Isakhiwo" (kuvuliwe ngokuzenzakalelayo) kuvimbela ukuhambisa ngephutha.
-• Amaqoqo athola uhlaka uma idivayisi ingabikanga isikhathi esingaphezu kwehora (obomvu), inebhethri eliphansi (oluhlaza okwesibhakabhaka) noma isignali ye-Zigbee ebuthakathaka (ophuzi). Amaqoqo asebenzisa amabhethri e-NiMH ashajwayo abalwa njengaphansi kuphela ku-5%.
+• Amaqoqo athola uhlaka uma idivayisi ingabikanga isikhathi esingaphezu kwehora (obomvu), inebhethri eliphansi (oluhlaza okwesibhakabhaka) noma isignali ye-Zigbee ebuthakathaka (ophuzi). Amaqoqo asebenzisa amabhethri e-NiMH ashajwayo abalwa njengaphansi kuphela ku-5%. Amabhethri e-alkaline ashajwayo athola nesexwayiso esibucayi ku-10%, ngoba ukuphela ngokuphelele kungawonakalisa.
 • Imenyu yezihlungi ibonisa kuphela amadivayisi anebhethri eliphansi noma isignali ebuthakathaka, noma izinzwa zomswakama ezingaphansi noma ngaphezu kobubanzi bazo obufanele.
 • Isebenza kumafoni naku-Android TV.
 

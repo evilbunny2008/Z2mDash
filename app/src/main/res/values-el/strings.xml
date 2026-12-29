@@ -3,6 +3,7 @@
 	<string name="add_group_create">Δημιουργία</string>
 	<string name="add_group_name">Όνομα ομάδας</string>
 	<string name="add_group_title">Προσθήκη ομάδας</string>
+	<string name="alerts_alkaline">Ειδοποιήσεις επαναφορτιζόμενων αλκαλικών</string>
 	<string name="alerts_allow">Να επιτρέπεται</string>
 	<string name="alerts_battery">Ειδοποιήσεις χαμηλής μπαταρίας</string>
 	<string name="alerts_battery_detail" formatted="false">Ειδοποίηση όταν οποιαδήποτε συσκευή αναφέρει επίπεδο μπαταρίας 20% ή χαμηλότερο</string>
@@ -11,7 +12,7 @@
 	<string name="alerts_notifications_off_detail">Οι ειδοποιήσεις δεν μπορούν να εμφανιστούν μέχρι να επιτραπεί στο %1$s να δημοσιεύει ειδοποιήσεις</string>
 	<string name="alerts_open_settings">Ρυθμίσεις</string>
 	<string name="alerts_retain_off">Ορισμένοι αισθητήρες δεν διατηρούνται</string>
-	<string name="alerts_retain_off_detail">Το Zigbee2MQTT δεν διατηρεί τα %1$s, οπότε οι ειδοποιήσεις θερμοκρασίας τους δεν μπορούν να ελεγχθούν όταν η εφαρμογή είναι κλειστή – ενεργοποιήστε το retain για αυτά στο Zigbee2MQTT</string>
+	<string name="alerts_retain_off_detail">Το Zigbee2MQTT δεν διατηρεί τα %1$s, οπότε οι ειδοποιήσεις θερμοκρασίας και μπαταρίας τους δεν μπορούν να ελεγχθούν όταν η εφαρμογή είναι κλειστή – ενεργοποιήστε το retain για αυτά στο Zigbee2MQTT</string>
 	<string name="alerts_smoke">Ειδοποιήσεις καπνού</string>
 	<string name="alerts_smoke_detail">Ειδοποίηση αν οποιαδήποτε συσκευή αναφέρει ανίχνευση καπνού</string>
 	<string name="alerts_smoke_test_detail">Στέλνει μια πραγματική ειδοποίηση (με ήχο, αν είναι ενεργοποιημένος παραπάνω) με ακριβώς την ίδια λογική με μια πραγματική ειδοποίηση καπνού – καλός τρόπος να βεβαιωθείτε ότι θα τραβήξει πράγματι την προσοχή σας πριν τη χρειαστείτε</string>
@@ -54,6 +55,9 @@
 	<string name="backup_wrong_password">Λάθος κωδικός πρόσβασης ή το αρχείο είναι κατεστραμμένο</string>
 	<string name="battery_channel">Ειδοποιήσεις χαμηλής μπαταρίας</string>
 	<string name="battery_channel_desc">Ειδοποιήσεις όταν η ένδειξη μπαταρίας μιας συσκευής πέφτει χαμηλά</string>
+	<string name="battery_critical_channel">Κρίσιμες ειδοποιήσεις μπαταρίας</string>
+	<string name="battery_critical_text">Φορτίστε τις μπαταρίες τώρα – η πλήρης εκφόρτιση μπορεί να καταστρέψει οριστικά τις επαναφορτιζόμενες αλκαλικές μπαταρίες</string>
+	<string name="battery_critical_title">%1$s: κρίσιμη στάθμη μπαταρίας (%2$d%%)</string>
 	<string name="battery_notif_test_text">Έτσι φαίνεται μια ειδοποίηση χαμηλής μπαταρίας</string>
 	<string name="battery_notif_text">Η μπαταρία εξαντλείται – πατήστε για να ανοίξετε το %1$s</string>
 	<string name="battery_notif_text_percent">Μπαταρία στο %1$d%% – πατήστε για να ανοίξετε το %2$s</string>
@@ -175,9 +179,12 @@
 	<string name="home_add_panel_to">Προσθήκη πάνελ στο %1$s</string>
 	<string name="home_add_tile_to">Προσθήκη πλακιδίου στο %1$s</string>
 	<string name="home_another_group">άλλη ομάδα</string>
+	<string name="home_battery_type_alkaline">Επαναφορτιζόμενες αλκαλικές μπαταρίες</string>
+	<string name="home_battery_type_alkaline_detail" formatted="false">Αν αδειάσουν εντελώς, μπορεί να μη φορτιστούν ποτέ ξανά. Ειδοποιεί στο 20% ή λιγότερο και στη συνέχεια στέλνει κρίσιμη ειδοποίηση και εμφανίζει αναδυόμενο παράθυρο στο 10% ή λιγότερο</string>
 	<string name="home_battery_type_cluster">Τύπος μπαταρίας για %1$s</string>
 	<string name="home_battery_type_nimh">Επαναφορτιζόμενες μπαταρίες NiMH</string>
 	<string name="home_battery_type_nimh_detail" formatted="false">Οι NiMH λειτουργούν σε χαμηλότερη τάση από τις αλκαλικές ή λιθίου, οπότε οι αισθητήρες τις δείχνουν σχεδόν άδειες ακόμη και φορτισμένες. Ειδοποιεί στο 5% ή λιγότερο αντί για 20%</string>
+	<string name="home_battery_type_standard">Τυπικές μπαταρίες</string>
 	<string name="home_battery_type_title">Τύπος μπαταρίας για «%1$s»</string>
 	<string name="home_change_topic_broad_warning">Τα πάνελ αυτού του cluster δεν μοιράζονται όλα ένα σαφές θέμα συσκευής, μόνο αυτόν τον γυμνό χώρο ονομάτων – πιθανώς λίγα αταίριαστα πάνελ αντί για μία πραγματική συσκευή. Η μετακίνηση αντικαθιστά μόνο αυτό το κοινό τμήμα, οπότε ίσως να μην εφαρμοστεί όπως περιμένετε. Αξίζει να ελέγξετε πρώτα τα πάνελ αυτού του cluster ένα–ένα</string>
 	<string name="home_change_topic_cluster">Αλλαγή θέματος για %1$s</string>
@@ -346,7 +353,7 @@
 	<string name="protocol_ws">WS – Web Sockets</string>
 	<string name="protocol_wss">WSS – Web Sockets Secure</string>
 	<string name="retain_warning_dont_show">Να μην εμφανιστεί ξανά</string>
-	<string name="retain_warning_text">Το Zigbee2MQTT δεν διατηρεί αυτούς τους αισθητήρες, οπότε οι ειδοποιήσεις θερμοκρασίας τους δεν μπορούν να ελεγχθούν όταν η εφαρμογή είναι κλειστή:\n\n%1$s\n\nΕνεργοποιήστε το retain για αυτούς στο Zigbee2MQTT ή ενεργοποιήστε το «%2$s» στις Ρυθμίσεις.</string>
+	<string name="retain_warning_text">Το Zigbee2MQTT δεν διατηρεί αυτούς τους αισθητήρες, οπότε οι ειδοποιήσεις θερμοκρασίας και μπαταρίας τους δεν μπορούν να ελεγχθούν όταν η εφαρμογή είναι κλειστή:\n\n%1$s\n\nΕνεργοποιήστε το retain για αυτούς στο Zigbee2MQTT ή ενεργοποιήστε το «%2$s» στις Ρυθμίσεις.</string>
 	<string name="retain_warning_title">Το retain είναι απενεργοποιημένο</string>
 	<string name="settings_about">Σχετικά</string>
 	<string name="settings_about_tagline">%1$s – χωρίς cloud, χωρίς λογαριασμό, χωρίς δέσμευση</string>
@@ -385,7 +392,7 @@
 		<item quantity="other">Αφαιρέθηκαν %1$d πάνελ</item>
 	</plurals>
 	<string name="settings_periodic_checks">Περιοδικοί έλεγχοι</string>
-	<string name="settings_periodic_checks_detail">Όσο το «%1$s» είναι απενεργοποιημένο, έλεγχος ειδοποιήσεων θερμοκρασίας περίπου κάθε 15 λεπτά – απαιτεί ενεργό retain στο Zigbee2MQTT</string>
+	<string name="settings_periodic_checks_detail">Όσο το «%1$s» είναι απενεργοποιημένο, έλεγχος ειδοποιήσεων θερμοκρασίας και μπαταρίας περίπου κάθε 15 λεπτά – απαιτεί ενεργό retain στο Zigbee2MQTT</string>
 	<string name="settings_tile_width">Πλάτος πλακιδίων &amp; clusters</string>
 	<string name="settings_tile_width_detail">Πόσο φαρδιά μπορούν να γίνουν τα πλακίδια (άρα και οι κάρτες cluster, πλάτους 3 πλακιδίων), μέχρι να γεμίσουν την οθόνη – τώρα %1$ddp</string>
 	<string name="settings_lock_layout">Κλείδωμα διάταξης</string>

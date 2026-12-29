@@ -6,7 +6,7 @@ Dashboard
 • Switches show the device's real state, not just the last command sent.
 • Presence and occupancy sensors show as Detected or Clear.
 • Drag and drop to reorder groups, clusters and tiles, with undo. Lock Layout (on by default) stops accidental moves.
-• Clusters are outlined when a device hasn't reported for over an hour (red), has a low battery (blue) or has a weak Zigbee signal (yellow). Clusters on rechargeable NiMH batteries only count as low at 5%.
+• Clusters are outlined when a device hasn't reported for over an hour (red), has a low battery (blue) or has a weak Zigbee signal (yellow). Clusters on rechargeable NiMH batteries only count as low at 5%. Rechargeable alkaline ones also get a critical alert at 10%, as going flat can ruin them.
 • A filter menu shows only devices with a low battery or weak signal, or moisture sensors below or above their ideal range.
 • Works on phones and Android TV.
 

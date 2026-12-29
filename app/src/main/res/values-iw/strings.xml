@@ -3,6 +3,7 @@
 	<string name="add_group_create">יצירה</string>
 	<string name="add_group_name">שם הקבוצה</string>
 	<string name="add_group_title">הוספת קבוצה</string>
+	<string name="alerts_alkaline">התראות סוללות אלקליין נטענות</string>
 	<string name="alerts_allow">אישור</string>
 	<string name="alerts_battery">התראות סוללה חלשה</string>
 	<string name="alerts_battery_detail" formatted="false">התראה כאשר מכשיר כלשהו מדווח על רמת סוללה של 20% ומטה</string>
@@ -11,7 +12,7 @@
 	<string name="alerts_notifications_off_detail">לא ניתן להציג התראות עד שתינתן ל–%1$s הרשאה לפרסם התראות</string>
 	<string name="alerts_open_settings">הגדרות</string>
 	<string name="alerts_retain_off">חלק מהחיישנים לא נשמרים</string>
-	<string name="alerts_retain_off_detail">Zigbee2MQTT לא שומר את %1$s, ולכן לא ניתן לבדוק את התראות הטמפרטורה שלהם כשהאפליקציה סגורה – הפעילו עבורם retain ב־Zigbee2MQTT</string>
+	<string name="alerts_retain_off_detail">Zigbee2MQTT לא שומר את %1$s, ולכן לא ניתן לבדוק את התראות הטמפרטורה והסוללה שלהם כשהאפליקציה סגורה – הפעילו עבורם retain ב־Zigbee2MQTT</string>
 	<string name="alerts_smoke">התראות עשן</string>
 	<string name="alerts_smoke_detail">התראה אם מכשיר כלשהו מדווח על זיהוי עשן</string>
 	<string name="alerts_smoke_test_detail">שולח התראה אמיתית (עם צליל, אם הופעל למעלה) באמצעות אותו היגיון בדיוק כמו התראת עשן אמיתית – דרך טובה לוודא שהיא באמת תמשוך את תשומת לבך לפני שתזדקק לה</string>
@@ -54,6 +55,9 @@
 	<string name="backup_wrong_password">סיסמה שגויה, או שהקובץ פגום</string>
 	<string name="battery_channel">התראות סוללה חלשה</string>
 	<string name="battery_channel_desc">התראה כאשר קריאת הסוללה של מכשיר יורדת לרמה נמוכה</string>
+	<string name="battery_critical_channel">התראות סוללה קריטיות</string>
+	<string name="battery_critical_text">יש לטעון את הסוללות עכשיו – התרוקנות מלאה עלולה להרוס לצמיתות סוללות אלקליין נטענות</string>
+	<string name="battery_critical_title">סוללה ברמה קריטית ב–%1$s (%2$d%%)</string>
 	<string name="battery_notif_test_text">כך נראית התראת סוללה חלשה</string>
 	<string name="battery_notif_text">הסוללה עומדת להיגמר – יש להקיש כדי לפתוח את %1$s</string>
 	<string name="battery_notif_text_percent">הסוללה ב–%1$d%% – יש להקיש כדי לפתוח את %2$s</string>
@@ -180,9 +184,12 @@
 	<string name="home_add_panel_to">הוספת לוח אל %1$s</string>
 	<string name="home_add_tile_to">הוספת אריח אל %1$s</string>
 	<string name="home_another_group">קבוצה אחרת</string>
+	<string name="home_battery_type_alkaline">סוללות אלקליין נטענות</string>
+	<string name="home_battery_type_alkaline_detail" formatted="false">אם הן מתרוקנות לגמרי, ייתכן שלא ייטענו שוב לעולם. מתריע ב–20% ומטה, ואז ב–10% ומטה שולח התראה קריטית ומציג חלון קופץ</string>
 	<string name="home_battery_type_cluster">סוג הסוללה של %1$s</string>
 	<string name="home_battery_type_nimh">סוללות NiMH נטענות</string>
 	<string name="home_battery_type_nimh_detail" formatted="false">סוללות NiMH פועלות במתח נמוך יותר מסוללות אלקליין או ליתיום, ולכן חיישנים מדווחים עליהן כמעט ריקות גם כשהן טעונות. מתריע מתחת ל–5% במקום 20% ומטה</string>
+	<string name="home_battery_type_standard">סוללות רגילות</string>
 	<string name="home_battery_type_title">סוג הסוללה של ‘%1$s’</string>
 	<string name="home_change_topic_broad_warning">הלוחות באשכול הזה לא חולקים כולם נושא מכשיר נקי אחד, אלא רק את מרחב השמות החשוף – כנראה כמה לוחות לא תואמים ולא מכשיר אמיתי אחד. העברה מחליפה רק את החלק המשותף הזה, ולכן ייתכן שהיא לא תחול כפי שציפית. כדאי לבדוק קודם את הלוחות של האשכול הזה אחד אחד</string>
 	<string name="home_change_topic_cluster">שינוי נושא עבור %1$s</string>
@@ -354,7 +361,7 @@
 	<string name="protocol_ws">WS – Web Sockets</string>
 	<string name="protocol_wss">WSS – Web Sockets Secure</string>
 	<string name="retain_warning_dont_show">אל תציג שוב</string>
-	<string name="retain_warning_text">Zigbee2MQTT לא שומר את החיישנים האלה, ולכן לא ניתן לבדוק את התראות הטמפרטורה שלהם כשהאפליקציה סגורה:\n\n%1$s\n\nהפעילו עבורם retain ב־Zigbee2MQTT, או הפעילו את %2$s בהגדרות.</string>
+	<string name="retain_warning_text">Zigbee2MQTT לא שומר את החיישנים האלה, ולכן לא ניתן לבדוק את התראות הטמפרטורה והסוללה שלהם כשהאפליקציה סגורה:\n\n%1$s\n\nהפעילו עבורם retain ב־Zigbee2MQTT, או הפעילו את %2$s בהגדרות.</string>
 	<string name="retain_warning_title">retain כבוי</string>
 	<string name="settings_about">מידע על האפליקציה</string>
 	<string name="settings_about_tagline">%1$s – בלי ענן, בלי חשבון, בלי נעילה</string>
@@ -398,7 +405,7 @@
 		<item quantity="two">הוסרו %1$d לוחות</item>
 	</plurals>
 	<string name="settings_periodic_checks">בדיקות תקופתיות</string>
-	<string name="settings_periodic_checks_detail">כש־%1$s כבוי, לבדוק התראות טמפרטורה בערך כל 15 דקות – נדרש retain מופעל ב־Zigbee2MQTT</string>
+	<string name="settings_periodic_checks_detail">כש־%1$s כבוי, לבדוק התראות טמפרטורה וסוללה בערך כל 15 דקות – נדרש retain מופעל ב־Zigbee2MQTT</string>
 	<string name="settings_tile_width">רוחב אריחים &amp; אשכולות</string>
 	<string name="settings_tile_width_detail">עד כמה אריחים (ולכן גם כרטיסי אשכול, ברוחב 3 אריחים) יכולים להתרחב, עד למילוי המסך – כרגע %1$ddp</string>
 	<string name="settings_lock_layout">נעילת הפריסה</string>

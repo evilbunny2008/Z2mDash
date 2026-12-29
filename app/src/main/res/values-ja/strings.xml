@@ -3,6 +3,7 @@
 	<string name="add_group_create">作成する</string>
 	<string name="add_group_name">グループ名</string>
 	<string name="add_group_title">グループの追加</string>
+	<string name="alerts_alkaline">充電式アルカリ電池アラート</string>
 	<string name="alerts_allow">許可する</string>
 	<string name="alerts_battery">バッテリー残量低下アラート</string>
 	<string name="alerts_battery_detail" formatted="false">いずれかのデバイスがバッテリー残量が 20% 以下であると報告した場合に通知します</string>
@@ -11,7 +12,7 @@
 	<string name="alerts_notifications_off_detail">%1$s が通知の投稿を許可されるまで、アラートは表示できません</string>
 	<string name="alerts_open_settings">設定</string>
 	<string name="alerts_retain_off">一部のセンサーが保持されていません</string>
-	<string name="alerts_retain_off_detail">Zigbee2MQTT が %1$s を保持していないため、アプリを閉じている間は温度アラートを確認できません – Zigbee2MQTT でこれらの retain をオンにしてください</string>
+	<string name="alerts_retain_off_detail">Zigbee2MQTT が %1$s を保持していないため、アプリを閉じている間は温度とバッテリーのアラートを確認できません – Zigbee2MQTT でこれらの retain をオンにしてください</string>
 	<string name="alerts_smoke">煙警報</string>
 	<string name="alerts_smoke_detail">いずれかのデバイスが煙の検出を報告した場合に通知します</string>
 	<string name="alerts_smoke_test_detail">本物の煙警報とまったく同じロジックを使用して、実際の通知 (上記で有効になっている場合は音付き) を発火します。これは、必要な前に実際に注意を引くかどうかを確認する良い方法です。</string>
@@ -54,6 +55,9 @@
 	<string name="backup_wrong_password">パスワードが間違っているか、ファイルが破損しています</string>
 	<string name="battery_channel">バッテリー残量低下アラート</string>
 	<string name="battery_channel_desc">デバイスのバッテリー測定値が低くなったときにアラートを送信</string>
+	<string name="battery_critical_channel">重大なバッテリーアラート</string>
+	<string name="battery_critical_text">今すぐ電池を充電してください – 完全に放電すると充電式アルカリ電池が使えなくなることがあります</string>
+	<string name="battery_critical_title">%1$s のバッテリー残量が危険な状態です (%2$d%%)</string>
 	<string name="battery_notif_test_text">バッテリー残量低下の通知は次のようになります</string>
 	<string name="battery_notif_text">バッテリーが低下しています – タップして %1$s を開きます</string>
 	<string name="battery_notif_text_percent">バッテリー残量は %1$d%% – タップして %2$s を開きます</string>
@@ -170,9 +174,12 @@
 	<string name="home_add_panel_to">%1$s にパネルを追加</string>
 	<string name="home_add_tile_to">%1$s にタイルを追加</string>
 	<string name="home_another_group">別のグループ</string>
+	<string name="home_battery_type_alkaline">充電式アルカリ電池</string>
+	<string name="home_battery_type_alkaline_detail" formatted="false">完全に放電すると、二度と充電できなくなることがあります。20% 以下で警告し、10% 以下になると重大アラートを送信してポップアップを表示します</string>
 	<string name="home_battery_type_cluster">%1$s の電池の種類</string>
 	<string name="home_battery_type_nimh">充電式 NiMH 電池</string>
 	<string name="home_battery_type_nimh_detail" formatted="false">NiMH はアルカリやリチウムより電圧が低いため、充電済みでもセンサーにはほぼ空と表示されます。20% ではなく 5% 以下で警告します</string>
+	<string name="home_battery_type_standard">標準の電池</string>
 	<string name="home_battery_type_title">「%1$s」の電池の種類</string>
 	<string name="home_change_topic_broad_warning">このクラスターのパネルはすべて、1 つのクリーンなデバイス トピックを共有しているわけではなく、その裸の名前空間だけを共有しています。おそらく、1 つの実際のデバイスではなく、いくつかの不一致のパネルです。移動すると、その共有部分のみが置き換えられるため、期待どおりに適用されない可能性があります。最初にこのクラスターのパネルを個別に確認する価値があります</string>
 	<string name="home_change_topic_cluster">%1$s のトピックを変更します</string>
@@ -338,7 +345,7 @@
 	<string name="protocol_ws">WS – ウェブソケット</string>
 	<string name="protocol_wss">WSS – 安全な Web ソケット</string>
 	<string name="retain_warning_dont_show">今後表示しない</string>
-	<string name="retain_warning_text">Zigbee2MQTT がこれらのセンサーを保持していないため、アプリを閉じている間は温度アラートを確認できません:\n\n%1$s\n\nZigbee2MQTT でこれらの retain をオンにするか、設定で「%2$s」をオンにしてください。</string>
+	<string name="retain_warning_text">Zigbee2MQTT がこれらのセンサーを保持していないため、アプリを閉じている間は温度とバッテリーのアラートを確認できません:\n\n%1$s\n\nZigbee2MQTT でこれらの retain をオンにするか、設定で「%2$s」をオンにしてください。</string>
 	<string name="retain_warning_title">retain がオフです</string>
 	<string name="settings_about">について</string>
 	<string name="settings_about_tagline">%1$s – クラウド、アカウント、ロックインなし</string>
@@ -372,7 +379,7 @@
 		<item quantity="other">%1$d 個のパネルを削除しました</item>
 	</plurals>
 	<string name="settings_periodic_checks">定期チェック</string>
-	<string name="settings_periodic_checks_detail">「%1$s」がオフの間、約 15 分ごとに温度アラートを確認します – Zigbee2MQTT で retain をオンにする必要があります</string>
+	<string name="settings_periodic_checks_detail">「%1$s」がオフの間、約 15 分ごとに温度とバッテリーのアラートを確認します – Zigbee2MQTT で retain をオンにする必要があります</string>
 	<string name="settings_tile_width">タイルとクラスターの幅</string>
 	<string name="settings_tile_width_detail">タイル (およびクラスター カード、つまり 3 タイル幅) の幅を画面いっぱいまで拡大できる範囲 – 現在 %1$ddp</string>
 	<string name="settings_lock_layout">レイアウトをロック</string>

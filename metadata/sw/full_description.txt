@@ -6,7 +6,7 @@ Dashibodi
 • Swichi zinaonyesha hali halisi ya kifaa, si amri ya mwisho iliyotumwa pekee.
 • Vitambuzi vya uwepo na ukaaji vinaonyeshwa kama "Imegunduliwa" au "Hakuna mtu".
 • Buruta na uachilie ili kupanga upya vikundi, makundi na vigae, pamoja na kutendua. "Funga Mpangilio" (umewashwa kwa chaguo-msingi) huzuia kusogeza kwa bahati mbaya.
-• Makundi huwekewa mpaka kifaa kisipotuma taarifa kwa zaidi ya saa moja (nyekundu), betri ikiwa chini (bluu) au mawimbi ya Zigbee yakiwa dhaifu (njano). Makundi yanayotumia betri za NiMH zinazochajiwa huhesabiwa kuwa chini ifikapo 5% pekee.
+• Makundi huwekewa mpaka kifaa kisipotuma taarifa kwa zaidi ya saa moja (nyekundu), betri ikiwa chini (bluu) au mawimbi ya Zigbee yakiwa dhaifu (njano). Makundi yanayotumia betri za NiMH zinazochajiwa huhesabiwa kuwa chini ifikapo 5% pekee. Betri za alkaline zinazochajiwa pia hupata tahadhari muhimu ifikapo 10%, kwa sababu kuisha kabisa kunaweza kuziharibu.
 • Menyu ya vichujio huonyesha tu vifaa vyenye betri ya chini au mawimbi dhaifu, au vitambuzi vya unyevu vilivyo chini au juu ya kiwango chake bora.
 • Inafanya kazi kwenye simu na Android TV.
 

@@ -3,6 +3,7 @@
 	<string name="add_group_create">Crear</string>
 	<string name="add_group_name">Nome do grupo</string>
 	<string name="add_group_title">Engadir grupo</string>
+	<string name="alerts_alkaline">Alertas de pilas alcalinas recargables</string>
 	<string name="alerts_allow">Permitir</string>
 	<string name="alerts_battery">Alertas de batería baixa</string>
 	<string name="alerts_battery_detail" formatted="false">Avisar cando algún dispositivo informe dun nivel de batería do 20% ou inferior</string>
@@ -11,7 +12,7 @@
 	<string name="alerts_notifications_off_detail">Non se poden mostrar alertas ata que se permita a %1$s publicar notificacións</string>
 	<string name="alerts_open_settings">Configuración</string>
 	<string name="alerts_retain_off">Algúns sensores non se reteñen</string>
-	<string name="alerts_retain_off_detail">Zigbee2MQTT non retén %1$s, así que as súas alertas de temperatura non se poden comprobar coa app pechada – activa retain para eles en Zigbee2MQTT</string>
+	<string name="alerts_retain_off_detail">Zigbee2MQTT non retén %1$s, así que as súas alertas de temperatura e batería non se poden comprobar coa app pechada – activa retain para eles en Zigbee2MQTT</string>
 	<string name="alerts_smoke">Alertas de fume</string>
 	<string name="alerts_smoke_detail">Avisar se algún dispositivo detecta fume</string>
 	<string name="alerts_smoke_test_detail">Envía unha notificación real (con son, se está activado enriba) usando exactamente a mesma lóxica que unha alerta de fume auténtica – unha boa forma de confirmar que de verdade chamará a túa atención antes de que a necesites</string>
@@ -54,6 +55,9 @@
 	<string name="backup_wrong_password">Contrasinal incorrecto ou o ficheiro está danado</string>
 	<string name="battery_channel">Alertas de batería baixa</string>
 	<string name="battery_channel_desc">Avisa cando a lectura da batería dun dispositivo baixa</string>
+	<string name="battery_critical_channel">Alertas críticas de batería</string>
+	<string name="battery_critical_text">Recarga as pilas agora – esgotalas por completo pode estragar para sempre as pilas alcalinas recargables</string>
+	<string name="battery_critical_title">%1$s: batería crítica (%2$d%%)</string>
 	<string name="battery_notif_test_text">Así se ve unha notificación de batería baixa</string>
 	<string name="battery_notif_text">A batería está a esgotarse – toca para abrir %1$s</string>
 	<string name="battery_notif_text_percent">Batería ao %1$d%% – toca para abrir %2$s</string>
@@ -175,9 +179,12 @@
 	<string name="home_add_panel_to">Engadir panel a %1$s</string>
 	<string name="home_add_tile_to">Engadir mosaico a %1$s</string>
 	<string name="home_another_group">outro grupo</string>
+	<string name="home_battery_type_alkaline">Pilas alcalinas recargables</string>
+	<string name="home_battery_type_alkaline_detail" formatted="false">Se se esgotan por completo, pode que non volvan cargar nunca. Avisa ao 20% ou menos e, ao 10% ou menos, envía unha alerta crítica e mostra unha xanela emerxente</string>
 	<string name="home_battery_type_cluster">Tipo de batería de %1$s</string>
 	<string name="home_battery_type_nimh">Pilas recargables NiMH</string>
 	<string name="home_battery_type_nimh_detail" formatted="false">As NiMH funcionan a menor voltaxe ca as alcalinas ou de litio, así que os sensores amósanas case baleiras mesmo cargadas. Avisa ao 5% ou menos en vez do 20%</string>
+	<string name="home_battery_type_standard">Pilas estándar</string>
 	<string name="home_battery_type_title">Tipo de batería de ‘%1$s’</string>
 	<string name="home_change_topic_broad_warning">Os paneis deste clúster non comparten todos un único tema de dispositivo limpo, só ese espazo de nomes simple – probablemente sexan uns cantos paneis que non encaixan en lugar dun único dispositivo real. Movelo substitúe só esa parte común, polo que pode que non se aplique como esperas. Paga a pena revisar primeiro os paneis deste clúster un por un</string>
 	<string name="home_change_topic_cluster">Cambiar o tema de %1$s</string>
@@ -346,7 +353,7 @@
 	<string name="protocol_ws">WS – Web Sockets</string>
 	<string name="protocol_wss">WSS – Web Sockets Secure</string>
 	<string name="retain_warning_dont_show">Non mostrar de novo</string>
-	<string name="retain_warning_text">Zigbee2MQTT non retén estes sensores, así que as súas alertas de temperatura non se poden comprobar coa app pechada:\n\n%1$s\n\nActiva retain para eles en Zigbee2MQTT, ou activa %2$s en Configuración.</string>
+	<string name="retain_warning_text">Zigbee2MQTT non retén estes sensores, así que as súas alertas de temperatura e batería non se poden comprobar coa app pechada:\n\n%1$s\n\nActiva retain para eles en Zigbee2MQTT, ou activa %2$s en Configuración.</string>
 	<string name="retain_warning_title">Retain está desactivado</string>
 	<string name="settings_about">Acerca de</string>
 	<string name="settings_about_tagline">%1$s – sen nube, sen conta, sen dependencias</string>
@@ -385,7 +392,7 @@
 		<item quantity="other">Elimináronse %1$d paneis</item>
 	</plurals>
 	<string name="settings_periodic_checks">Comprobacións periódicas</string>
-	<string name="settings_periodic_checks_detail">Mentres %1$s estea desactivado, comproba as alertas de temperatura aproximadamente cada 15 minutos – require retain activado en Zigbee2MQTT</string>
+	<string name="settings_periodic_checks_detail">Mentres %1$s estea desactivado, comproba as alertas de temperatura e batería aproximadamente cada 15 minutos – require retain activado en Zigbee2MQTT</string>
 	<string name="settings_tile_width">Largura de mosaicos e clústeres</string>
 	<string name="settings_tile_width_detail">Canto poden medrar os mosaicos (e polo tanto as tarxetas de clúster, de 3 mosaicos de largo), ata encher a pantalla – actualmente %1$ddp</string>
 	<string name="settings_lock_layout">Bloquear deseño</string>

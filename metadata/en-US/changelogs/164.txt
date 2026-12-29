@@ -1,0 +1,2 @@
+- The 15-minute background check now covers batteries too, so rechargeable alkaline batteries running low are caught while the app is closed (needs retain turned on in Zigbee2MQTT).
+- Critical alerts for rechargeable alkaline batteries now have their own switch and test button in the Alarm/Alert settings.

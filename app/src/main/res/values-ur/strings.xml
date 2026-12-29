@@ -3,6 +3,7 @@
 	<string name="add_group_create">بنائیں</string>
 	<string name="add_group_name">گروپ کا نام</string>
 	<string name="add_group_title">گروپ شامل کریں</string>
+	<string name="alerts_alkaline">ری چارج ہونے والی الکلائن کے الرٹس</string>
 	<string name="alerts_allow">اجازت دیں</string>
 	<string name="alerts_battery">کم بیٹری کے الرٹس</string>
 	<string name="alerts_battery_detail" formatted="false">جب کوئی بھی آلہ 20% یا اس سے کم بیٹری کی اطلاع دے تو مطلع کریں</string>
@@ -11,7 +12,7 @@
 	<string name="alerts_notifications_off_detail">جب تک %1$s کو اطلاعات بھیجنے کی اجازت نہیں دی جاتی، الرٹس نہیں دکھائے جا سکتے</string>
 	<string name="alerts_open_settings">ترتیبات</string>
 	<string name="alerts_retain_off">کچھ سینسرز برقرار نہیں رکھے جا رہے</string>
-	<string name="alerts_retain_off_detail">Zigbee2MQTT ‏%1$s کو برقرار نہیں رکھ رہا، اس لیے ایپ بند ہونے پر ان کے درجہ حرارت کے الرٹس چیک نہیں ہو سکتے – Zigbee2MQTT میں ان کے لیے retain آن کریں</string>
+	<string name="alerts_retain_off_detail">Zigbee2MQTT ‏%1$s کو برقرار نہیں رکھ رہا، اس لیے ایپ بند ہونے پر ان کے درجہ حرارت اور بیٹری کے الرٹس چیک نہیں ہو سکتے – Zigbee2MQTT میں ان کے لیے retain آن کریں</string>
 	<string name="alerts_smoke">دھوئیں کے الرٹس</string>
 	<string name="alerts_smoke_detail">اگر کوئی بھی آلہ دھواں پائے جانے کی اطلاع دے تو مطلع کریں</string>
 	<string name="alerts_smoke_test_detail">اصل دھوئیں کے الرٹ والی بالکل وہی منطق استعمال کرتے ہوئے ایک حقیقی اطلاع (آواز کے ساتھ، اگر اوپر فعال ہو) بھیجتا ہے – ضرورت پڑنے سے پہلے یہ تصدیق کرنے کا اچھا طریقہ کہ یہ واقعی آپ کی توجہ حاصل کرے گا</string>
@@ -54,6 +55,9 @@
 	<string name="backup_wrong_password">غلط پاس ورڈ، یا فائل خراب ہے</string>
 	<string name="battery_channel">کم بیٹری کے الرٹس</string>
 	<string name="battery_channel_desc">جب کسی آلے کی بیٹری کم ہو جائے تو الرٹ کرتا ہے</string>
+	<string name="battery_critical_channel">بیٹری کے سنگین الرٹس</string>
+	<string name="battery_critical_text">بیٹریاں ابھی ری چارج کریں – مکمل ختم ہونے سے ری چارج ہونے والی الکلائن بیٹریاں ہمیشہ کے لیے خراب ہو سکتی ہیں</string>
+	<string name="battery_critical_title">%1$s کی بیٹری انتہائی کم ہے (%2$d%%)</string>
 	<string name="battery_notif_test_text">کم بیٹری کی اطلاع ایسی دکھتی ہے</string>
 	<string name="battery_notif_text">بیٹری ختم ہو رہی ہے – %1$s کھولنے کے لیے تھپتھپائیں</string>
 	<string name="battery_notif_text_percent">بیٹری %1$d%% – %2$s کھولنے کے لیے تھپتھپائیں</string>
@@ -175,9 +179,12 @@
 	<string name="home_add_panel_to">%1$s میں پینل شامل کریں</string>
 	<string name="home_add_tile_to">%1$s میں ٹائل شامل کریں</string>
 	<string name="home_another_group">دوسرا گروپ</string>
+	<string name="home_battery_type_alkaline">ری چارج ہونے والی الکلائن بیٹریاں</string>
+	<string name="home_battery_type_alkaline_detail" formatted="false">مکمل ختم ہونے پر یہ شاید دوبارہ کبھی چارج نہ ہوں۔ 20% یا کم ہونے پر خبردار کرتا ہے، پھر 10% یا کم ہونے پر سنگین الرٹ بھیجتا اور پاپ اپ دکھاتا ہے</string>
 	<string name="home_battery_type_cluster">%1$s کے لیے بیٹری کی قسم</string>
 	<string name="home_battery_type_nimh">ری چارج ہونے والی NiMH بیٹریاں</string>
 	<string name="home_battery_type_nimh_detail" formatted="false">NiMH الکلائن یا لیتھیم سے کم وولٹیج پر چلتی ہے، اس لیے چارج ہونے پر بھی سینسر اسے تقریباً ختم دکھاتے ہیں۔ 20% کے بجائے 5% یا کم ہونے پر خبردار کرتا ہے</string>
+	<string name="home_battery_type_standard">عام بیٹریاں</string>
 	<string name="home_battery_type_title">‘%1$s’ کے لیے بیٹری کی قسم</string>
 	<string name="home_change_topic_broad_warning">اس کلسٹر کے تمام پینلز ایک واضح آلہ ٹاپک شیئر نہیں کرتے، صرف وہ عام نیم اسپیس مشترک ہے – غالباً یہ ایک حقیقی آلے کے بجائے چند غیر مطابق پینلز ہیں۔ اسے منتقل کرنے سے صرف مشترکہ حصہ تبدیل ہوتا ہے، اس لیے ممکن ہے یہ آپ کی توقع کے مطابق لاگو نہ ہو۔ بہتر ہے پہلے اس کلسٹر کے پینلز ایک ایک کر کے چیک کر لیں</string>
 	<string name="home_change_topic_cluster">%1$s کا ٹاپک تبدیل کریں</string>
@@ -346,7 +353,7 @@
 	<string name="protocol_ws">WS – Web Sockets</string>
 	<string name="protocol_wss">WSS – Web Sockets Secure</string>
 	<string name="retain_warning_dont_show">دوبارہ نہ دکھائیں</string>
-	<string name="retain_warning_text">Zigbee2MQTT ان سینسرز کو برقرار نہیں رکھ رہا، اس لیے ایپ بند ہونے پر ان کے درجہ حرارت کے الرٹس چیک نہیں ہو سکتے:\n\n%1$s\n\nZigbee2MQTT میں ان کے لیے retain آن کریں، یا ترتیبات میں %2$s آن کریں۔</string>
+	<string name="retain_warning_text">Zigbee2MQTT ان سینسرز کو برقرار نہیں رکھ رہا، اس لیے ایپ بند ہونے پر ان کے درجہ حرارت اور بیٹری کے الرٹس چیک نہیں ہو سکتے:\n\n%1$s\n\nZigbee2MQTT میں ان کے لیے retain آن کریں، یا ترتیبات میں %2$s آن کریں۔</string>
 	<string name="retain_warning_title">Retain بند ہے</string>
 	<string name="settings_about">بارے میں</string>
 	<string name="settings_about_tagline">%1$s – کوئی کلاؤڈ نہیں، کوئی اکاؤنٹ نہیں، کوئی پابندی نہیں</string>
@@ -385,7 +392,7 @@
 		<item quantity="other">%1$d پینلز ہٹا دیے گئے</item>
 	</plurals>
 	<string name="settings_periodic_checks">وقتاً فوقتاً جانچ</string>
-	<string name="settings_periodic_checks_detail">جب %1$s بند ہو، تقریباً ہر 15 منٹ بعد درجہ حرارت کے الرٹس چیک کریں – Zigbee2MQTT میں retain آن ہونا ضروری ہے</string>
+	<string name="settings_periodic_checks_detail">جب %1$s بند ہو، تقریباً ہر 15 منٹ بعد درجہ حرارت اور بیٹری کے الرٹس چیک کریں – Zigbee2MQTT میں retain آن ہونا ضروری ہے</string>
 	<string name="settings_tile_width">ٹائل اور کلسٹر کی چوڑائی</string>
 	<string name="settings_tile_width_detail">ٹائلز (اور اس لیے 3 ٹائل چوڑے کلسٹر کارڈز) اسکرین بھرنے تک کتنے چوڑے ہو سکتے ہیں – فی الحال %1$ddp</string>
 	<string name="settings_lock_layout">لے آؤٹ لاک کریں</string>

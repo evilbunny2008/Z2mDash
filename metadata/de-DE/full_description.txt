@@ -6,7 +6,7 @@ Dashboard
 • Schalter zeigen den tatsächlichen Zustand des Geräts, nicht nur den zuletzt gesendeten Befehl.
 • Anwesenheits- und Belegungssensoren werden als "Erkannt" oder "Frei" angezeigt.
 • Gruppen, Cluster und Kacheln per Drag & Drop umsortieren, mit Rückgängig. "Layout sperren" (standardmäßig an) verhindert versehentliches Verschieben.
-• Cluster werden umrandet, wenn ein Gerät seit über einer Stunde nichts gemeldet hat (rot), der Akku schwach ist (blau) oder das Zigbee-Signal schwach ist (gelb). Cluster mit wiederaufladbaren NiMH-Akkus gelten erst bei 5 % als schwach.
+• Cluster werden umrandet, wenn ein Gerät seit über einer Stunde nichts gemeldet hat (rot), der Akku schwach ist (blau) oder das Zigbee-Signal schwach ist (gelb). Cluster mit wiederaufladbaren NiMH-Akkus gelten erst bei 5 % als schwach. Für wiederaufladbare Alkalibatterien gibt es bei 10 % zusätzlich eine kritische Warnung, da vollständiges Entladen sie zerstören kann.
 • Ein Filtermenü zeigt nur Geräte mit schwachem Akku oder schwachem Signal oder Feuchtigkeitssensoren unter bzw. über ihrem Idealbereich.
 • Läuft auf Handys und Android TV.
 

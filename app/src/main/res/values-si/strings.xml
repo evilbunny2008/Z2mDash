@@ -3,6 +3,7 @@
 	<string name="add_group_create">සාදන්න</string>
 	<string name="add_group_name">කණ්ඩායමේ නම</string>
 	<string name="add_group_title">කණ්ඩායමක් එක් කරන්න</string>
+	<string name="alerts_alkaline">නැවත ආරෝපණය කළ හැකි ඇල්කලයින් ඇඟවීම්</string>
 	<string name="alerts_allow">ඉඩ දෙන්න</string>
 	<string name="alerts_battery">අඩු බැටරි ඇඟවීම්</string>
 	<string name="alerts_battery_detail" formatted="false">ඕනෑම උපාංගයක් 20% හෝ ඊට අඩු බැටරි මට්ටමක් වාර්තා කරන විට දැනුම් දෙන්න</string>
@@ -11,7 +12,7 @@
 	<string name="alerts_notifications_off_detail">%1$s හට දැනුම්දීම් පළ කිරීමට ඉඩ දෙන තුරු ඇඟවීම් පෙන්විය නොහැක</string>
 	<string name="alerts_open_settings">සැකසීම්</string>
 	<string name="alerts_retain_off">සමහර සංවේදක රඳවා නොගනී</string>
-	<string name="alerts_retain_off_detail">Zigbee2MQTT %1$s රඳවා නොගන්නා බැවින්, යෙදුම වසා ඇති විට ඒවායේ උෂ්ණත්ව ඇඟවීම් පරීක්ෂා කළ නොහැක – Zigbee2MQTT තුළ ඒවා සඳහා retain සක්‍රිය කරන්න</string>
+	<string name="alerts_retain_off_detail">Zigbee2MQTT %1$s රඳවා නොගන්නා බැවින්, යෙදුම වසා ඇති විට ඒවායේ උෂ්ණත්ව සහ බැටරි ඇඟවීම් පරීක්ෂා කළ නොහැක – Zigbee2MQTT තුළ ඒවා සඳහා retain සක්‍රිය කරන්න</string>
 	<string name="alerts_smoke">දුම් ඇඟවීම්</string>
 	<string name="alerts_smoke_detail">ඕනෑම උපාංගයක් දුම් අනාවරණය වූ බව වාර්තා කළහොත් දැනුම් දෙන්න</string>
 	<string name="alerts_smoke_test_detail">සැබෑ දුම් ඇඟවීමකට සමාන තර්කනයම භාවිතයෙන් සැබෑ දැනුම්දීමක් (ඉහත සක්‍රිය කර ඇත්නම් ශබ්දය සමඟ) යවයි – ඔබට එය අවශ්‍ය වීමට පෙර එය සැබවින්ම ඔබේ අවධානය ලබා ගන්නා බව තහවුරු කිරීමට හොඳ ක්‍රමයකි</string>
@@ -54,6 +55,9 @@
 	<string name="backup_wrong_password">වැරදි මුරපදය, නැතහොත් ගොනුව දූෂිතයි</string>
 	<string name="battery_channel">අඩු බැටරි ඇඟවීම්</string>
 	<string name="battery_channel_desc">උපාංගයක බැටරි කියවීම අඩු වන විට අනතුරු අඟවයි</string>
+	<string name="battery_critical_channel">තීරණාත්මක බැටරි ඇඟවීම්</string>
+	<string name="battery_critical_text">දැන්ම බැටරි ආරෝපණය කරන්න – සම්පූර්ණයෙන්ම බැස යාමෙන් නැවත ආරෝපණය කළ හැකි ඇල්කලයින් බැටරි සදහටම විනාශ විය හැක</string>
+	<string name="battery_critical_title">%1$s බැටරිය ඉතා අඩුයි (%2$d%%)</string>
 	<string name="battery_notif_test_text">අඩු බැටරි දැනුම්දීමක් පෙනෙන්නේ මෙලෙසයි</string>
 	<string name="battery_notif_text">බැටරිය අඩු වෙමින් පවතී – %1$s විවෘත කිරීමට තට්ටු කරන්න</string>
 	<string name="battery_notif_text_percent">බැටරිය %1$d%% – %2$s විවෘත කිරීමට තට්ටු කරන්න</string>
@@ -175,9 +179,12 @@
 	<string name="home_add_panel_to">%1$s වෙත පුවරුවක් එක් කරන්න</string>
 	<string name="home_add_tile_to">%1$s වෙත ටයිලයක් එක් කරන්න</string>
 	<string name="home_another_group">වෙනත් කණ්ඩායමක්</string>
+	<string name="home_battery_type_alkaline">නැවත ආරෝපණය කළ හැකි ඇල්කලයින් බැටරි</string>
+	<string name="home_battery_type_alkaline_detail" formatted="false">සම්පූර්ණයෙන්ම බැස ගියහොත් ඒවා නැවත කිසිදා ආරෝපණය නොවිය හැක. 20% හෝ අඩු විට අනතුරු අඟවයි, ඉන්පසු 10% හෝ අඩු විට තීරණාත්මක ඇඟවීමක් යවා උත්පතන කවුළුවක් පෙන්වයි</string>
 	<string name="home_battery_type_cluster">%1$s සඳහා බැටරි වර්ගය</string>
 	<string name="home_battery_type_nimh">නැවත ආරෝපණය කළ හැකි NiMH බැටරි</string>
 	<string name="home_battery_type_nimh_detail" formatted="false">NiMH ඇල්කලයින් හෝ ලිතියම් වලට වඩා අඩු වෝල්ටීයතාවයකින් ක්‍රියා කරයි, එබැවින් ආරෝපණය කර ඇති විට පවා සංවේදක එය බොහෝ දුරට හිස් බව වාර්තා කරයි. 20% හෝ අඩු වෙනුවට 5% ට අඩු විට අනතුරු අඟවයි</string>
+	<string name="home_battery_type_standard">සාමාන්‍ය බැටරි</string>
 	<string name="home_battery_type_title">‘%1$s’ සඳහා බැටරි වර්ගය</string>
 	<string name="home_change_topic_broad_warning">මෙම පොකුරේ පුවරු සියල්ලම එක් පිරිසිදු උපාංග මාතෘකාවක් බෙදා නොගනී, එම හිස් නාම අවකාශය පමණි – බොහෝ විට එක් සැබෑ උපාංගයක් වෙනුවට නොගැළපෙන පුවරු කිහිපයක් විය හැක. එය ගෙන යාම එම පොදු කොටස පමණක් ප්‍රතිස්ථාපනය කරයි, එබැවින් එය ඔබ බලාපොරොත්තු වන ආකාරයට ක්‍රියා නොකළ හැක. පළමුව මෙම පොකුරේ පුවරු එකින් එක පරීක්ෂා කිරීම වටී</string>
 	<string name="home_change_topic_cluster">%1$s සඳහා මාතෘකාව වෙනස් කරන්න</string>
@@ -346,7 +353,7 @@
 	<string name="protocol_ws">WS – Web Sockets</string>
 	<string name="protocol_wss">WSS – Web Sockets Secure</string>
 	<string name="retain_warning_dont_show">නැවත නොපෙන්වන්න</string>
-	<string name="retain_warning_text">Zigbee2MQTT මෙම සංවේදක රඳවා නොගන්නා බැවින්, යෙදුම වසා ඇති විට ඒවායේ උෂ්ණත්ව ඇඟවීම් පරීක්ෂා කළ නොහැක:\n\n%1$s\n\nZigbee2MQTT තුළ ඒවා සඳහා retain සක්‍රිය කරන්න, නැතහොත් සැකසීම් තුළ %2$s සක්‍රිය කරන්න.</string>
+	<string name="retain_warning_text">Zigbee2MQTT මෙම සංවේදක රඳවා නොගන්නා බැවින්, යෙදුම වසා ඇති විට ඒවායේ උෂ්ණත්ව සහ බැටරි ඇඟවීම් පරීක්ෂා කළ නොහැක:\n\n%1$s\n\nZigbee2MQTT තුළ ඒවා සඳහා retain සක්‍රිය කරන්න, නැතහොත් සැකසීම් තුළ %2$s සක්‍රිය කරන්න.</string>
 	<string name="retain_warning_title">Retain අක්‍රියයි</string>
 	<string name="settings_about">පිළිබඳව</string>
 	<string name="settings_about_tagline">%1$s – වලාකුළක් නැත, ගිණුමක් නැත, බැඳීමක් නැත</string>
@@ -385,7 +392,7 @@
 		<item quantity="other">පුවරු %1$d ක් ඉවත් කළා</item>
 	</plurals>
 	<string name="settings_periodic_checks">කාලානුරූප පරීක්ෂා</string>
-	<string name="settings_periodic_checks_detail">%1$s අක්‍රිය විට, දළ වශයෙන් සෑම මිනිත්තු 15කට වරක් උෂ්ණත්ව ඇඟවීම් පරීක්ෂා කරන්න – Zigbee2MQTT තුළ retain සක්‍රිය විය යුතුය</string>
+	<string name="settings_periodic_checks_detail">%1$s අක්‍රිය විට, දළ වශයෙන් සෑම මිනිත්තු 15කට වරක් උෂ්ණත්ව සහ බැටරි ඇඟවීම් පරීක්ෂා කරන්න – Zigbee2MQTT තුළ retain සක්‍රිය විය යුතුය</string>
 	<string name="settings_tile_width">ටයිල් &amp; පොකුරු පළල</string>
 	<string name="settings_tile_width_detail">ටයිල් (එබැවින් ටයිල් 3 ක් පළල පොකුරු කාඩ්පත්) කොතරම් පළල් විය හැකිද, තිරය පිරෙන තෙක් – දැනට %1$ddp</string>
 	<string name="settings_lock_layout">පිරිසැලසුම අගුළු දමන්න</string>

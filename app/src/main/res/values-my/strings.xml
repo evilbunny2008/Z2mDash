@@ -3,6 +3,7 @@
 	<string name="add_group_create">ဖန်တီးရန်</string>
 	<string name="add_group_name">အုပ်စုအမည်</string>
 	<string name="add_group_title">အုပ်စု ထည့်ရန်</string>
+	<string name="alerts_alkaline">အားပြန်သွင်းနိုင်သော alkaline သတိပေးချက်များ</string>
 	<string name="alerts_allow">ခွင့်ပြုရန်</string>
 	<string name="alerts_battery">ဘက်ထရီအားနည်း သတိပေးချက်များ</string>
 	<string name="alerts_battery_detail" formatted="false">မည်သည့်စက်ပစ္စည်းမဆို ဘက်ထရီ 20% သို့မဟုတ် ယင်းထက်နည်းကြောင်း ပြသပါက အကြောင်းကြားရန်</string>
@@ -11,7 +12,7 @@
 	<string name="alerts_notifications_off_detail">%1$s ကို အကြောင်းကြားချက်များ ပို့ခွင့်မပြုမချင်း သတိပေးချက်များကို ပြသ၍မရပါ</string>
 	<string name="alerts_open_settings">ဆက်တင်များ</string>
 	<string name="alerts_retain_off">အာရုံခံကိရိယာအချို့ကို ထိန်းသိမ်းမထားပါ</string>
-	<string name="alerts_retain_off_detail">Zigbee2MQTT သည် %1$s ကို ထိန်းသိမ်းမထားသောကြောင့် အက်ပ်ပိတ်ထားစဉ် ၎င်းတို့၏ အပူချိန်သတိပေးချက်များကို စစ်ဆေး၍မရပါ – Zigbee2MQTT တွင် ၎င်းတို့အတွက် retain ကို ဖွင့်ပါ</string>
+	<string name="alerts_retain_off_detail">Zigbee2MQTT သည် %1$s ကို ထိန်းသိမ်းမထားသောကြောင့် အက်ပ်ပိတ်ထားစဉ် ၎င်းတို့၏ အပူချိန်နှင့် ဘက်ထရီ သတိပေးချက်များကို စစ်ဆေး၍မရပါ – Zigbee2MQTT တွင် ၎င်းတို့အတွက် retain ကို ဖွင့်ပါ</string>
 	<string name="alerts_smoke">မီးခိုး သတိပေးချက်များ</string>
 	<string name="alerts_smoke_detail">မည်သည့်စက်ပစ္စည်းမဆို မီးခိုးတွေ့ရှိကြောင်း ပြသပါက အကြောင်းကြားရန်</string>
 	<string name="alerts_smoke_test_detail">အမှန်တကယ် မီးခိုးသတိပေးချက်နှင့် တူညီသော နည်းလမ်းအတိုင်း အကြောင်းကြားချက်အစစ်တစ်ခု (အထက်တွင် ဖွင့်ထားပါက အသံပါ) ပို့ပေးသည် – လိုအပ်လာချိန်မတိုင်မီ သင့်အာရုံကို တကယ်ဆွဲနိုင်ကြောင်း စစ်ဆေးရန် ကောင်းသောနည်းလမ်းဖြစ်သည်</string>
@@ -54,6 +55,9 @@
 	<string name="backup_wrong_password">စကားဝှက် မှားနေသည်၊ သို့မဟုတ် ဖိုင် ပျက်စီးနေသည်</string>
 	<string name="battery_channel">ဘက်ထရီအားနည်း သတိပေးချက်များ</string>
 	<string name="battery_channel_desc">စက်ပစ္စည်းတစ်ခု၏ ဘက်ထရီ အားနည်းလာသောအခါ သတိပေးသည်</string>
+	<string name="battery_critical_channel">အရေးကြီး ဘက်ထရီသတိပေးချက်များ</string>
+	<string name="battery_critical_text">ဘက်ထရီများကို ယခုအားသွင်းပါ – လုံးဝကုန်သွားခြင်းက အားပြန်သွင်းနိုင်သော alkaline ဘက်ထရီများကို အပြီးပျက်စီးစေနိုင်သည်</string>
+	<string name="battery_critical_title">%1$s ဘက်ထရီ အလွန်အားနည်း (%2$d%%)</string>
 	<string name="battery_notif_test_text">ဘက်ထရီအားနည်း အကြောင်းကြားချက်သည် ဤသို့ ပေါ်ပါမည်</string>
 	<string name="battery_notif_text">ဘက်ထရီ အားနည်းလာနေသည် – %1$s ကို ဖွင့်ရန် နှိပ်ပါ</string>
 	<string name="battery_notif_text_percent">ဘက်ထရီ %1$d%% – %2$s ကို ဖွင့်ရန် နှိပ်ပါ</string>
@@ -170,9 +174,12 @@
 	<string name="home_add_panel_to">%1$s သို့ panel ထည့်ရန်</string>
 	<string name="home_add_tile_to">%1$s သို့ tile ထည့်ရန်</string>
 	<string name="home_another_group">အခြားအုပ်စု</string>
+	<string name="home_battery_type_alkaline">အားပြန်သွင်းနိုင်သော alkaline ဘက်ထရီများ</string>
+	<string name="home_battery_type_alkaline_detail" formatted="false">လုံးဝကုန်သွားပါက နောက်ထပ် ဘယ်တော့မှ အားသွင်း၍မရတော့နိုင်ပါ။ 20% သို့မဟုတ် ယင်းထက်နည်းလျှင် သတိပေးပြီး၊ 10% သို့မဟုတ် ယင်းထက်နည်းလျှင် အရေးကြီးသတိပေးချက်ပို့ကာ ပေါ့ပ်အပ်ပြသည်</string>
 	<string name="home_battery_type_cluster">%1$s အတွက် ဘက်ထရီ အမျိုးအစား</string>
 	<string name="home_battery_type_nimh">အားပြန်သွင်းနိုင်သော NiMH ဘက်ထရီများ</string>
 	<string name="home_battery_type_nimh_detail" formatted="false">NiMH သည် alkaline သို့မဟုတ် lithium ထက် ဗို့အားနည်းသောကြောင့် အားပြည့်နေသော်လည်း အာရုံခံကိရိယာများက ကုန်လုနီးပါးဟု ပြသည်။ 20% အစား 5% သို့မဟုတ် ယင်းထက်နည်းမှ သတိပေးသည်</string>
+	<string name="home_battery_type_standard">သာမန်ဘက်ထရီများ</string>
 	<string name="home_battery_type_title">‘%1$s’ အတွက် ဘက်ထရီ အမျိုးအစား</string>
 	<string name="home_change_topic_broad_warning">ဤ cluster ၏ panel များအားလုံးသည် သန့်ရှင်းသော စက်ပစ္စည်း topic တစ်ခုတည်းကို မျှဝေမထားဘဲ namespace သက်သက်ကိုသာ မျှဝေထားသည် – စက်ပစ္စည်းအစစ်တစ်ခုထက် မကိုက်ညီသော panel အချို့ ဖြစ်နိုင်သည်။ ၎င်းကို ရွှေ့ခြင်းသည် မျှဝေထားသော အပိုင်းကိုသာ အစားထိုးသဖြင့် သင်မျှော်လင့်သည့်အတိုင်း ဖြစ်မလာနိုင်ပါ။ ဤ cluster ၏ panel များကို တစ်ခုချင်း ဦးစွာ စစ်ဆေးသင့်သည်</string>
 	<string name="home_change_topic_cluster">%1$s အတွက် topic ပြောင်းရန်</string>
@@ -338,7 +345,7 @@
 	<string name="protocol_ws">WS – Web Sockets</string>
 	<string name="protocol_wss">WSS – Web Sockets Secure</string>
 	<string name="retain_warning_dont_show">နောက်ထပ် မပြပါနှင့်</string>
-	<string name="retain_warning_text">Zigbee2MQTT သည် ဤအာရုံခံကိရိယာများကို ထိန်းသိမ်းမထားသောကြောင့် အက်ပ်ပိတ်ထားစဉ် ၎င်းတို့၏ အပူချိန်သတိပေးချက်များကို စစ်ဆေး၍မရပါ-\n\n%1$s\n\nZigbee2MQTT တွင် ၎င်းတို့အတွက် retain ကို ဖွင့်ပါ သို့မဟုတ် ဆက်တင်များတွင် %2$s ကို ဖွင့်ပါ။</string>
+	<string name="retain_warning_text">Zigbee2MQTT သည် ဤအာရုံခံကိရိယာများကို ထိန်းသိမ်းမထားသောကြောင့် အက်ပ်ပိတ်ထားစဉ် ၎င်းတို့၏ အပူချိန်နှင့် ဘက်ထရီ သတိပေးချက်များကို စစ်ဆေး၍မရပါ-\n\n%1$s\n\nZigbee2MQTT တွင် ၎င်းတို့အတွက် retain ကို ဖွင့်ပါ သို့မဟုတ် ဆက်တင်များတွင် %2$s ကို ဖွင့်ပါ။</string>
 	<string name="retain_warning_title">Retain ပိတ်ထားသည်</string>
 	<string name="settings_about">အကြောင်း</string>
 	<string name="settings_about_tagline">%1$s – cloud မလို၊ အကောင့်မလို၊ ချုပ်နှောင်မှုမရှိ</string>
@@ -372,7 +379,7 @@
 		<item quantity="other">panel %1$d ခုကို ဖယ်ရှားပြီးပါပြီ</item>
 	</plurals>
 	<string name="settings_periodic_checks">အချိန်အပိုင်းအခြားအလိုက် စစ်ဆေးမှုများ</string>
-	<string name="settings_periodic_checks_detail">%1$s ပိတ်ထားစဉ် အပူချိန်သတိပေးချက်များကို ၁၅ မိနစ်ခန့်တိုင်း စစ်ဆေးပါ – Zigbee2MQTT တွင် retain ဖွင့်ထားရန် လိုအပ်သည်</string>
+	<string name="settings_periodic_checks_detail">%1$s ပိတ်ထားစဉ် အပူချိန်နှင့် ဘက်ထရီ သတိပေးချက်များကို ၁၅ မိနစ်ခန့်တိုင်း စစ်ဆေးပါ – Zigbee2MQTT တွင် retain ဖွင့်ထားရန် လိုအပ်သည်</string>
 	<string name="settings_tile_width">Tile နှင့် Cluster အကျယ်</string>
 	<string name="settings_tile_width_detail">tile များ (ထို့ကြောင့် tile ၃ ခုစာ ကျယ်သော cluster ကတ်များ) မျက်နှာပြင်အပြည့်အထိ မည်မျှ ကျယ်နိုင်သည် – လက်ရှိ %1$ddp</string>
 	<string name="settings_lock_layout">အပြင်အဆင်ကို လော့ခ်ချရန်</string>

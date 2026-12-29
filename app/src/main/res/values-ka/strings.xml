@@ -3,6 +3,7 @@
 	<string name="add_group_create">შექმნა</string>
 	<string name="add_group_name">ჯგუფის სახელი</string>
 	<string name="add_group_title">ჯგუფის დამატება</string>
+	<string name="alerts_alkaline">დატენვადი ტუტე ბატარეების გაფრთხილებები</string>
 	<string name="alerts_allow">დაშვება</string>
 	<string name="alerts_battery">დაბალი ბატარეის გაფრთხილებები</string>
 	<string name="alerts_battery_detail" formatted="false">შეტყობინება, როცა რომელიმე მოწყობილობა 20% ან ნაკლებ ბატარეის დონეს აფიქსირებს</string>
@@ -11,7 +12,7 @@
 	<string name="alerts_notifications_off_detail">გაფრთხილებები ვერ გამოჩნდება, სანამ %1$s-ს არ მიეცემა შეტყობინებების გამოქვეყნების ნებართვა</string>
 	<string name="alerts_open_settings">პარამეტრები</string>
 	<string name="alerts_retain_off">ზოგიერთი სენსორი არ ინახება</string>
-	<string name="alerts_retain_off_detail">Zigbee2MQTT არ ინახავს %1$s-ს, ამიტომ მათი ტემპერატურის გაფრთხილებების შემოწმება შეუძლებელია, სანამ აპი დახურულია – ჩართეთ მათთვის retain Zigbee2MQTT-ში</string>
+	<string name="alerts_retain_off_detail">Zigbee2MQTT არ ინახავს %1$s-ს, ამიტომ მათი ტემპერატურისა და ბატარეის გაფრთხილებების შემოწმება შეუძლებელია, სანამ აპი დახურულია – ჩართეთ მათთვის retain Zigbee2MQTT-ში</string>
 	<string name="alerts_smoke">კვამლის გაფრთხილებები</string>
 	<string name="alerts_smoke_detail">შეტყობინება, თუ რომელიმე მოწყობილობა კვამლს აღმოაჩენს</string>
 	<string name="alerts_smoke_test_detail">აგზავნის რეალურ შეტყობინებას (ხმით, თუ ზემოთ ჩართულია) ზუსტად იმავე ლოგიკით, როგორც ნამდვილი კვამლის გაფრთხილება – კარგი გზაა იმის დასადასტურებლად, რომ ის ნამდვილად მიიპყრობს თქვენს ყურადღებას, სანამ დაგჭირდებათ</string>
@@ -54,6 +55,9 @@
 	<string name="backup_wrong_password">არასწორი პაროლი, ან ფაილი დაზიანებულია</string>
 	<string name="battery_channel">დაბალი ბატარეის გაფრთხილებები</string>
 	<string name="battery_channel_desc">გაფრთხილებები, როცა მოწყობილობის ბატარეის მაჩვენებელი იკლებს</string>
+	<string name="battery_critical_channel">ბატარეის კრიტიკული გაფრთხილებები</string>
+	<string name="battery_critical_text">დატენეთ ბატარეები ახლავე – სრულმა დაცლამ შეიძლება სამუდამოდ გააფუჭოს დატენვადი ტუტე ბატარეები</string>
+	<string name="battery_critical_title">%1$s: ბატარეა კრიტიკულ დონეზეა (%2$d%%)</string>
 	<string name="battery_notif_test_text">ასე გამოიყურება დაბალი ბატარეის შეტყობინება</string>
 	<string name="battery_notif_text">ბატარეა იცლება – შეეხეთ %1$s-ის გასახსნელად</string>
 	<string name="battery_notif_text_percent">ბატარეა %1$d%% – შეეხეთ %2$s-ის გასახსნელად</string>
@@ -175,9 +179,12 @@
 	<string name="home_add_panel_to">პანელის დამატება: %1$s</string>
 	<string name="home_add_tile_to">ფილის დამატება: %1$s</string>
 	<string name="home_another_group">სხვა ჯგუფი</string>
+	<string name="home_battery_type_alkaline">დატენვადი ტუტე ბატარეები</string>
+	<string name="home_battery_type_alkaline_detail" formatted="false">სრულად დაცლის შემდეგ შეიძლება ვეღარასოდეს დაიტენოს. აფრთხილებს 20%–ზე ან ნაკლებზე, შემდეგ კი 10%–ზე ან ნაკლებზე აგზავნის კრიტიკულ გაფრთხილებას და აჩვენებს ამომხტარ ფანჯარას</string>
 	<string name="home_battery_type_cluster">ბატარეის ტიპი: %1$s</string>
 	<string name="home_battery_type_nimh">დატენვადი NiMH ბატარეები</string>
 	<string name="home_battery_type_nimh_detail" formatted="false">NiMH მუშაობს უფრო დაბალ ძაბვაზე, ვიდრე ტუტე ან ლითიუმის ბატარეები, ამიტომ სენსორები დამუხტულსაც თითქმის დაცლილად აჩვენებენ. აფრთხილებს 5%–ზე ან ნაკლებზე 20%–ის ნაცვლად</string>
+	<string name="home_battery_type_standard">სტანდარტული ბატარეები</string>
 	<string name="home_battery_type_title">ბატარეის ტიპი: „%1$s“</string>
 	<string name="home_change_topic_broad_warning">ამ კლასტერის პანელებს საერთო მკაფიო მოწყობილობის თემა არ აქვთ, მხოლოდ ეს შიშველი სახელთა სივრცე – სავარაუდოდ ეს რამდენიმე შეუსაბამო პანელია და არა ერთი რეალური მოწყობილობა. გადატანა მხოლოდ ამ საერთო ნაწილს ჩაანაცვლებს, ამიტომ შესაძლოა მოსალოდნელად არ იმუშაოს. ჯობს ჯერ ამ კლასტერის პანელები ცალ–ცალკე შეამოწმოთ</string>
 	<string name="home_change_topic_cluster">თემის შეცვლა: %1$s</string>
@@ -346,7 +353,7 @@
 	<string name="protocol_ws">WS – Web Sockets</string>
 	<string name="protocol_wss">WSS – Web Sockets Secure</string>
 	<string name="retain_warning_dont_show">აღარ აჩვენო</string>
-	<string name="retain_warning_text">Zigbee2MQTT არ ინახავს ამ სენსორებს, ამიტომ მათი ტემპერატურის გაფრთხილებების შემოწმება შეუძლებელია, სანამ აპი დახურულია:\n\n%1$s\n\nჩართეთ მათთვის retain Zigbee2MQTT-ში ან ჩართეთ %2$s პარამეტრებში.</string>
+	<string name="retain_warning_text">Zigbee2MQTT არ ინახავს ამ სენსორებს, ამიტომ მათი ტემპერატურისა და ბატარეის გაფრთხილებების შემოწმება შეუძლებელია, სანამ აპი დახურულია:\n\n%1$s\n\nჩართეთ მათთვის retain Zigbee2MQTT-ში ან ჩართეთ %2$s პარამეტრებში.</string>
 	<string name="retain_warning_title">Retain გამორთულია</string>
 	<string name="settings_about">შესახებ</string>
 	<string name="settings_about_tagline">%1$s – არც ღრუბელი, არც ანგარიში, არც მიბმულობა</string>
@@ -385,7 +392,7 @@
 		<item quantity="other">წაიშალა %1$d პანელი</item>
 	</plurals>
 	<string name="settings_periodic_checks">პერიოდული შემოწმებები</string>
-	<string name="settings_periodic_checks_detail">სანამ %1$s გამორთულია, შეამოწმე ტემპერატურის გაფრთხილებები დაახლოებით ყოველ 15 წუთში – საჭიროა Zigbee2MQTT-ში ჩართული retain</string>
+	<string name="settings_periodic_checks_detail">სანამ %1$s გამორთულია, შეამოწმე ტემპერატურისა და ბატარეის გაფრთხილებები დაახლოებით ყოველ 15 წუთში – საჭიროა Zigbee2MQTT-ში ჩართული retain</string>
 	<string name="settings_tile_width">ფილისა &amp; კლასტერის სიგანე</string>
 	<string name="settings_tile_width_detail">რამდენად ფართო შეიძლება გახდეს ფილები (და შესაბამისად 3 ფილის სიგანის კლასტერის ბარათები), ეკრანის შევსებამდე – ამჟამად %1$ddp</string>
 	<string name="settings_lock_layout">განლაგების ჩაკეტვა</string>

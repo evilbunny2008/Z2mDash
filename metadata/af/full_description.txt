@@ -6,7 +6,7 @@ Paneelbord
 • Skakelaars wys die toestel se werklike toestand, nie net die laaste opdrag wat gestuur is nie.
 • Teenwoordigheid- en besettingsensors wys as "Detected" of "Clear".
 • Sleep en los om groepe, trosse en teëls te herrangskik, met ontdoen. "Lock Layout" (by verstek aan) keer skuiwe per ongeluk.
-• Trosse kry 'n buitelyn wanneer 'n toestel vir meer as 'n uur nie gerapporteer het nie (rooi), 'n lae battery het (blou) of 'n swak Zigbee-sein het (geel). Trosse op herlaaibare NiMH-batterye tel eers by 5% as laag.
+• Trosse kry 'n buitelyn wanneer 'n toestel vir meer as 'n uur nie gerapporteer het nie (rooi), 'n lae battery het (blou) of 'n swak Zigbee-sein het (geel). Trosse op herlaaibare NiMH-batterye tel eers by 5% as laag. Herlaaibare alkaliese batterye kry ook 'n kritieke waarskuwing by 10%, want hulle kan beskadig word as hulle pap word.
 • 'n Filterkieslys wys slegs toestelle met 'n lae battery of swak sein, of vogsensors onder of bo hul ideale reeks.
 • Werk op fone en Android TV.
 

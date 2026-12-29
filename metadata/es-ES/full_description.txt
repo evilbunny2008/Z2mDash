@@ -6,7 +6,7 @@ Panel
 • Los interruptores muestran el estado real del dispositivo, no solo la última orden enviada.
 • Los sensores de presencia y ocupación se muestran como "Detectado" o "Libre".
 • Arrastra y suelta para reordenar grupos, clústeres y mosaicos, con opción de deshacer. "Bloquear diseño" (activado por defecto) evita movimientos accidentales.
-• Los clústeres se marcan con un contorno cuando un dispositivo lleva más de una hora sin informar (rojo), tiene la batería baja (azul) o una señal Zigbee débil (amarillo). Los clústeres con pilas recargables NiMH solo cuentan como bajos al 5 %.
+• Los clústeres se marcan con un contorno cuando un dispositivo lleva más de una hora sin informar (rojo), tiene la batería baja (azul) o una señal Zigbee débil (amarillo). Los clústeres con pilas recargables NiMH solo cuentan como bajos al 5 %. Las pilas alcalinas recargables también tienen una alerta crítica al 10 %, porque agotarlas por completo puede estropearlas.
 • Un menú de filtros muestra solo los dispositivos con batería baja o señal débil, o los sensores de humedad por debajo o por encima de su rango ideal.
 • Funciona en móviles y Android TV.
 

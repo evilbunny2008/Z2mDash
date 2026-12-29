@@ -6,7 +6,7 @@ Kojelauta
 • Kytkimet näyttävät laitteen todellisen tilan, eivät vain viimeksi lähetettyä komentoa.
 • Läsnäolo- ja varausanturit näkyvät tilassa "Havaittu" tai "Tyhjä".
 • Järjestä ryhmiä, klustereita ja ruutuja vetämällä ja pudottamalla, kumoamismahdollisuuden kanssa. "Lukitse asettelu" (oletuksena päällä) estää vahingossa tehdyt siirrot.
-• Klusteri saa reunuksen, kun laite ei ole raportoinut yli tuntiin (punainen), sen akku on vähissä (sininen) tai sen Zigbee-signaali on heikko (keltainen). Ladattavia NiMH-akkuja käyttävät klusterit lasketaan vähissä oleviksi vasta 5 %:ssa.
+• Klusteri saa reunuksen, kun laite ei ole raportoinut yli tuntiin (punainen), sen akku on vähissä (sininen) tai sen Zigbee-signaali on heikko (keltainen). Ladattavia NiMH-akkuja käyttävät klusterit lasketaan vähissä oleviksi vasta 5 %:ssa. Ladattavista alkaliparistoista tulee lisäksi kriittinen hälytys 10 %:ssa, koska täysi tyhjeneminen voi pilata ne.
 • Suodatinvalikko näyttää vain laitteet, joiden akku on vähissä tai signaali heikko, tai kosteusanturit, jotka ovat ihannealueensa ala- tai yläpuolella.
 • Toimii puhelimissa ja Android TV:ssä.
 

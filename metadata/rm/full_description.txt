@@ -6,7 +6,7 @@ Panel
 • Ils interruptuers mussan il stadi effectiv da l'apparat, betg mo l'ultim cumond tramess.
 • Sensurs da preschientscha e d'occupaziun vegnan mussads sco "Detected" u "Clear".
 • Tira e laschà dar giu per reordinar gruppas, clusters e plattas, cun la pussaivladad da revocar. "Lock Layout" (activà sco standard) impedescha spustaments nunvulids.
-• Ils clusters survegnan in rom, sch'in apparat n'ha betg rapportà dapli ch'in'ura (cotschen), ha ina battaria debla (blau) u in signal Zigbee flaivel (mellen). Clusters cun battarias recargiablas NiMH valan pir a 5% sco debels.
+• Ils clusters survegnan in rom, sch'in apparat n'ha betg rapportà dapli ch'in'ura (cotschen), ha ina battaria debla (blau) u in signal Zigbee flaivel (mellen). Clusters cun battarias recargiablas NiMH valan pir a 5% sco debels. Battarias alcalinas recargiablas survegnan er in avertiment critic a 10%, perquai ch'ina svidada cumpletta po donnegiar ellas.
 • In menu da filters mussa mo apparats cun battaria debla u signal flaivel, u sensurs d'umiditad sut u sur lur interval ideal.
 • Funcziuna sin telefonins ed Android TV.
 

@@ -3,6 +3,7 @@
 	<string name="add_group_create">બનાવો</string>
 	<string name="add_group_name">જૂથનું નામ</string>
 	<string name="add_group_title">જૂથ ઉમેરો</string>
+	<string name="alerts_alkaline">રિચાર્જેબલ આલ્કલાઇન ચેતવણીઓ</string>
 	<string name="alerts_allow">મંજૂરી આપો</string>
 	<string name="alerts_battery">ઓછી બૅટરીની ચેતવણીઓ</string>
 	<string name="alerts_battery_detail" formatted="false">કોઈપણ ઉપકરણ 20% કે તેથી ઓછું બૅટરી સ્તર જણાવે ત્યારે સૂચિત કરો</string>
@@ -11,7 +12,7 @@
 	<string name="alerts_notifications_off_detail">%1$sને નોટિફિકેશન મોકલવાની મંજૂરી ન મળે ત્યાં સુધી ચેતવણીઓ બતાવી શકાશે નહીં</string>
 	<string name="alerts_open_settings">સેટિંગ</string>
 	<string name="alerts_retain_off">કેટલાક સેન્સર જાળવી રખાતા નથી</string>
-	<string name="alerts_retain_off_detail">Zigbee2MQTT %1$s ને જાળવી રાખતું નથી, તેથી એપ બંધ હોય ત્યારે તેમની તાપમાન ચેતવણીઓ તપાસી શકાતી નથી – Zigbee2MQTT માં તેમના માટે retain ચાલુ કરો</string>
+	<string name="alerts_retain_off_detail">Zigbee2MQTT %1$s ને જાળવી રાખતું નથી, તેથી એપ બંધ હોય ત્યારે તેમની તાપમાન અને બૅટરી ચેતવણીઓ તપાસી શકાતી નથી – Zigbee2MQTT માં તેમના માટે retain ચાલુ કરો</string>
 	<string name="alerts_smoke">ધુમાડાની ચેતવણીઓ</string>
 	<string name="alerts_smoke_detail">કોઈપણ ઉપકરણ ધુમાડો મળ્યાનું જણાવે તો સૂચિત કરો</string>
 	<string name="alerts_smoke_test_detail">વાસ્તવિક ધુમાડા ચેતવણી જેવા જ તર્કનો ઉપયોગ કરીને એક વાસ્તવિક નોટિફિકેશન (ઉપર ચાલુ હોય તો અવાજ સાથે) મોકલે છે – જરૂર પડે તે પહેલાં તે ખરેખર તમારું ધ્યાન ખેંચશે તેની ખાતરી કરવાની સારી રીત</string>
@@ -54,6 +55,9 @@
 	<string name="backup_wrong_password">ખોટો પાસવર્ડ, અથવા ફાઇલ દૂષિત છે</string>
 	<string name="battery_channel">ઓછી બૅટરીની ચેતવણીઓ</string>
 	<string name="battery_channel_desc">ઉપકરણની બૅટરી ઓછી થાય ત્યારે ચેતવણી આપે છે</string>
+	<string name="battery_critical_channel">ગંભીર બૅટરી ચેતવણીઓ</string>
+	<string name="battery_critical_text">બૅટરી હમણાં જ રિચાર્જ કરો – સંપૂર્ણ ખાલી થવાથી રિચાર્જેબલ આલ્કલાઇન બૅટરી કાયમ માટે બગડી શકે છે</string>
+	<string name="battery_critical_title">%1$sની બૅટરી ખૂબ જ ઓછી છે (%2$d%%)</string>
 	<string name="battery_notif_test_text">ઓછી બૅટરીનું નોટિફિકેશન આવું દેખાય છે</string>
 	<string name="battery_notif_text">બૅટરી ઓછી થઈ રહી છે – %1$s ખોલવા ટૅપ કરો</string>
 	<string name="battery_notif_text_percent">બૅટરી %1$d%% – %2$s ખોલવા ટૅપ કરો</string>
@@ -175,9 +179,12 @@
 	<string name="home_add_panel_to">%1$sમાં પૅનલ ઉમેરો</string>
 	<string name="home_add_tile_to">%1$sમાં ટાઇલ ઉમેરો</string>
 	<string name="home_another_group">બીજું જૂથ</string>
+	<string name="home_battery_type_alkaline">રિચાર્જેબલ આલ્કલાઇન બૅટરી</string>
+	<string name="home_battery_type_alkaline_detail" formatted="false">સંપૂર્ણ ખાલી થઈ જાય તો તે ફરી ક્યારેય ચાર્જ ન પણ થાય. 20% કે ઓછી થાય ત્યારે ચેતવે છે, પછી 10% કે ઓછી થાય ત્યારે ગંભીર ચેતવણી મોકલે છે અને પૉપઅપ બતાવે છે</string>
 	<string name="home_battery_type_cluster">%1$sનો બૅટરી પ્રકાર</string>
 	<string name="home_battery_type_nimh">રિચાર્જેબલ NiMH બૅટરી</string>
 	<string name="home_battery_type_nimh_detail" formatted="false">NiMH આલ્કલાઇન કે લિથિયમ કરતાં ઓછા વોલ્ટેજ પર ચાલે છે, તેથી ચાર્જ હોવા છતાં સેન્સર તેને લગભગ ખાલી બતાવે છે. 20%ને બદલે 5% કે ઓછી થાય ત્યારે ચેતવે છે</string>
+	<string name="home_battery_type_standard">સામાન્ય બૅટરી</string>
 	<string name="home_battery_type_title">‘%1$s’નો બૅટરી પ્રકાર</string>
 	<string name="home_change_topic_broad_warning">આ ક્લસ્ટરની બધી પૅનલ એક જ સ્પષ્ટ ઉપકરણ ટૉપિક શેર કરતી નથી, ફક્ત તે સામાન્ય નેમસ્પેસ જ સમાન છે – સંભવતઃ આ એક વાસ્તવિક ઉપકરણને બદલે કેટલીક મેળ ન ખાતી પૅનલ છે. તેને ખસેડવાથી ફક્ત તે સમાન ભાગ બદલાય છે, તેથી તમે અપેક્ષા રાખો છો તે રીતે લાગુ ન પણ થાય. પહેલાં આ ક્લસ્ટરની પૅનલ એક-એક કરીને તપાસવી સારી</string>
 	<string name="home_change_topic_cluster">%1$sનો ટૉપિક બદલો</string>
@@ -346,7 +353,7 @@
 	<string name="protocol_ws">WS – Web Sockets</string>
 	<string name="protocol_wss">WSS – Web Sockets Secure</string>
 	<string name="retain_warning_dont_show">ફરી બતાવશો નહીં</string>
-	<string name="retain_warning_text">Zigbee2MQTT આ સેન્સરને જાળવી રાખતું નથી, તેથી એપ બંધ હોય ત્યારે તેમની તાપમાન ચેતવણીઓ તપાસી શકાતી નથી:\n\n%1$s\n\nZigbee2MQTT માં તેમના માટે retain ચાલુ કરો, અથવા સેટિંગ્સમાં %2$s ચાલુ કરો.</string>
+	<string name="retain_warning_text">Zigbee2MQTT આ સેન્સરને જાળવી રાખતું નથી, તેથી એપ બંધ હોય ત્યારે તેમની તાપમાન અને બૅટરી ચેતવણીઓ તપાસી શકાતી નથી:\n\n%1$s\n\nZigbee2MQTT માં તેમના માટે retain ચાલુ કરો, અથવા સેટિંગ્સમાં %2$s ચાલુ કરો.</string>
 	<string name="retain_warning_title">Retain બંધ છે</string>
 	<string name="settings_about">વિશે</string>
 	<string name="settings_about_tagline">%1$s – કોઈ ક્લાઉડ નહીં, કોઈ એકાઉન્ટ નહીં, કોઈ બંધન નહીં</string>
@@ -385,7 +392,7 @@
 		<item quantity="other">%1$d પૅનલ દૂર કરી</item>
 	</plurals>
 	<string name="settings_periodic_checks">સમયાંતરે તપાસ</string>
-	<string name="settings_periodic_checks_detail">%1$s બંધ હોય ત્યારે, તાપમાન ચેતવણીઓ લગભગ દર 15 મિનિટે તપાસો – Zigbee2MQTT માં retain ચાલુ હોવું જરૂરી છે</string>
+	<string name="settings_periodic_checks_detail">%1$s બંધ હોય ત્યારે, તાપમાન અને બૅટરી ચેતવણીઓ લગભગ દર 15 મિનિટે તપાસો – Zigbee2MQTT માં retain ચાલુ હોવું જરૂરી છે</string>
 	<string name="settings_tile_width">ટાઇલ અને ક્લસ્ટરની પહોળાઈ</string>
 	<string name="settings_tile_width_detail">ટાઇલ (અને તેથી 3 ટાઇલ પહોળા ક્લસ્ટર કાર્ડ) સ્ક્રીન ભરાય ત્યાં સુધી કેટલી પહોળી થઈ શકે – હાલમાં %1$ddp</string>
 	<string name="settings_lock_layout">લેઆઉટ લૉક કરો</string>

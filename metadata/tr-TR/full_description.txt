@@ -6,7 +6,7 @@ Kontrol paneli
 • Anahtarlar yalnızca son gönderilen komutu değil, cihazın gerçek durumunu gösterir.
 • Varlık ve doluluk sensörleri "Algılandı" veya "Boş" olarak görünür.
 • Grupları, kümeleri ve kutucukları sürükleyip bırakarak yeniden sıralayın, geri alma desteğiyle. "Düzeni Kilitle" (varsayılan olarak açık) yanlışlıkla taşımayı önler.
-• Bir cihaz bir saatten uzun süredir bildirim yapmadığında (kırmızı), pili zayıf olduğunda (mavi) veya Zigbee sinyali zayıf olduğunda (sarı) küme çerçevelenir. Şarj edilebilir NiMH pilli kümeler yalnızca %5'te zayıf sayılır.
+• Bir cihaz bir saatten uzun süredir bildirim yapmadığında (kırmızı), pili zayıf olduğunda (mavi) veya Zigbee sinyali zayıf olduğunda (sarı) küme çerçevelenir. Şarj edilebilir NiMH pilli kümeler yalnızca %5'te zayıf sayılır. Şarj edilebilir alkalin piller için %10'da ayrıca kritik uyarı verilir, çünkü tamamen bitmek onları bozabilir.
 • Filtre menüsü yalnızca pili veya sinyali zayıf cihazları ya da ideal aralığının altında veya üstünde kalan nem sensörlerini gösterir.
 • Telefonlarda ve Android TV'de çalışır.
 

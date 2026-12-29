@@ -12,10 +12,13 @@ import androidx.work.WorkManager
 import androidx.work.WorkerParameters
 import com.odiousapps.z2mdash.Z2mDashApplication
 import com.odiousapps.z2mdash.data.AppConfig
+import com.odiousapps.z2mdash.data.BatteryType
 import com.odiousapps.z2mdash.data.Panel
 import com.odiousapps.z2mdash.mqtt.TemperatureAlertManager
+import com.odiousapps.z2mdash.mqtt.readingTopicOf
 import kotlinx.coroutines.Dispatchers
 import kotlinx.coroutines.delay
+import kotlinx.coroutines.flow.combine
 import kotlinx.coroutines.flow.first
 import kotlinx.coroutines.withContext
 import kotlinx.coroutines.withTimeoutOrNull
@@ -23,12 +26,16 @@ import java.util.concurrent.TimeUnit
 import kotlin.time.Duration.Companion.seconds
 
 /**
- * The battery-friendly alternative to MqttForegroundService for temperature alerts: while
+ * The battery-friendly alternative to MqttForegroundService for temperature and battery alerts
+ * (named for the first of those - renaming it would orphan checks already scheduled): while
  * "Background Work" is off, connects roughly every 15 minutes (Doze can stretch that to hours
- * overnight), waits for each watched sensor's retained reading, lets TemperatureAlertManager
- * evaluate it as it would a live one, then disconnects again. Only works for sensors Zigbee2MQTT
+ * overnight), waits for each watched sensor's retained reading, lets the alert managers
+ * evaluate it as they would a live one, then disconnects again. Only works for sensors Zigbee2MQTT
  * retains - a sensor that isn't sends nothing on subscribe, so a check never sees it (see
  * MqttConnectionManager.watchRetain, which flags those to the user).
+ *
+ * Only scheduled for temperature limits or rechargeable alkaline batteries, so that nobody pays for
+ * it over an ordinary low battery - but once connected, those get evaluated along with the rest.
  */
 class TemperatureCheckWorker(context: Context, params: WorkerParameters) : CoroutineWorker(context, params) {
 
@@ -39,13 +46,21 @@ class TemperatureCheckWorker(context: Context, params: WorkerParameters) : Corou
         // Open in the foreground, the app's own live connection is already watching.
         if (!shouldSchedule(config) || withContext(Dispatchers.Main) { isInForeground() }) return Result.success()
 
-        val keys = watchedKeys(config)
+        val temperatureKeys = watchedTemperatureKeys(config)
+        val alkalineClusters = watchedAlkalineClusters(config)
         // Usually already done by Z2mDashApplication.onCreate, as checks normally run in a freshly
         // started process - but a cached one was disconnected when the app was last backgrounded.
         withContext(Dispatchers.Main) { app.connectionManager.applyConfig(config) }
         withTimeoutOrNull(READING_TIMEOUT) {
-            app.connectionManager.latestPayloadTimestamps.first {
-                keys.all { app.connectionManager.isFromCurrentConnection(it) }
+            combine(
+                app.connectionManager.latestPayloads, app.connectionManager.latestPayloadTimestamps
+            ) { payloads, _ -> payloads }.first { payloads ->
+                temperatureKeys.all { app.connectionManager.isFromCurrentConnection(it) } &&
+                    alkalineClusters.all { keys ->
+                        keys.any {
+                            app.connectionManager.isFromCurrentConnection(it) && payloads[it]?.contains("\"battery\"") == true
+                        }
+                    }
             }
         }
         // Covers the alert manager's evaluation of the batch it was just handed, and the payload
@@ -68,11 +83,14 @@ class TemperatureCheckWorker(context: Context, params: WorkerParameters) : Corou
         private val SETTLE_DELAY = 3.seconds
 
         fun shouldSchedule(config: AppConfig): Boolean =
-            config.periodicChecksEnabled && !config.backgroundWorkEnabled &&
-                config.temperatureAlertsEnabled && config.temperatureAlertLimits.isNotEmpty()
+            config.periodicChecksEnabled && !config.backgroundWorkEnabled && (
+                (config.temperatureAlertsEnabled && config.temperatureAlertLimits.isNotEmpty()) ||
+                    watchedAlkalineClusters(config).isNotEmpty()
+                )
 
         /** "brokerId|topic" of every temperature tile with limits set on an auto-connect broker. */
-        private fun watchedKeys(config: AppConfig): Set<String> {
+        private fun watchedTemperatureKeys(config: AppConfig): Set<String> {
+            if (!config.temperatureAlertsEnabled) return emptySet()
             val autoConnectIds = config.brokers.filter { it.autoConnect }.map { it.id }.toSet()
             return config.groups.asSequence()
                 .flatMap { it.panels }
@@ -81,6 +99,22 @@ class TemperatureCheckWorker(context: Context, params: WorkerParameters) : Corou
                 .filter { config.temperatureAlertLimits[it.id] != null && it.brokerId in autoConnectIds }
                 .map { "${it.brokerId}|${it.topic}" }
                 .toSet()
+        }
+
+        /**
+         * For each cluster set to rechargeable alkaline on an auto-connect broker, the
+         * "brokerId|topic" keys its battery reading could arrive on.
+         */
+        private fun watchedAlkalineClusters(config: AppConfig): List<Set<String>> {
+            if (!config.alkalineBatteryAlertsEnabled) return emptyList()
+            val autoConnectIds = config.brokers.filter { it.autoConnect }.map { it.id }.toSet()
+            return config.groups.flatMap { group ->
+                group.clusters.filter { it.batteryType == BatteryType.RECHARGEABLE_ALKALINE }.map { cluster ->
+                    group.panels.filter { it.clusterId == cluster.id && it.brokerId in autoConnectIds }
+                        .mapNotNull { panel -> readingTopicOf(panel)?.let { "${panel.brokerId}|${it.removeSuffix("/app")}" } }
+                        .toSet()
+                }
+            }.filter { it.isNotEmpty() }
         }
 
         /** Schedules or cancels the periodic check to match [config]. */

@@ -3,6 +3,7 @@
 	<string name="add_group_create">Skep</string>
 	<string name="add_group_name">Groepnaam</string>
 	<string name="add_group_title">Voeg groep by</string>
+	<string name="alerts_alkaline">Herlaaibare alkaliese waarskuwings</string>
 	<string name="alerts_allow">Laat toe</string>
 	<string name="alerts_battery">Lae battery–waarskuwings</string>
 	<string name="alerts_battery_detail" formatted="false">Stel in kennis wanneer enige toestel ’n batteryvlak van 20% of laer rapporteer</string>
@@ -11,7 +12,7 @@
 	<string name="alerts_notifications_off_detail">Waarskuwings kan nie gewys word totdat %1$s toegelaat word om kennisgewings te plaas nie</string>
 	<string name="alerts_open_settings">Instellings</string>
 	<string name="alerts_retain_off">Sommige sensors word nie behou nie</string>
-	<string name="alerts_retain_off_detail">Zigbee2MQTT behou nie %1$s nie, so hul temperatuurwaarskuwings kan nie nagegaan word terwyl die app gesluit is nie – skakel retain vir hulle aan in Zigbee2MQTT</string>
+	<string name="alerts_retain_off_detail">Zigbee2MQTT behou nie %1$s nie, so hul temperatuur– en batterywaarskuwings kan nie nagegaan word terwyl die app gesluit is nie – skakel retain vir hulle aan in Zigbee2MQTT</string>
 	<string name="alerts_smoke">Rookwaarskuwings</string>
 	<string name="alerts_smoke_detail">Stel in kennis as enige toestel rook bespeur</string>
 	<string name="alerts_smoke_test_detail">Stuur ’n regte kennisgewing (met klank, indien hierbo geaktiveer) met presies dieselfde logika as ’n egte rookwaarskuwing – ’n goeie manier om te bevestig dat dit werklik jou aandag sal trek voordat jy dit nodig het</string>
@@ -54,6 +55,9 @@
 	<string name="backup_wrong_password">Verkeerde wagwoord, of die lêer is korrup</string>
 	<string name="battery_channel">Lae battery–waarskuwings</string>
 	<string name="battery_channel_desc">Waarsku wanneer ’n toestel se batterylesing laag daal</string>
+	<string name="battery_critical_channel">Kritieke battery–waarskuwings</string>
+	<string name="battery_critical_text">Herlaai die batterye nou – herlaaibare alkaliese batterye kan permanent beskadig word as hulle pap word</string>
+	<string name="battery_critical_title">%1$s battery krities laag (%2$d%%)</string>
 	<string name="battery_notif_test_text">So lyk ’n lae battery–kennisgewing</string>
 	<string name="battery_notif_text">Battery raak pap – tik om %1$s oop te maak</string>
 	<string name="battery_notif_text_percent">Battery op %1$d%% – tik om %2$s oop te maak</string>
@@ -175,9 +179,12 @@
 	<string name="home_add_panel_to">Voeg paneel by %1$s</string>
 	<string name="home_add_tile_to">Voeg teël by %1$s</string>
 	<string name="home_another_group">’n ander groep</string>
+	<string name="home_battery_type_alkaline">Herlaaibare alkaliese batterye</string>
+	<string name="home_battery_type_alkaline_detail" formatted="false">As hulle heeltemal pap word, laai hulle dalk nooit weer nie. Waarsku by 20% of minder, en stuur dan ’n kritieke waarskuwing en wys ’n opspringboodskap by 10% of minder</string>
 	<string name="home_battery_type_cluster">Batterytipe vir %1$s</string>
 	<string name="home_battery_type_nimh">Herlaaibare NiMH–batterye</string>
 	<string name="home_battery_type_nimh_detail" formatted="false">NiMH werk teen ’n laer spanning as alkaliese of litium, dus rapporteer sensors dit as byna pap selfs wanneer dit gelaai is. Waarsku onder 5% in plaas van 20% of minder</string>
+	<string name="home_battery_type_standard">Standaardbatterye</string>
 	<string name="home_battery_type_title">Batterytipe vir ‘%1$s’</string>
 	<string name="home_change_topic_broad_warning">Hierdie kluster se panele deel nie almal een skoon toestelonderwerp nie, slegs daardie kaal naamruimte – waarskynlik ’n paar panele wat nie ooreenstem nie eerder as een regte toestel. Om dit te skuif, vervang slegs daardie gedeelde deel, so dit mag dalk nie toegepas word soos jy verwag nie. Dit is die moeite werd om hierdie kluster se panele eers individueel na te gaan</string>
 	<string name="home_change_topic_cluster">Verander onderwerp vir %1$s</string>
@@ -346,7 +353,7 @@
 	<string name="protocol_ws">WS – Web Sockets</string>
 	<string name="protocol_wss">WSS – Web Sockets Secure</string>
 	<string name="retain_warning_dont_show">Moenie weer wys nie</string>
-	<string name="retain_warning_text">Zigbee2MQTT behou nie hierdie sensors nie, so hul temperatuurwaarskuwings kan nie nagegaan word terwyl die app gesluit is nie:\n\n%1$s\n\nSkakel retain vir hulle aan in Zigbee2MQTT, of skakel %2$s aan in Instellings.</string>
+	<string name="retain_warning_text">Zigbee2MQTT behou nie hierdie sensors nie, so hul temperatuur– en batterywaarskuwings kan nie nagegaan word terwyl die app gesluit is nie:\n\n%1$s\n\nSkakel retain vir hulle aan in Zigbee2MQTT, of skakel %2$s aan in Instellings.</string>
 	<string name="retain_warning_title">Retain is af</string>
 	<string name="settings_about">Meer oor</string>
 	<string name="settings_about_tagline">%1$s – geen wolk, geen rekening, geen inperking nie</string>
@@ -385,7 +392,7 @@
 		<item quantity="other">%1$d panele verwyder</item>
 	</plurals>
 	<string name="settings_periodic_checks">Periodieke Kontroles</string>
-	<string name="settings_periodic_checks_detail">Terwyl %1$s af is, gaan temperatuurwaarskuwings ongeveer elke 15 minute na – vereis dat retain in Zigbee2MQTT aan is</string>
+	<string name="settings_periodic_checks_detail">Terwyl %1$s af is, gaan temperatuur– en batterywaarskuwings ongeveer elke 15 minute na – vereis dat retain in Zigbee2MQTT aan is</string>
 	<string name="settings_tile_width">Teël– &amp; klusterwydte</string>
 	<string name="settings_tile_width_detail">Hoe wyd teëls (en dus klusterkaarte, 3 teëls wyd) kan groei, tot die skerm vol is – tans %1$ddp</string>
 	<string name="settings_lock_layout">Sluit uitleg</string>

@@ -1,0 +1,1 @@
+- The Rechargeable Alkaline Alerts switch now covers both the usual warning at 20% and the critical alert at 10%, whether or not Low Battery Alerts is on.
